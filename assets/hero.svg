@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="395" viewBox="0 0 1200 395" role="img" aria-labelledby="title description">
+<title id="title">Local LLM Assistant Playbook</title>
+<desc id="description">One GPU. Zero cloud. Night Atlas uses 32 questions and four profiles.</desc>
+<defs><linearGradient id="sky" x2="95%" y2="100%"><stop stop-color="#081422"/><stop offset="1" stop-color="#142943"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#538BED" stop-opacity=".24"/><stop offset="1" stop-color="#538BED" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="395" rx="16" fill="url(#sky)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><circle cx="950" cy="165" r="235" opacity="1" fill="url(#halo)"/>
+<circle cx="864" cy="130" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="865" cy="94" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="762" cy="101" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1088" cy="117" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="826" cy="198" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="743" cy="79" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="761" cy="187" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1053" cy="72" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1033" cy="260" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="945" cy="194" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="851" cy="115" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1151" cy="229" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="829" cy="61" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1017" cy="224" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="824" cy="246" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="765" cy="189" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1181" cy="180" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1105" cy="25" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="759" cy="270" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1067" cy="106" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="913" cy="172" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="798" cy="281" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="823" cy="162" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="874" cy="239" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="868" cy="67" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1147" cy="45" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1011" cy="30" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1018" cy="227" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1043" cy="233" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="926" cy="144" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1074" cy="140" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="767" cy="232" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1124" cy="212" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1110" cy="73" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="948" cy="269" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1097" cy="257" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="795" cy="246" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="907" cy="87" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="775" cy="197" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="795" cy="23" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="913" cy="37" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="874" cy="27" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="909" cy="122" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="752" cy="86" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="856" cy="123" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="990" cy="28" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="793" cy="95" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1067" cy="256" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1066" cy="63" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="857" cy="102" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1122" cy="77" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1103" cy="83" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="876" cy="186" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="749" cy="27" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1027" cy="165" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="895" cy="113" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1170" cy="99" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="764" cy="19" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1076" cy="175" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="854" cy="26" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="858" cy="203" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="839" cy="63" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1159" cy="240" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="891" cy="201" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="753" cy="145" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1085" cy="32" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1051" cy="162" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="900" cy="265" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="887" cy="100" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1148" cy="179" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="981" cy="47" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="969" cy="258" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1025" cy="247" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="787" cy="29" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1120" cy="115" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="857" cy="278" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="824" cy="111" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="784" cy="234" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1129" cy="52" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="900" cy="260" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="979" cy="267" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1061" cy="189" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="832" cy="83" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1155" cy="242" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="889" cy="57" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="811" cy="173" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="938" cy="201" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="897" cy="251" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1109" cy="119" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="984" cy="201" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="858" cy="138" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="928" cy="217" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1114" cy="112" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1061" cy="143" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="944" cy="156" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="944" cy="128" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="896" cy="165" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="912" cy="106" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1061" cy="168" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="835" cy="188" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="939" cy="224" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1111" cy="38" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1125" cy="20" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="934" cy="105" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1045" cy="97" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1135" cy="164" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="942" cy="165" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="977" cy="230" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="755" cy="89" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1152" cy="166" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="892" cy="136" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1092" cy="206" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1116" cy="257" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="810" cy="240" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="739" cy="148" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="920" cy="19" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="956" cy="262" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1148" cy="133" r="1.4" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="976" cy="38" r="0.9" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="1128" cy="245" r="0.6" opacity="0.4" fill="#8ED8FF"/>
+<circle cx="953" cy="146" r="55" fill="none" stroke="#36567B" stroke-dasharray="2 6"/><circle cx="953" cy="146" r="96" fill="none" stroke="#36567B" stroke-dasharray="2 6"/><circle cx="953" cy="146" r="133" fill="none" stroke="#36567B" stroke-dasharray="2 6"/><path d="M782 156L842 106" fill="none" stroke="#8ED8FF" stroke-width="1.6"/>
+<path d="M842 106L907 181" fill="none" stroke="#8ED8FF" stroke-width="1.6"/>
+<path d="M907 181L978 103" fill="none" stroke="#8ED8FF" stroke-width="1.6"/>
+<path d="M978 103L1038 161" fill="none" stroke="#8ED8FF" stroke-width="1.6"/>
+<path d="M1038 161L1125 65" fill="none" stroke="#8ED8FF" stroke-width="1.6"/>
+<circle cx="782" cy="156" r="11" opacity="0.13" fill="#8ED8FF"/>
+<circle cx="782" cy="156" r="4" opacity="1" fill="#8ED8FF"/>
+<circle cx="842" cy="106" r="11" opacity="0.13" fill="#8ED8FF"/>
+<circle cx="842" cy="106" r="4" opacity="1" fill="#8ED8FF"/>
+<circle cx="907" cy="181" r="11" opacity="0.13" fill="#8ED8FF"/>
+<circle cx="907" cy="181" r="4" opacity="1" fill="#8ED8FF"/>
+<circle cx="978" cy="103" r="17" opacity="0.13" fill="#FFD292"/>
+<circle cx="978" cy="103" r="7" opacity="1" fill="#FFD292"/>
+<circle cx="1038" cy="161" r="11" opacity="0.13" fill="#8ED8FF"/>
+<circle cx="1038" cy="161" r="4" opacity="1" fill="#8ED8FF"/>
+<circle cx="1125" cy="65" r="11" opacity="0.13" fill="#8ED8FF"/>
+<circle cx="1125" cy="65" r="4" opacity="1" fill="#8ED8FF"/>
+<text x="995" y="86" text-anchor="start" font-weight="500" font-size="15" fill="#FFD292" font-family="Consolas,monospace">MICA-7</text>
+<text x="851" y="211" text-anchor="start" font-weight="500" font-size="15" fill="#8ED8FF" font-family="Consolas,monospace">MICA-7B</text>
+<text x="48" y="48" text-anchor="start" font-weight="650" font-size="21" fill="#8ED8FF" font-family="Consolas,monospace">LOCAL LLM ASSISTANT PLAYBOOK</text>
+<text x="45" y="136" text-anchor="start" font-weight="700" font-size="60" fill="#F2F6FB">One GPU. Zero Cloud.</text>
+<text x="48" y="184" text-anchor="start" font-weight="500" font-size="24" fill="#A2B6CB">Which model gives the right answer and the right source?</text>
+<text x="48" y="242" text-anchor="start" font-weight="600" font-size="23" fill="#FFD292">Qwen4    /    Muse Glimmer    /    Qwen3</text>
+<path d="M48 280L1152 280" fill="none" stroke="#37516C" stroke-width="1"/>
+<text x="48" y="331" text-anchor="start" font-weight="700" font-size="33" fill="#F2F6FB">24 GB</text>
+<text x="48" y="361" text-anchor="start" font-weight="550" font-size="16" fill="#8ED8FF" font-family="Consolas,monospace">ONE RTX 3090</text>
+<text x="323" y="331" text-anchor="start" font-weight="700" font-size="33" fill="#F2F6FB">32</text>
+<text x="323" y="361" text-anchor="start" font-weight="550" font-size="16" fill="#8ED8FF" font-family="Consolas,monospace">QUESTIONS</text>
+<text x="590" y="331" text-anchor="start" font-weight="700" font-size="33" fill="#F2F6FB">4</text>
+<text x="590" y="361" text-anchor="start" font-weight="550" font-size="16" fill="#8ED8FF" font-family="Consolas,monospace">PROFILES</text>
+<text x="855" y="331" text-anchor="start" font-weight="700" font-size="33" fill="#F2F6FB">1,536</text>
+<text x="855" y="361" text-anchor="start" font-weight="550" font-size="16" fill="#8ED8FF" font-family="Consolas,monospace">MEASUREMENTS</text>
+</g></svg>

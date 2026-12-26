@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+<title id="title">Evidence accuracy and p95 on Night Atlas</title>
+<desc id="description">qwen4 Full 93/96, p95 162 ms. qwen4 Lookup 92/96, p95 224 ms. glimmer Full 96/96, p95 2073 ms. glimmer Lookup 96/96, p95 2069 ms. glimmer-fast Full 95/96, p95 617 ms. glimmer-fast Lookup 93/96, p95 892 ms. qwen3 Full 72/96, p95 339 ms. qwen3 Lookup 81/96, p95 333 ms.</desc>
+<defs><linearGradient id="sky" x2="95%" y2="100%"><stop stop-color="#081422"/><stop offset="1" stop-color="#142943"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#538BED" stop-opacity=".24"/><stop offset="1" stop-color="#538BED" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="720" rx="16" fill="url(#sky)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="44" y="49" text-anchor="start" font-weight="600" font-size="18" fill="#8ED8FF" font-family="Consolas,monospace">NIGHT ATLAS    /    3 CONCURRENT REQUESTS</text>
+<text x="44" y="102" text-anchor="start" font-weight="650" font-size="39" fill="#F2F6FB">Correct answers and response time</text>
+<text x="45" y="142" text-anchor="start" font-weight="500" font-size="21" fill="#A2B6CB">Every pass requires the correct value, state and evidence. Shorter bars mean faster responses.</text>
+<text x="44" y="205" text-anchor="start" font-weight="500" font-size="19" fill="#A2B6CB">Profile</text>
+<text x="355" y="205" text-anchor="start" font-weight="500" font-size="19" fill="#A2B6CB">Context</text>
+<text x="562" y="205" text-anchor="end" font-weight="500" font-size="19" fill="#A2B6CB">Exact</text>
+<text x="605" y="205" text-anchor="start" font-weight="500" font-size="19" fill="#A2B6CB">p95 completion time</text>
+<text x="1156" y="205" text-anchor="end" font-weight="500" font-size="19" fill="#A2B6CB">ms</text>
+<path d="M44 228L1156 228" fill="none" stroke="#37516C" stroke-width="1"/>
+<text x="44" y="288" text-anchor="start" font-weight="600" font-size="23" fill="#F2F6FB">Qwen4 35B-A3B</text>
+<text x="355" y="263" text-anchor="start" font-weight="500" font-size="20" fill="#8ED8FF">Full</text>
+<text x="562" y="263" text-anchor="end" font-weight="500" font-size="20" fill="#F2F6FB" font-family="Consolas,monospace">93/96</text>
+<path d="M605 256L1019 256" fill="none" stroke="#203D59" stroke-width="15"/>
+<path d="M605 256L631.78 256" fill="none" stroke="#8ED8FF" stroke-width="15"/>
+<text x="1156" y="263" text-anchor="end" font-weight="550" font-size="21" fill="#F2F6FB" font-family="Consolas,monospace">162</text>
+<text x="355" y="301" text-anchor="start" font-weight="500" font-size="20" fill="#FFD292">Lookup</text>
+<text x="562" y="301" text-anchor="end" font-weight="500" font-size="20" fill="#F2F6FB" font-family="Consolas,monospace">92/96</text>
+<path d="M605 294L1019 294" fill="none" stroke="#203D59" stroke-width="15"/>
+<path d="M605 294L642.16 294" fill="none" stroke="#FFD292" stroke-width="15"/>
+<text x="1156" y="301" text-anchor="end" font-weight="550" font-size="21" fill="#F2F6FB" font-family="Consolas,monospace">224</text>
+<path d="M44 333L1156 333" fill="none" stroke="#37516C" stroke-width="1"/>
+<text x="44" y="393" text-anchor="start" font-weight="600" font-size="23" fill="#F2F6FB">Glimmer 1.5 30B</text>
+<text x="355" y="368" text-anchor="start" font-weight="500" font-size="20" fill="#8ED8FF">Full</text>
+<text x="562" y="368" text-anchor="end" font-weight="500" font-size="20" fill="#F2F6FB" font-family="Consolas,monospace">96/96</text>
+<path d="M605 361L1019 361" fill="none" stroke="#203D59" stroke-width="15"/>
+<path d="M605 361L948.25 361" fill="none" stroke="#8ED8FF" stroke-width="15"/>
+<text x="1156" y="368" text-anchor="end" font-weight="550" font-size="21" fill="#F2F6FB" font-family="Consolas,monospace">2,073</text>
+<text x="355" y="406" text-anchor="start" font-weight="500" font-size="20" fill="#FFD292">Lookup</text>
+<text x="562" y="406" text-anchor="end" font-weight="500" font-size="20" fill="#F2F6FB" font-family="Consolas,monospace">96/96</text>
+<path d="M605 399L1019 399" fill="none" stroke="#203D59" stroke-width="15"/>
+<path d="M605 399L947.6800000000001 399" fill="none" stroke="#FFD292" stroke-width="15"/>
+<text x="1156" y="406" text-anchor="end" font-weight="550" font-size="21" fill="#F2F6FB" font-family="Consolas,monospace">2,069</text>
+<path d="M44 438L1156 438" fill="none" stroke="#37516C" stroke-width="1"/>
+<text x="44" y="498" text-anchor="start" font-weight="600" font-size="23" fill="#F2F6FB">Glimmer · prefix</text>
+<text x="355" y="473" text-anchor="start" font-weight="500" font-size="20" fill="#8ED8FF">Full</text>
+<text x="562" y="473" text-anchor="end" font-weight="500" font-size="20" fill="#F2F6FB" font-family="Consolas,monospace">95/96</text>
+<path d="M605 466L1019 466" fill="none" stroke="#203D59" stroke-width="15"/>
+<path d="M605 466L707.25 466" fill="none" stroke="#8ED8FF" stroke-width="15"/>
+<text x="1156" y="473" text-anchor="end" font-weight="550" font-size="21" fill="#F2F6FB" font-family="Consolas,monospace">617</text>
+<text x="355" y="511" text-anchor="start" font-weight="500" font-size="20" fill="#FFD292">Lookup</text>
+<text x="562" y="511" text-anchor="end" font-weight="500" font-size="20" fill="#F2F6FB" font-family="Consolas,monospace">93/96</text>
+<path d="M605 504L1019 504" fill="none" stroke="#203D59" stroke-width="15"/>
+<path d="M605 504L752.73 504" fill="none" stroke="#FFD292" stroke-width="15"/>
+<text x="1156" y="511" text-anchor="end" font-weight="550" font-size="21" fill="#F2F6FB" font-family="Consolas,monospace">892</text>
+<path d="M44 543L1156 543" fill="none" stroke="#37516C" stroke-width="1"/>
+<text x="44" y="603" text-anchor="start" font-weight="600" font-size="23" fill="#F2F6FB">Qwen3 14B AWQ</text>
+<text x="355" y="578" text-anchor="start" font-weight="500" font-size="20" fill="#8ED8FF">Full</text>
+<text x="562" y="578" text-anchor="end" font-weight="500" font-size="20" fill="#F2F6FB" font-family="Consolas,monospace">72/96</text>
+<path d="M605 571L1019 571" fill="none" stroke="#203D59" stroke-width="15"/>
+<path d="M605 571L661.08 571" fill="none" stroke="#8ED8FF" stroke-width="15"/>
+<text x="1156" y="578" text-anchor="end" font-weight="550" font-size="21" fill="#F2F6FB" font-family="Consolas,monospace">339</text>
+<text x="355" y="616" text-anchor="start" font-weight="500" font-size="20" fill="#FFD292">Lookup</text>
+<text x="562" y="616" text-anchor="end" font-weight="500" font-size="20" fill="#F2F6FB" font-family="Consolas,monospace">81/96</text>
+<path d="M605 609L1019 609" fill="none" stroke="#203D59" stroke-width="15"/>
+<path d="M605 609L660.19 609" fill="none" stroke="#FFD292" stroke-width="15"/>
+<text x="1156" y="616" text-anchor="end" font-weight="550" font-size="21" fill="#F2F6FB" font-family="Consolas,monospace">333</text>
+<path d="M44 648L1156 648" fill="none" stroke="#37516C" stroke-width="1"/>
+<text x="44" y="686" text-anchor="start" font-weight="500" font-size="18" fill="#A2B6CB">1 × RTX 3090    /    3 repeats    /    32 distinct questions per configuration    /    warm, local HTTP</text>
+</g></svg>

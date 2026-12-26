@@ -1,0 +1,65 @@
+{
+  "suite": "Night Atlas v1",
+  "hardware": {
+    "device": "1 x NVIDIA GeForce RTX 3090",
+    "vram_mib": 24576,
+    "power_limit_w": 350,
+    "driver": "580.196.07",
+    "os": "Linux x86_64",
+    "python": "3.12.3"
+  },
+  "temperature": 0,
+  "rounds": 3,
+  "clients": [
+    1,
+    3
+  ],
+  "profiles": {
+    "qwen4": {
+      "alias": "qwen4-35b-a3b",
+      "engine": "seppia 0.8.5",
+      "weights": "Qwen4-35B-A3B UD-IQ4_XS",
+      "draft": "DFlash2 int8 + hybrid",
+      "context": 32768,
+      "max_batch": 3,
+      "cache": "int8",
+      "host_embeddings": true,
+      "vision": false,
+      "reasoning": "off",
+      "max_tokens": 256
+    },
+    "glimmer": {
+      "alias": "muse-glimmer-1.5-30b",
+      "engine": "glimmer-turbo / llama.cpp 1.2.0-dev e922afc with local modifications",
+      "weights": "Muse-Glimmer-1.5-30B UD-IQ4_XS",
+      "draft": "DFlash2 BF16",
+      "context": 24576,
+      "parallel": 3,
+      "unified_kv": true,
+      "cache": "q8_0",
+      "requested_draft": 16,
+      "effective_draft": 15,
+      "reasoning": "low",
+      "max_tokens": 1024
+    },
+    "glimmer-fast": {
+      "alias": "muse-glimmer-1.5-30b",
+      "base": "glimmer",
+      "protocol": "apply-template then completion",
+      "prefix": "{\"state\":\"",
+      "n_predict": 160
+    },
+    "qwen3": {
+      "alias": "qwen3-14b-awq",
+      "engine": "vLLM 0.34.0",
+      "weights": "Qwen3-14B-AWQ",
+      "context": 8192,
+      "max_num_seqs": 3,
+      "dtype": "half",
+      "memory_fraction": 0.8,
+      "prefix_cache": true,
+      "thinking": false,
+      "max_tokens": 256
+    }
+  }
+}

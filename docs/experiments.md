@@ -1,0 +1,60 @@
+# Lab notebook · 26 December 2026 UTC
+
+The measurements below are from Night Atlas v1. The hypotheses describe why each factor matters. The analysis is exploratory. The four profiles ran in sequence on one RTX 3090. No measured case was removed. The baseline uses one active request. See the [parallel comparison](../README.md) for three active requests.
+
+| Profile | Context | Exact | Bare JSON | p50 ms | p95 ms | Req/s |
+|:--|:--|--:|--:|--:|--:|--:|
+| Qwen4 35B-A3B | Full | 93/96 | 96/96 | 85 | 150 | 10.50 |
+| Qwen4 35B-A3B | Lookup | 92/96 | 96/96 | 98 | 163 | 9.69 |
+| Glimmer 1.5 30B | Full | 96/96 | 96/96 | 605 | 1094 | 1.63 |
+| Glimmer 1.5 30B | Lookup | 96/96 | 96/96 | 613 | 952 | 1.57 |
+| Glimmer · prefix | Full | 94/96 | 96/96 | 215 | 258 | 4.93 |
+| Glimmer · prefix | Lookup | 93/96 | 96/96 | 182 | 479 | 4.85 |
+| Qwen3 14B AWQ | Full | 72/96 | 96/96 | 248 | 297 | 4.12 |
+| Qwen3 14B AWQ | Lookup | 81/96 | 84/96 | 248 | 295 | 3.90 |
+
+## Stage 1 · Does the assistant handle contradictions?
+
+**Setup.** Start with Muse Glimmer 1.5 30B UD-IQ4_XS, a BF16 draft and low effort. Include all 64 records, a source requirement and explicit states for uncertainty. Record both useful answers and unsupported values.
+
+**Observation.** All 192 full-context requests passed across the two concurrency levels. Q17 asks for the filter of Lyra-9. Both N33 and N61 are relevant and disagree. The model consistently cited both. This establishes a useful control for this small benchmark. It says little about unfamiliar phrasing beyond it.
+
+**Decision.** Keep low effort as a quality baseline. [Trace](../results/glimmer.jsonl)
+
+## Stage 2 · Does exact retrieval reduce end-to-end delay?
+
+**Setup.** Keep the same weights and output contract. Extract exact IDs from the conversation. Preserve every attribute and contradictory row of the objects the user mentioned. Compare 32 questions in randomized order under both settings.
+
+**Observation.** Standard Glimmer scored 192/192 with retrieval as well. At one request at a time, median latency changed from 605 to 613 ms. At three, p95 changed from 2,073 to 2,069 ms. Shorter evidence did not guarantee lower latency in this repeated workload.
+
+**Decision.** Use lookup to constrain the records the model sees. Benchmark performance independently. Preserve full context as a control. Cache behavior was not isolated. [Retrieval source](../atlas.py) · [Per-case comparison](../results/cases.csv)
+
+## Stage 3 · Can a response prefix cut latency?
+
+**Setup.** Keep the Glimmer server running. Render the chat locally, check the template suffix, then start the answer inside the JSON state field. Count the two local calls in completion time. The token cap and endpoint change together.
+
+**Observation.** On lookup with three clients p95 fell from 2,069 to 892 ms. Accuracy went from 96/96 to 93/96. Across all four conditions every failure was on Q16. The assistant used two valid records for the wrong object. A stricter JSON parser alone cannot fix this.
+
+**Decision.** Treat this as a speed option when there is an independent way to resolve the requested subject. Keep a test for ordinals and references across turns. [Prefix trace](../results/glimmer-fast.jsonl)
+
+## Stage 4 · Can a 14B model do the same job?
+
+**Setup.** Switch to Qwen3 14B AWQ on vLLM with thinking disabled and a three-sequence limit.
+
+**Observation.** With three clients, exact lookup raised the score from 72/96 to 81/96. In full context, Q17 returned the first filter value despite a conflicting second record. With lookup, the model failed our closed-set parser for 12 of the 96 responses. The empty evidence cases deserve separate attention.
+
+**Decision.** Keep the smaller profile as a fast baseline. A general parser and the evidence-aware scorer should be tracked separately. [Qwen3 trace](../results/qwen3.jsonl)
+
+## Stage 5 · How does Qwen4 compare on the same GPU?
+
+**Setup.** Qwen4 35B-A3B UD-IQ4_XS, seppia, hybrid draft, host embeddings, INT8 KV, 32K context, batch cap three. All measurements use the same local dataset and scorer.
+
+**Observation.** Full context gave 93/96 at 162 ms p95 with three concurrent requests. Q31 asks for Vale-5's period. An unsigned note about Vale-15 was present. The model cited N39 and N64 as a conflict even though N64 belongs to Foam-3. In lookup it sometimes asked for clarification on a fully specified but absent object.
+
+**Decision.** Qwen4 is the latency leader here. Pair it with application checks that resolve the subject and distinguish a missing fact from an ambiguous question. It returned 370 exact answers out of 384 across the four conditions. [Qwen4 trace](../results/qwen4.jsonl)
+
+## Stage 6 · Recheck the comparison
+
+The [verifier](../tools/verify.py) reconstructs the available evidence, verifies one row per condition and repeat, recomputes labels and checks all 1,536 timings for structural consistency. It rebuilds the summary and CSV from the four result files. It cannot establish a second independent hardware run.
+
+**Next experiment.** Pre-register a separate evaluation with held-out object aliases, alternate wording, nonmatching identifiers and newly authored conflicting facts. Compare retrieval recall and downstream accuracy under fixed context and decoding budgets. [New experiment template](run-template.md)

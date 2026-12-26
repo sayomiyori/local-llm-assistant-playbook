@@ -1,0 +1,19 @@
+# Local LLM Assistant Playbook
+
+> Build and evaluate an evidence-backed local AI assistant on one NVIDIA RTX 3090. Reproducible English and Russian Night Atlas v1 experiments with Qwen4, Muse Glimmer and Qwen3.
+
+## Start here
+
+- [Read the comparison](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/README.md)
+- [Russian overview](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/README.ru.md)
+- [Hardware, weights and launch settings](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/setup.md)
+- [Choosing an assistant, RAG and fine-tuning](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/faq.md)
+- [Grounding and safe output handling](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/safety.md)
+
+## Evidence
+
+- [Experiment decisions and single-request results](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/experiments.md)
+- [Methods and limitations](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/method.md)
+- [Machine-readable results](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/results/summary.json)
+- [Questions and targets](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/data/questions.json)
+- [Local evaluation client](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/atlas.py)

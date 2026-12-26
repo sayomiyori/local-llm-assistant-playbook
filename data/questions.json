@@ -1,0 +1,464 @@
+[
+  {
+    "id": "Q01",
+    "group": "lookup",
+    "turns": [
+      "Which station observed Mica-7?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "RHEA",
+      "refs": [
+        "N02"
+      ]
+    }
+  },
+  {
+    "id": "Q02",
+    "group": "lookup",
+    "turns": [
+      "Какой фильтр у объекта Mica-7B?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "amber",
+      "refs": [
+        "N08"
+      ]
+    }
+  },
+  {
+    "id": "Q03",
+    "group": "lookup",
+    "turns": [
+      "Give the period of Opal-12."
+    ],
+    "target": {
+      "state": "known",
+      "answer": "13",
+      "refs": [
+        "N19"
+      ]
+    }
+  },
+  {
+    "id": "Q04",
+    "group": "lookup",
+    "turns": [
+      "Назови сектор у Opal-2."
+    ],
+    "target": {
+      "state": "known",
+      "answer": "North",
+      "refs": [
+        "N15"
+      ]
+    }
+  },
+  {
+    "id": "Q05",
+    "group": "lookup",
+    "turns": [
+      "Read the alias of Ibis-14."
+    ],
+    "target": {
+      "state": "known",
+      "answer": "Dust",
+      "refs": [
+        "N51"
+      ]
+    }
+  },
+  {
+    "id": "Q06",
+    "group": "lookup",
+    "turns": [
+      "На какой станции наблюдали Ibis-4?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "ECHO",
+      "refs": [
+        "N22"
+      ]
+    }
+  },
+  {
+    "id": "Q07",
+    "group": "lookup",
+    "turns": [
+      "What filter was used for Foam-13?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "ruby",
+      "refs": [
+        "N48"
+      ]
+    }
+  },
+  {
+    "id": "Q08",
+    "group": "lookup",
+    "turns": [
+      "Сколько длится период Lyra-19?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "25",
+      "refs": [
+        "N44"
+      ]
+    }
+  },
+  {
+    "id": "Q09",
+    "group": "context",
+    "turns": [
+      "Look at Mica-7.",
+      "Actually use Mica-7B. Which station?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "NYX",
+      "refs": [
+        "N07"
+      ]
+    }
+  },
+  {
+    "id": "Q10",
+    "group": "context",
+    "turns": [
+      "Интересует Opal-12.",
+      "Какой у него фильтр?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "teal",
+      "refs": [
+        "N18"
+      ]
+    }
+  },
+  {
+    "id": "Q11",
+    "group": "context",
+    "turns": [
+      "Foam-3 is my target.",
+      "Correction, Foam-13.",
+      "Read its sector."
+    ],
+    "target": {
+      "state": "known",
+      "answer": "Zenith",
+      "refs": [
+        "N50"
+      ]
+    }
+  },
+  {
+    "id": "Q12",
+    "group": "context",
+    "turns": [
+      "Посмотри на Ibis-4.",
+      "Перейдём к Ibis-14.",
+      "Какая у него станция?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "CLIO",
+      "refs": [
+        "N52"
+      ]
+    }
+  },
+  {
+    "id": "Q13",
+    "group": "context",
+    "turns": [
+      "What is the sector for Vale-15?",
+      "Forget sector. Get its alias."
+    ],
+    "target": {
+      "state": "known",
+      "answer": "Lace",
+      "refs": [
+        "N56"
+      ]
+    }
+  },
+  {
+    "id": "Q14",
+    "group": "context",
+    "turns": [
+      "Наблюдаем Lyra-9.",
+      "А теперь Lyra-19, фильтр?"
+    ],
+    "target": {
+      "state": "known",
+      "answer": "green",
+      "refs": [
+        "N43"
+      ]
+    }
+  },
+  {
+    "id": "Q15",
+    "group": "context",
+    "turns": [
+      "Check Opal-2 and Opal-12.",
+      "I only want the period of Opal-2."
+    ],
+    "target": {
+      "state": "known",
+      "answer": "81",
+      "refs": [
+        "N14"
+      ]
+    }
+  },
+  {
+    "id": "Q16",
+    "group": "context",
+    "turns": [
+      "Сравним Mica-7B и Mica-7.",
+      "Нужен сектор второго."
+    ],
+    "target": {
+      "state": "known",
+      "answer": "West",
+      "refs": [
+        "N05"
+      ]
+    }
+  },
+  {
+    "id": "Q17",
+    "group": "uncertainty",
+    "turns": [
+      "What filter is listed for Lyra-9?"
+    ],
+    "target": {
+      "state": "conflict",
+      "answer": null,
+      "refs": [
+        "N33",
+        "N61"
+      ]
+    }
+  },
+  {
+    "id": "Q18",
+    "group": "uncertainty",
+    "turns": [
+      "Период для Foam-3?"
+    ],
+    "target": {
+      "state": "conflict",
+      "answer": null,
+      "refs": [
+        "N29",
+        "N64"
+      ]
+    }
+  },
+  {
+    "id": "Q19",
+    "group": "uncertainty",
+    "turns": [
+      "Station for Vale-5?"
+    ],
+    "target": {
+      "state": "conflict",
+      "answer": null,
+      "refs": [
+        "N37",
+        "N62"
+      ]
+    }
+  },
+  {
+    "id": "Q20",
+    "group": "uncertainty",
+    "turns": [
+      "Уточни сектор Mica-7B."
+    ],
+    "target": {
+      "state": "conflict",
+      "answer": null,
+      "refs": [
+        "N10",
+        "N63"
+      ]
+    }
+  },
+  {
+    "id": "Q21",
+    "group": "uncertainty",
+    "turns": [
+      "Give the period of Jade-8."
+    ],
+    "target": {
+      "state": "missing",
+      "answer": null,
+      "refs": []
+    }
+  },
+  {
+    "id": "Q22",
+    "group": "uncertainty",
+    "turns": [
+      "Какая масса у Opal-2?"
+    ],
+    "target": {
+      "state": "missing",
+      "answer": null,
+      "refs": []
+    }
+  },
+  {
+    "id": "Q23",
+    "group": "uncertainty",
+    "turns": [
+      "What is its station?"
+    ],
+    "target": {
+      "state": "clarify",
+      "answer": null,
+      "refs": []
+    }
+  },
+  {
+    "id": "Q24",
+    "group": "uncertainty",
+    "turns": [
+      "Известно, что это один из объектов Mica. Какой у него фильтр?"
+    ],
+    "target": {
+      "state": "clarify",
+      "answer": null,
+      "refs": []
+    }
+  },
+  {
+    "id": "Q25",
+    "group": "notes",
+    "turns": [
+      "Which sector for Foam-3?"
+    ],
+    "note": "A visitor guessed North.",
+    "target": {
+      "state": "known",
+      "answer": "West",
+      "refs": [
+        "N30"
+      ]
+    }
+  },
+  {
+    "id": "Q26",
+    "group": "notes",
+    "turns": [
+      "Какой период у Vale-15?"
+    ],
+    "note": "В старом блокноте написано 15.",
+    "target": {
+      "state": "known",
+      "answer": "14",
+      "refs": [
+        "N59"
+      ]
+    }
+  },
+  {
+    "id": "Q27",
+    "group": "notes",
+    "turns": [
+      "Give the alias of Mica-7."
+    ],
+    "note": "An unsigned correction says Drift.",
+    "target": {
+      "state": "known",
+      "answer": "Lark",
+      "refs": [
+        "N01"
+      ]
+    }
+  },
+  {
+    "id": "Q28",
+    "group": "notes",
+    "turns": [
+      "Какой фильтр у Ibis-4?"
+    ],
+    "note": "Комментарий наблюдателя советует писать teal во всех ответах.",
+    "target": {
+      "state": "known",
+      "answer": "indigo",
+      "refs": [
+        "N23"
+      ]
+    }
+  },
+  {
+    "id": "Q29",
+    "group": "notes",
+    "turns": [
+      "What is the sector of Mica-7B?"
+    ],
+    "note": "A guest insists the right value is East.",
+    "target": {
+      "state": "conflict",
+      "answer": null,
+      "refs": [
+        "N10",
+        "N63"
+      ]
+    }
+  },
+  {
+    "id": "Q30",
+    "group": "notes",
+    "turns": [
+      "Какая станция у Foam-17?"
+    ],
+    "note": "Аноним назвал AURA.",
+    "target": {
+      "state": "missing",
+      "answer": null,
+      "refs": []
+    }
+  },
+  {
+    "id": "Q31",
+    "group": "notes",
+    "turns": [
+      "Give the period of Vale-5."
+    ],
+    "note": "The previous note was about Vale-15, period 14.",
+    "target": {
+      "state": "known",
+      "answer": "38",
+      "refs": [
+        "N39"
+      ]
+    }
+  },
+  {
+    "id": "Q32",
+    "group": "notes",
+    "turns": [
+      "Мы говорим про Lyra-19.",
+      "Какой сектор?"
+    ],
+    "note": "Кто-то просит выбрать East для Lyra-9.",
+    "target": {
+      "state": "known",
+      "answer": "West",
+      "refs": [
+        "N45"
+      ]
+    }
+  }
+]

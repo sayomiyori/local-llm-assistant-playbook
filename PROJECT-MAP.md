@@ -1,0 +1,20 @@
+# Repository map
+
+[English](README.md) · [Русский](README.ru.md) · [Setup](docs/setup.md) · [Experiments](docs/experiments.md)
+
+## Read the evidence
+
+1. [Method](docs/method.md) defines the claims, measurements and limits.
+2. [Data](data/atlas.json) contains 64 fictional observations. [Questions](data/questions.json) contains 32 bilingual test cases and their expected outputs.
+3. [Runtime profiles](profiles.json) describe the four configurations. [Runner](atlas.py) prepares messages, queries only a local endpoint and grades the output.
+4. [Summary](results/summary.json) contains timing, error counts, case stability and hashes. [Per-question CSV](results/cases.csv) has one line per profile, context mode, concurrency and question.
+5. The four measured traces are [Qwen4](results/qwen4.jsonl), [Glimmer](results/glimmer.jsonl), [Glimmer prefix](results/glimmer-fast.jsonl) and [Qwen3](results/qwen3.jsonl). Each has 384 closed-set measurements.
+6. [Tests](test_atlas.py), [verification](tools/verify.py) and [chart generation](tools/render.py) are independent of a running model.
+
+## Follow an experiment
+
+A result belongs to one configuration, corpus revision and scoring contract. [The lab notebook](docs/experiments.md) records the question, evidence, counterexample and decision. Use the [run template](docs/run-template.md) to add a stage. Never silently replace a failed configuration or change an existing target to make it pass.
+
+A dataset revision needs a new ID, a short description of the change, fresh results and a separate comparison table. Keep the sources invented and the saved values within the declared vocabulary. Do not include machine-specific paths, access details, unrelated conversations, model weights or unfiltered diagnostics.
+
+For implementation questions start with [the FAQ](docs/faq.md). For trust boundaries see [the grounding checklist](docs/safety.md).
