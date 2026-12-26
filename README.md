@@ -2,6 +2,13 @@
 
 <img src="assets/hero.svg" width="100%" alt="One GPU. Zero Cloud. Local AI assistant benchmarks for Qwen4, Muse Glimmer and Qwen3 on a single RTX 3090" />
 
+<p align="center">
+  <a href="docs/setup.md"><img src="assets/hardware.svg" width="138" alt="RTX 3090 · 24 GB" /></a>
+  <a href="data/questions.json"><img src="assets/corpus.svg" width="138" alt="32 questions" /></a>
+  <a href="results/summary.json"><img src="assets/samples.svg" width="138" alt="1,536 measurements" /></a>
+  <a href="test_atlas.py"><img src="assets/offline.svg" width="138" alt="Offline tests" /></a>
+</p>
+
 **English** · [Русский](README.ru.md) · [Run it](docs/setup.md) · [Lab notebook](docs/experiments.md) · [FAQ](docs/faq.md) · [Data](results/summary.json)
 
 **Which local LLM makes a reliable AI assistant on one 24 GB GPU?** We tested Qwen4 35B-A3B, Muse Glimmer 1.5 30B and Qwen3 14B AWQ on a fictional astronomy log. The task is simple to explain and surprisingly easy to get wrong. Read the question, identify the object, give its value and cite the exact record. Ask for clarification or report uncertainty when needed.
@@ -25,7 +32,17 @@
 
 Each row has **32 different questions × 3 repeats** with three simultaneous requests. A valid answer needs the right state, literal value and source IDs. The semantic score permits one outer JSON fence. Bare JSON counts unwrapped responses accepted by the closed-set parser. Unrecognized values do not count even when the JSON syntax is valid. Timings are warm local HTTP completions. [Single-request results](docs/experiments.md) · [How we score](docs/method.md) · [Per-question summaries](results/cases.csv)
 
+## How many correct answers arrive within a second?
+
+Count a response only if it is correct and arrives by the deadline. With three clients and local lookup, **92 of 96 Qwen4 responses** were correct and took at most 250 ms each. At one second, Glimmer with a prefix reached 93 and standard Glimmer reached 24. Given enough time, standard Glimmer got all 96 right. [How to read the plot](docs/experiments.md#reading-the-plots)
+
+<img src="assets/latency.svg" width="100%" alt="Correct answers within one second out of 96 lookup attempts. Qwen4 92, Glimmer 24, Glimmer prefix 93, Qwen3 81." />
+
+## Which questions tripped up the models?
+
 **One question explains the gap.** Q16 names Mica-7B and Mica-7, then asks in Russian for the sector of the second object. The correct record is N05, West. Glimmer in prefix mode sometimes returned a conflict citing N10 and N63. Those records do disagree, but they describe the first object. Across the four conditions the prefix profile lost nine answers on that case, all with valid JSON. [Question bank](data/questions.json) · [Source log](data/atlas.json) · [Prefix trace](results/glimmer-fast.jsonl)
+
+<img src="assets/questions.svg" width="100%" alt="Misses out of 384 per profile. Qwen4 14, Glimmer 0, Glimmer prefix 9, Qwen3 78. All nine prefix misses were on Q16." />
 
 ## Run the benchmark locally
 

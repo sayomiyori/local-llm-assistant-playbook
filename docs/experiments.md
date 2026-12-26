@@ -13,6 +13,23 @@ The measurements below are from Night Atlas v1. The hypotheses describe why each
 | Qwen3 14B AWQ | Full | 72/96 | 96/96 | 248 | 297 | 4.12 |
 | Qwen3 14B AWQ | Lookup | 81/96 | 84/96 | 248 | 295 | 3.90 |
 
+## Reading the plots
+
+The [response time comparison](../assets/results.svg) uses a linear millisecond scale. The pass count includes the evidence check. The p95 includes incorrect answers too.
+
+The [deadline curve](../assets/latency.svg) asks how many **correct** answers were available by each point in time. For each profile take the 96 lookup rows at concurrency three. Count every passing row with completion time at or below the threshold. A late or incorrect response contributes zero at that threshold. The time axis doubles at each tick. Each line ends at the total number of correct responses, with a dot at the last correct completion.
+
+| Profile | 250 ms | 500 ms | 1 s | 2 s | 4 s |
+|:--|--:|--:|--:|--:|--:|
+| Qwen4 | 92 | 92 | 92 | 92 | 92 |
+| Glimmer | 0 | 0 | 24 | 90 | 96 |
+| Glimmer prefix | 12 | 51 | 93 | 93 | 93 |
+| Qwen3 | 9 | 81 | 81 | 81 | 81 |
+
+The [miss map](../assets/questions.svg) covers all 1,536 responses. Each question appears in two context modes at two concurrency levels with three repeats. A dot means 12 passes. A number counts failures out of 12. On narrow screens the map sums misses within each [group of eight questions](method.md#evidence-and-cases). Q16 accounts for every prefix failure, while uncertainty accounts for 48 of the 78 Qwen3 misses.
+
+All values are descriptive. Deadlines were applied after the run. No requests were interrupted. [Grouped cases](../results/cases.csv) · [Artwork generator](../tools/render.py)
+
 ## Stage 1 · Does the assistant handle contradictions?
 
 **Setup.** Start with Muse Glimmer 1.5 30B UD-IQ4_XS, a BF16 draft and low effort. Include all 64 records, a source requirement and explicit states for uncertainty. Record both useful answers and unsupported values.

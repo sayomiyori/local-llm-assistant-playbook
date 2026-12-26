@@ -11,6 +11,10 @@
 5. The four measured traces are [Qwen4](results/qwen4.jsonl), [Glimmer](results/glimmer.jsonl), [Glimmer prefix](results/glimmer-fast.jsonl) and [Qwen3](results/qwen3.jsonl). Each has 384 closed-set measurements.
 6. [Tests](test_atlas.py), [verification](tools/verify.py) and [chart generation](tools/render.py) are independent of a running model.
 
+## Read or update the charts
+
+The [plot guide](docs/experiments.md#reading-the-plots) explains the p95 comparison, correct-by-deadline plot and question map. [render.py](tools/render.py) validates the traces and builds the three plots, cover and four linked badges locally with the Python standard library. Run `.venv/bin/python tools/render.py` from the repository root to regenerate them. Run `.venv/bin/python tools/render.py --check` to detect stale SVGs. [Artwork tests](test_artwork.py) check the figures and the links in both READMEs.
+
 ## Follow an experiment
 
 A result belongs to one configuration, corpus revision and scoring contract. [The lab notebook](docs/experiments.md) records the question, evidence, counterexample and decision. Use the [run template](docs/run-template.md) to add a stage. Never silently replace a failed configuration or change an existing target to make it pass.

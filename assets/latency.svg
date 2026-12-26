@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="752" viewBox="0 0 960 752" role="img" aria-labelledby="title description">
+<title id="title">Correct answers by deadline</title>
+<desc id="description">Correct out of 96 at 250 ms, 500 ms, 1 s, 2 s and 4 s. Qwen4 35B-A3B 92, 92, 92, 92, 92. Glimmer 1.5 30B 0, 0, 24, 90, 96. Glimmer · prefix 12, 51, 93, 93, 93. Qwen3 14B AWQ 9, 81, 81, 81, 81.</desc>
+<defs>
+<linearGradient id="sky" x2="95%" y2="100%"><stop stop-color="#181E24"/><stop offset="1" stop-color="#0D1015"/></linearGradient>
+<filter id="film" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" seed="12" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/>
+</filter>
+<clipPath id="frame"><rect width="960" height="752" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)" font-family="Arial,Helvetica,Liberation Sans,sans-serif">
+<rect width="960" height="752" fill="url(#sky)"/>
+<rect width="960" height="752" fill="#888" opacity="0.05" filter="url(#film)"/>
+<style>@media (max-width:600px){.wide{display:none}.compact{display:inline}}</style><g class="wide"><g transform="translate(49 42) rotate(-26) scale(1.0833333333333333)"><circle r="9" stroke="#FF995F" stroke-width="1.8" fill="none"/><path d="M-14 3Q0 5 14 -3M-14 3Q-14 0 -9 -1M14 -3Q14 0 9 1" stroke="#FF995F" stroke-width="1.6" stroke-linecap="round" fill="none"/><circle cx="10.8" cy="-6.9" r="2" fill="#FFF7EA"/></g><text x="78" y="48" text-anchor="start" font-weight="700" letter-spacing="1.6" font-size="17" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">NIGHT ATLAS  /  02</text>
+<text x="922" y="48" text-anchor="end" font-weight="500" letter-spacing="0.7" font-size="16" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">RTX 3090   /   3 CLIENTS</text>
+<text x="33" y="108" text-anchor="start" font-weight="700" letter-spacing="-1.65" font-size="43" fill="#FFF7EA">Correct answers by deadline</text>
+<text x="36" y="147" text-anchor="start" font-weight="500" letter-spacing="0" font-size="21" fill="#B7BEC5">Lookup only. Each line counts correct answers delivered within the time shown.</text>
+<path d="M87.0 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
+<text x="87.0" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">62.5 ms</text>
+<path d="M223.83 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
+<text x="223.83" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">125 ms</text>
+<path d="M360.67 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
+<text x="360.67" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">250 ms</text>
+<path d="M497.5 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
+<text x="497.5" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">500 ms</text>
+<path d="M634.33 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
+<text x="634.33" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1 s</text>
+<path d="M771.17 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
+<text x="771.17" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2 s</text>
+<path d="M908.0 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
+<text x="908.0" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4 s</text>
+<text x="36" y="185" text-anchor="start" font-weight="600" letter-spacing="1.1" font-size="15" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">CORRECT / 96</text>
+<text x="922" y="185" text-anchor="end" font-weight="600" letter-spacing="1.1" font-size="15" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">TIME  /  LOG SCALE</text>
+<text x="64" y="475.0" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
+<path d="M87 469.0H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
+<text x="64" y="411.25" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">24</text>
+<path d="M87 405.25H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
+<text x="64" y="347.5" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">48</text>
+<path d="M87 341.5H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
+<text x="64" y="283.75" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">72</text>
+<path d="M87 277.75H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
+<text x="64" y="220.0" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">96</text>
+<path d="M87 214.0H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
+<text x="378" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">250 ms</text>
+<text x="515" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">500 ms</text>
+<text x="646" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1 s</text>
+<text x="776" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2 s</text>
+<text x="910" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4 s</text>
+<text x="36" y="555" text-anchor="start" font-weight="600" letter-spacing="1.1" font-size="16" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">PROFILE</text>
+<path d="M36 570H924" fill="none" stroke="#323A41" stroke-width="1" opacity="1" />
+<path d="M87 469H139.42V466.34H159.31V463.69H165.77V461.03H181.41V458.38H186.86V455.72H188.06V453.06H188.36V450.41H188.81V447.75H199.14V445.09H200.88V442.44H203.3V439.78H203.63V437.12H203.93V434.47H206.1V431.81H209.25V429.16H211.08V426.5H211.16V423.84H214.01V421.19H215.76V418.53H217.45V415.88H219.89V413.22H220.15V410.56H220.41V407.91H221.29V405.25H221.64V402.59H222.38V399.94H223.06V397.28H224.61V394.62H224.7V391.97H224.97V389.31H225.25V386.66H225.44V384.0H226.52V381.34H227.34V378.69H228.21V376.03H228.24V373.38H230.14V370.72H230.22V368.06H230.75V365.41H231.61V362.75H232.39V360.09H233.06V357.44H233.15V354.78H233.59V352.12H235.22V349.47H235.69V346.81H236.7V344.16H237.4V341.5H238.59V338.84H238.89V336.19H239.35V333.53H240.58V330.88H241.53V328.22H242.99V325.56H243.21V322.91H243.89V320.25H245.58V317.59H246.71V314.94H248.62V312.28H248.81V309.62H249.38V306.97H254.49V304.31H254.54V301.66H254.65V299.0H254.67V296.34H255.07V293.69H255.46V291.03H255.5V288.38H264.06V285.72H270.01V283.06H276.62V280.41H278.57V277.75H278.8V275.09H278.86V272.44H280.26V269.78H283.19V267.12H289.85V264.47H291.43V261.81H291.92V259.16H295.75V256.5H301.26V253.84H311.74V251.19H313.66V248.53H314.44V245.88H324.43V243.22H329.66V240.56H335.42V237.91H339.05V235.25H339.31V232.59H346.11V229.94H348.17V227.28H359.47V224.62H908" fill="none" stroke="#FF995F" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="359.47" cy="224.62" r="5" fill="#FF995F" opacity="1"/><path d="M38 595H80" fill="none" stroke="#FF995F" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="99" y="602" text-anchor="start" font-weight="600" letter-spacing="0" font-size="22" fill="#FFF7EA">Qwen4</text>
+<text x="378" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<text x="515" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<text x="646" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<text x="776" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<text x="910" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<path d="M87 469H547.07V466.34H548.73V463.69H553.26V461.03H558.09V458.38H574.72V455.72H577.1V453.06H587.89V450.41H588.96V447.75H589.19V445.09H593.99V442.44H594.46V439.78H606.15V437.12H608.74V434.47H610.6V431.81H613.37V429.16H617.88V426.5H623.33V423.84H624.66V421.19H625.73V418.53H626.02V415.88H627.41V413.22H629.29V410.56H632.66V407.91H633.59V405.25H634.42V402.59H634.66V399.94H638.46V397.28H638.85V394.62H639.69V391.97H639.74V389.31H640.5V386.66H642.34V384.0H643.94V381.34H645.49V378.69H646.95V376.03H649.96V373.38H650.25V370.72H651.28V368.06H652.22V365.41H658.7V362.75H659.58V360.09H659.88V357.44H660.05V354.78H663.01V352.12H668.15V349.47H668.15V346.81H669.96V344.16H670.72V341.5H672.86V338.84H672.88V336.19H673.01V333.53H673.64V330.88H673.78V328.22H674.42V325.56H675.91V322.91H678.08V320.25H678.33V317.59H678.99V314.94H681.39V312.28H683.49V309.62H687.13V306.97H687.64V304.31H688.03V301.66H688.11V299.0H690.66V296.34H693.86V293.69H693.97V291.03H697.01V288.38H698.2V285.72H700.08V283.06H711.47V280.41H711.73V277.75H712.57V275.09H716.8V272.44H717.33V269.78H723.26V267.12H723.45V264.47H725.66V261.81H729.66V259.16H737.69V256.5H738.0V253.84H738.27V251.19H741.05V248.53H742.85V245.88H743.56V243.22H747.6V240.56H747.66V237.91H755.55V235.25H760.33V232.59H761.82V229.94H772.77V227.28H777.89V224.62H785.59V221.97H786.95V219.31H798.37V216.66H801.89V214.0H908" fill="none" stroke="#82E3DB" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 4"/>
+<circle cx="801.89" cy="214.0" r="5" fill="#82E3DB" opacity="1"/><path d="M38 633H80" fill="none" stroke="#82E3DB" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 4"/>
+<text x="99" y="640" text-anchor="start" font-weight="600" letter-spacing="0" font-size="22" fill="#FFF7EA">Glimmer</text>
+<text x="378" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
+<text x="515" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
+<text x="646" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">24</text>
+<text x="776" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">90</text>
+<text x="910" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">96</text>
+<path d="M87 469H317.92V466.34H318.44V463.69H333.46V461.03H333.98V458.38H340.03V455.72H347.48V453.06H348.76V450.41H350.57V447.75H353.08V445.09H353.94V442.44H359.42V439.78H360.62V437.12H373.03V434.47H379.63V431.81H384.0V429.16H385.41V426.5H392.02V423.84H392.09V421.19H395.13V418.53H395.58V415.88H396.68V413.22H405.4V410.56H408.55V407.91H410.19V405.25H410.65V402.59H411.11V399.94H412.25V397.28H412.82V394.62H416.19V391.97H416.58V389.31H434.91V386.66H439.02V384.0H441.76V381.34H446.01V378.69H448.5V376.03H455.17V373.38H455.39V370.72H456.22V368.06H457.64V365.41H463.41V362.75H464.71V360.09H465.5V357.44H467.63V354.78H470.16V352.12H471.28V349.47H472.97V346.81H473.15V344.16H477.74V341.5H478.27V338.84H480.3V336.19H485.23V333.53H499.89V330.88H501.17V328.22H501.36V325.56H503.03V322.91H503.3V320.25H503.55V317.59H503.71V314.94H512.28V312.28H518.09V309.62H520.16V306.97H522.25V304.31H523.35V301.66H523.55V299.0H523.58V296.34H528.85V293.69H532.2V291.03H541.02V288.38H541.61V285.72H541.72V283.06H547.19V280.41H547.99V277.75H549.33V275.09H551.51V272.44H551.62V269.78H552.11V267.12H556.54V264.47H557.51V261.81H557.92V259.16H557.94V256.5H563.72V253.84H570.46V251.19H570.6V248.53H572.59V245.88H573.58V243.22H586.83V240.56H589.06V237.91H604.57V235.25H611.61V232.59H611.79V229.94H621.44V227.28H621.55V224.62H624.9V221.97H908" fill="none" stroke="#A6BAFF" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<circle cx="624.9" cy="221.97" r="5" fill="#A6BAFF" opacity="1"/><path d="M38 671H80" fill="none" stroke="#A6BAFF" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<text x="99" y="678" text-anchor="start" font-weight="600" letter-spacing="0" font-size="22" fill="#FFF7EA">Glimmer prefix</text>
+<text x="378" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
+<text x="515" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">51</text>
+<text x="646" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
+<text x="776" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
+<text x="910" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
+<path d="M87 469H305.82V466.34H336.15V463.69H336.79V461.03H338.76V458.38H338.86V455.72H355.07V453.06H355.39V450.41H356.94V447.75H358.33V445.09H361.29V442.44H362.48V439.78H364.14V437.12H364.32V434.47H365.18V431.81H365.28V429.16H365.83V426.5H366.72V423.84H366.85V421.19H366.88V418.53H366.97V415.88H367.13V413.22H367.79V410.56H368.13V407.91H368.21V405.25H368.43V402.59H368.43V399.94H371.03V397.28H371.49V394.62H371.57V391.97H371.57V389.31H371.61V386.66H371.83V384.0H373.0V381.34H373.1V378.69H373.47V376.03H373.69V373.38H373.95V370.72H374.08V368.06H374.35V365.41H374.55V362.75H374.7V360.09H374.86V357.44H374.88V354.78H375.73V352.12H376.79V349.47H376.86V346.81H376.87V344.16H377.43V341.5H377.53V338.84H378.36V336.19H378.95V333.53H379.27V330.88H379.3V328.22H379.67V325.56H380.9V322.91H381.16V320.25H381.24V317.59H381.25V314.94H381.5V312.28H381.69V309.62H381.91V306.97H382.17V304.31H383.11V301.66H389.48V299.0H392.21V296.34H400.89V293.69H401.76V291.03H403.44V288.38H405.45V285.72H407.12V283.06H409.56V280.41H411.12V277.75H411.78V275.09H412.12V272.44H412.34V269.78H412.56V267.12H412.7V264.47H413.48V261.81H414.44V259.16H415.48V256.5H423.34V253.84H908" fill="none" stroke="#FFDB7C" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<circle cx="423.34" cy="253.84" r="5" fill="#FFDB7C" opacity="1"/><path d="M38 709H80" fill="none" stroke="#FFDB7C" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="99" y="716" text-anchor="start" font-weight="600" letter-spacing="0" font-size="22" fill="#FFF7EA">Qwen3</text>
+<text x="378" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">9</text>
+<text x="515" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
+<text x="646" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
+<text x="776" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
+<text x="910" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
+</g><g class="compact" display="none"><text x="36" y="78" text-anchor="start" font-weight="700" letter-spacing="-1.6" font-size="48" fill="#FFF7EA">Correct answers by deadline</text>
+<text x="36" y="139" text-anchor="start" font-weight="500" letter-spacing="0" font-size="34" fill="#B7BEC5">Lookup · 3 clients · 96 attempts per profile</text>
+<text x="454" y="238" text-anchor="end" font-weight="500" letter-spacing="0" font-size="33" fill="#B7BEC5">250 ms</text>
+<text x="615" y="238" text-anchor="end" font-weight="500" letter-spacing="0" font-size="33" fill="#B7BEC5">500 ms</text>
+<text x="765" y="238" text-anchor="end" font-weight="500" letter-spacing="0" font-size="33" fill="#B7BEC5">1 s</text>
+<text x="915" y="238" text-anchor="end" font-weight="500" letter-spacing="0" font-size="33" fill="#B7BEC5">2 s</text>
+<path d="M36 268H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
+<text x="36" y="339" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Qwen4</text>
+<text x="454" y="339" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<path d="M348 359h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M348 359h101.6" fill="none" stroke="#FF995F" stroke-width="7" opacity="1" />
+<text x="615" y="339" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<path d="M509 359h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M509 359h101.6" fill="none" stroke="#FF995F" stroke-width="7" opacity="1" />
+<text x="765" y="339" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<path d="M659 359h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M659 359h101.6" fill="none" stroke="#FF995F" stroke-width="7" opacity="1" />
+<text x="915" y="339" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
+<path d="M809 359h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M809 359h101.6" fill="none" stroke="#FF995F" stroke-width="7" opacity="1" />
+<path d="M36 386H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
+<text x="36" y="457" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Glimmer</text>
+<text x="454" y="457" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
+<path d="M348 477h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<text x="615" y="457" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
+<path d="M509 477h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<text x="765" y="457" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">24</text>
+<path d="M659 477h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M659 477h26.5" fill="none" stroke="#82E3DB" stroke-width="7" opacity="1" />
+<text x="915" y="457" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">90</text>
+<path d="M809 477h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M809 477h99.4" fill="none" stroke="#82E3DB" stroke-width="7" opacity="1" />
+<path d="M36 504H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
+<text x="36" y="575" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Glimmer prefix</text>
+<text x="454" y="575" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
+<path d="M348 595h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M348 595h13.2" fill="none" stroke="#A6BAFF" stroke-width="7" opacity="1" />
+<text x="615" y="575" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">51</text>
+<path d="M509 595h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M509 595h56.3" fill="none" stroke="#A6BAFF" stroke-width="7" opacity="1" />
+<text x="765" y="575" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
+<path d="M659 595h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M659 595h102.7" fill="none" stroke="#A6BAFF" stroke-width="7" opacity="1" />
+<text x="915" y="575" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
+<path d="M809 595h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M809 595h102.7" fill="none" stroke="#A6BAFF" stroke-width="7" opacity="1" />
+<path d="M36 622H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
+<text x="36" y="693" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Qwen3</text>
+<text x="454" y="693" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">9</text>
+<path d="M348 713h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M348 713h9.9" fill="none" stroke="#FFDB7C" stroke-width="7" opacity="1" />
+<text x="615" y="693" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
+<path d="M509 713h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M509 713h89.4" fill="none" stroke="#FFDB7C" stroke-width="7" opacity="1" />
+<text x="765" y="693" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
+<path d="M659 713h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M659 713h89.4" fill="none" stroke="#FFDB7C" stroke-width="7" opacity="1" />
+<text x="915" y="693" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
+<path d="M809 713h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
+<path d="M809 713h89.4" fill="none" stroke="#FFDB7C" stroke-width="7" opacity="1" />
+</g></g>
+<rect x=".5" y=".5" width="959" height="751" rx="18" fill="none" stroke="#92A5BA" stroke-opacity=".23"/>
+</svg>
