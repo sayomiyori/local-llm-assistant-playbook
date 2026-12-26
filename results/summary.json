@@ -1,8 +1,8 @@
 {
-  "suite": "Night Atlas v1",
+  "suite": "Local LLM Assistant Playbook v1",
   "inputs_sha256": {
-    "atlas.py": "72c997b1b944956c2ef792636965c88b49f1bb929ca8f1c7171a521e4e9ba2c9",
-    "profiles.json": "fa5a3a7f843a8bd495e102ae4a3c04af876396d7193aee08bab735c4a276ab18",
+    "atlas.py": "8ed7efe8932ca907629cbeb4660ca3e407f33859fc3e8cfa0c2671870c2297f3",
+    "profiles.json": "ef5cacff6255ac484d9b269cafafd9839c4aa117f64d4c3921b5b75e33b5b834",
     "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
     "data/questions.json": "335fb61a23fd9d16b92bc69d7b4ab271bd8efa34dbf30efe41f7224d8e9890d9"
   },

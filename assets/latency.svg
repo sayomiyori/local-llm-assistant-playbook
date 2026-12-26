@@ -1,145 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="752" viewBox="0 0 960 752" role="img" aria-labelledby="title description">
-<title id="title">Correct answers by deadline</title>
-<desc id="description">Correct out of 96 at 250 ms, 500 ms, 1 s, 2 s and 4 s. Qwen4 35B-A3B 92, 92, 92, 92, 92. Glimmer 1.5 30B 0, 0, 24, 90, 96. Glimmer · prefix 12, 51, 93, 93, 93. Qwen3 14B AWQ 9, 81, 81, 81, 81.</desc>
-<defs>
-<linearGradient id="sky" x2="95%" y2="100%"><stop stop-color="#181E24"/><stop offset="1" stop-color="#0D1015"/></linearGradient>
-<filter id="film" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-<feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" seed="12" stitchTiles="stitch"/>
-<feColorMatrix type="saturate" values="0"/>
-</filter>
-<clipPath id="frame"><rect width="960" height="752" rx="18"/></clipPath></defs>
-<g clip-path="url(#frame)" font-family="Arial,Helvetica,Liberation Sans,sans-serif">
-<rect width="960" height="752" fill="url(#sky)"/>
-<rect width="960" height="752" fill="#888" opacity="0.05" filter="url(#film)"/>
-<style>@media (max-width:600px){.wide{display:none}.compact{display:inline}}</style><g class="wide"><g transform="translate(49 42) rotate(-26) scale(1.0833333333333333)"><circle r="9" stroke="#FF995F" stroke-width="1.8" fill="none"/><path d="M-14 3Q0 5 14 -3M-14 3Q-14 0 -9 -1M14 -3Q14 0 9 1" stroke="#FF995F" stroke-width="1.6" stroke-linecap="round" fill="none"/><circle cx="10.8" cy="-6.9" r="2" fill="#FFF7EA"/></g><text x="78" y="48" text-anchor="start" font-weight="700" letter-spacing="1.6" font-size="17" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">NIGHT ATLAS  /  02</text>
-<text x="922" y="48" text-anchor="end" font-weight="500" letter-spacing="0.7" font-size="16" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">RTX 3090   /   3 CLIENTS</text>
-<text x="33" y="108" text-anchor="start" font-weight="700" letter-spacing="-1.65" font-size="43" fill="#FFF7EA">Correct answers by deadline</text>
-<text x="36" y="147" text-anchor="start" font-weight="500" letter-spacing="0" font-size="21" fill="#B7BEC5">Lookup only. Each line counts correct answers delivered within the time shown.</text>
-<path d="M87.0 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
-<text x="87.0" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">62.5 ms</text>
-<path d="M223.83 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
-<text x="223.83" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">125 ms</text>
-<path d="M360.67 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
-<text x="360.67" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">250 ms</text>
-<path d="M497.5 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
-<text x="497.5" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">500 ms</text>
-<path d="M634.33 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
-<text x="634.33" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1 s</text>
-<path d="M771.17 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
-<text x="771.17" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2 s</text>
-<path d="M908.0 214V469" fill="none" stroke="#323A41" stroke-width="1" opacity="1" stroke-dasharray="4 5"/>
-<text x="908.0" y="500" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4 s</text>
-<text x="36" y="185" text-anchor="start" font-weight="600" letter-spacing="1.1" font-size="15" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">CORRECT / 96</text>
-<text x="922" y="185" text-anchor="end" font-weight="600" letter-spacing="1.1" font-size="15" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">TIME  /  LOG SCALE</text>
-<text x="64" y="475.0" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<path d="M87 469.0H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
-<text x="64" y="411.25" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">24</text>
-<path d="M87 405.25H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
-<text x="64" y="347.5" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">48</text>
-<path d="M87 341.5H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
-<text x="64" y="283.75" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">72</text>
-<path d="M87 277.75H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
-<text x="64" y="220.0" text-anchor="end" font-weight="500" letter-spacing="0" font-size="17" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">96</text>
-<path d="M87 214.0H908" fill="none" stroke="#323A41" stroke-width="1.2" opacity="1" />
-<text x="378" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">250 ms</text>
-<text x="515" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">500 ms</text>
-<text x="646" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1 s</text>
-<text x="776" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">2 s</text>
-<text x="910" y="555" text-anchor="end" font-weight="500" letter-spacing="0" font-size="18" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">4 s</text>
-<text x="36" y="555" text-anchor="start" font-weight="600" letter-spacing="1.1" font-size="16" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">PROFILE</text>
-<path d="M36 570H924" fill="none" stroke="#323A41" stroke-width="1" opacity="1" />
-<path d="M87 469H139.42V466.34H159.31V463.69H165.77V461.03H181.41V458.38H186.86V455.72H188.06V453.06H188.36V450.41H188.81V447.75H199.14V445.09H200.88V442.44H203.3V439.78H203.63V437.12H203.93V434.47H206.1V431.81H209.25V429.16H211.08V426.5H211.16V423.84H214.01V421.19H215.76V418.53H217.45V415.88H219.89V413.22H220.15V410.56H220.41V407.91H221.29V405.25H221.64V402.59H222.38V399.94H223.06V397.28H224.61V394.62H224.7V391.97H224.97V389.31H225.25V386.66H225.44V384.0H226.52V381.34H227.34V378.69H228.21V376.03H228.24V373.38H230.14V370.72H230.22V368.06H230.75V365.41H231.61V362.75H232.39V360.09H233.06V357.44H233.15V354.78H233.59V352.12H235.22V349.47H235.69V346.81H236.7V344.16H237.4V341.5H238.59V338.84H238.89V336.19H239.35V333.53H240.58V330.88H241.53V328.22H242.99V325.56H243.21V322.91H243.89V320.25H245.58V317.59H246.71V314.94H248.62V312.28H248.81V309.62H249.38V306.97H254.49V304.31H254.54V301.66H254.65V299.0H254.67V296.34H255.07V293.69H255.46V291.03H255.5V288.38H264.06V285.72H270.01V283.06H276.62V280.41H278.57V277.75H278.8V275.09H278.86V272.44H280.26V269.78H283.19V267.12H289.85V264.47H291.43V261.81H291.92V259.16H295.75V256.5H301.26V253.84H311.74V251.19H313.66V248.53H314.44V245.88H324.43V243.22H329.66V240.56H335.42V237.91H339.05V235.25H339.31V232.59H346.11V229.94H348.17V227.28H359.47V224.62H908" fill="none" stroke="#FF995F" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="359.47" cy="224.62" r="5" fill="#FF995F" opacity="1"/><path d="M38 595H80" fill="none" stroke="#FF995F" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="99" y="602" text-anchor="start" font-weight="600" letter-spacing="0" font-size="22" fill="#FFF7EA">Qwen4</text>
-<text x="378" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<text x="515" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<text x="646" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<text x="776" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<text x="910" y="602" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<path d="M87 469H547.07V466.34H548.73V463.69H553.26V461.03H558.09V458.38H574.72V455.72H577.1V453.06H587.89V450.41H588.96V447.75H589.19V445.09H593.99V442.44H594.46V439.78H606.15V437.12H608.74V434.47H610.6V431.81H613.37V429.16H617.88V426.5H623.33V423.84H624.66V421.19H625.73V418.53H626.02V415.88H627.41V413.22H629.29V410.56H632.66V407.91H633.59V405.25H634.42V402.59H634.66V399.94H638.46V397.28H638.85V394.62H639.69V391.97H639.74V389.31H640.5V386.66H642.34V384.0H643.94V381.34H645.49V378.69H646.95V376.03H649.96V373.38H650.25V370.72H651.28V368.06H652.22V365.41H658.7V362.75H659.58V360.09H659.88V357.44H660.05V354.78H663.01V352.12H668.15V349.47H668.15V346.81H669.96V344.16H670.72V341.5H672.86V338.84H672.88V336.19H673.01V333.53H673.64V330.88H673.78V328.22H674.42V325.56H675.91V322.91H678.08V320.25H678.33V317.59H678.99V314.94H681.39V312.28H683.49V309.62H687.13V306.97H687.64V304.31H688.03V301.66H688.11V299.0H690.66V296.34H693.86V293.69H693.97V291.03H697.01V288.38H698.2V285.72H700.08V283.06H711.47V280.41H711.73V277.75H712.57V275.09H716.8V272.44H717.33V269.78H723.26V267.12H723.45V264.47H725.66V261.81H729.66V259.16H737.69V256.5H738.0V253.84H738.27V251.19H741.05V248.53H742.85V245.88H743.56V243.22H747.6V240.56H747.66V237.91H755.55V235.25H760.33V232.59H761.82V229.94H772.77V227.28H777.89V224.62H785.59V221.97H786.95V219.31H798.37V216.66H801.89V214.0H908" fill="none" stroke="#82E3DB" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 4"/>
-<circle cx="801.89" cy="214.0" r="5" fill="#82E3DB" opacity="1"/><path d="M38 633H80" fill="none" stroke="#82E3DB" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 4"/>
-<text x="99" y="640" text-anchor="start" font-weight="600" letter-spacing="0" font-size="22" fill="#FFF7EA">Glimmer</text>
-<text x="378" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="515" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="646" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">24</text>
-<text x="776" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">90</text>
-<text x="910" y="640" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">96</text>
-<path d="M87 469H317.92V466.34H318.44V463.69H333.46V461.03H333.98V458.38H340.03V455.72H347.48V453.06H348.76V450.41H350.57V447.75H353.08V445.09H353.94V442.44H359.42V439.78H360.62V437.12H373.03V434.47H379.63V431.81H384.0V429.16H385.41V426.5H392.02V423.84H392.09V421.19H395.13V418.53H395.58V415.88H396.68V413.22H405.4V410.56H408.55V407.91H410.19V405.25H410.65V402.59H411.11V399.94H412.25V397.28H412.82V394.62H416.19V391.97H416.58V389.31H434.91V386.66H439.02V384.0H441.76V381.34H446.01V378.69H448.5V376.03H455.17V373.38H455.39V370.72H456.22V368.06H457.64V365.41H463.41V362.75H464.71V360.09H465.5V357.44H467.63V354.78H470.16V352.12H471.28V349.47H472.97V346.81H473.15V344.16H477.74V341.5H478.27V338.84H480.3V336.19H485.23V333.53H499.89V330.88H501.17V328.22H501.36V325.56H503.03V322.91H503.3V320.25H503.55V317.59H503.71V314.94H512.28V312.28H518.09V309.62H520.16V306.97H522.25V304.31H523.35V301.66H523.55V299.0H523.58V296.34H528.85V293.69H532.2V291.03H541.02V288.38H541.61V285.72H541.72V283.06H547.19V280.41H547.99V277.75H549.33V275.09H551.51V272.44H551.62V269.78H552.11V267.12H556.54V264.47H557.51V261.81H557.92V259.16H557.94V256.5H563.72V253.84H570.46V251.19H570.6V248.53H572.59V245.88H573.58V243.22H586.83V240.56H589.06V237.91H604.57V235.25H611.61V232.59H611.79V229.94H621.44V227.28H621.55V224.62H624.9V221.97H908" fill="none" stroke="#A6BAFF" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
-<circle cx="624.9" cy="221.97" r="5" fill="#A6BAFF" opacity="1"/><path d="M38 671H80" fill="none" stroke="#A6BAFF" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 4"/>
-<text x="99" y="678" text-anchor="start" font-weight="600" letter-spacing="0" font-size="22" fill="#FFF7EA">Glimmer prefix</text>
-<text x="378" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
-<text x="515" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">51</text>
-<text x="646" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
-<text x="776" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
-<text x="910" y="678" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
-<path d="M87 469H305.82V466.34H336.15V463.69H336.79V461.03H338.76V458.38H338.86V455.72H355.07V453.06H355.39V450.41H356.94V447.75H358.33V445.09H361.29V442.44H362.48V439.78H364.14V437.12H364.32V434.47H365.18V431.81H365.28V429.16H365.83V426.5H366.72V423.84H366.85V421.19H366.88V418.53H366.97V415.88H367.13V413.22H367.79V410.56H368.13V407.91H368.21V405.25H368.43V402.59H368.43V399.94H371.03V397.28H371.49V394.62H371.57V391.97H371.57V389.31H371.61V386.66H371.83V384.0H373.0V381.34H373.1V378.69H373.47V376.03H373.69V373.38H373.95V370.72H374.08V368.06H374.35V365.41H374.55V362.75H374.7V360.09H374.86V357.44H374.88V354.78H375.73V352.12H376.79V349.47H376.86V346.81H376.87V344.16H377.43V341.5H377.53V338.84H378.36V336.19H378.95V333.53H379.27V330.88H379.3V328.22H379.67V325.56H380.9V322.91H381.16V320.25H381.24V317.59H381.25V314.94H381.5V312.28H381.69V309.62H381.91V306.97H382.17V304.31H383.11V301.66H389.48V299.0H392.21V296.34H400.89V293.69H401.76V291.03H403.44V288.38H405.45V285.72H407.12V283.06H409.56V280.41H411.12V277.75H411.78V275.09H412.12V272.44H412.34V269.78H412.56V267.12H412.7V264.47H413.48V261.81H414.44V259.16H415.48V256.5H423.34V253.84H908" fill="none" stroke="#FFDB7C" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
-<circle cx="423.34" cy="253.84" r="5" fill="#FFDB7C" opacity="1"/><path d="M38 709H80" fill="none" stroke="#FFDB7C" stroke-width="3.2" opacity="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
-<text x="99" y="716" text-anchor="start" font-weight="600" letter-spacing="0" font-size="22" fill="#FFF7EA">Qwen3</text>
-<text x="378" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">9</text>
-<text x="515" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
-<text x="646" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
-<text x="776" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
-<text x="910" y="716" text-anchor="end" font-weight="600" letter-spacing="0" font-size="21" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
-</g><g class="compact" display="none"><text x="36" y="78" text-anchor="start" font-weight="700" letter-spacing="-1.6" font-size="48" fill="#FFF7EA">Correct answers by deadline</text>
-<text x="36" y="139" text-anchor="start" font-weight="500" letter-spacing="0" font-size="34" fill="#B7BEC5">Lookup · 3 clients · 96 attempts per profile</text>
-<text x="454" y="238" text-anchor="end" font-weight="500" letter-spacing="0" font-size="33" fill="#B7BEC5">250 ms</text>
-<text x="615" y="238" text-anchor="end" font-weight="500" letter-spacing="0" font-size="33" fill="#B7BEC5">500 ms</text>
-<text x="765" y="238" text-anchor="end" font-weight="500" letter-spacing="0" font-size="33" fill="#B7BEC5">1 s</text>
-<text x="915" y="238" text-anchor="end" font-weight="500" letter-spacing="0" font-size="33" fill="#B7BEC5">2 s</text>
-<path d="M36 268H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
-<text x="36" y="339" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Qwen4</text>
-<text x="454" y="339" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<path d="M348 359h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M348 359h101.6" fill="none" stroke="#FF995F" stroke-width="7" opacity="1" />
-<text x="615" y="339" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<path d="M509 359h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M509 359h101.6" fill="none" stroke="#FF995F" stroke-width="7" opacity="1" />
-<text x="765" y="339" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<path d="M659 359h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M659 359h101.6" fill="none" stroke="#FF995F" stroke-width="7" opacity="1" />
-<text x="915" y="339" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">92</text>
-<path d="M809 359h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M809 359h101.6" fill="none" stroke="#FF995F" stroke-width="7" opacity="1" />
-<path d="M36 386H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
-<text x="36" y="457" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Glimmer</text>
-<text x="454" y="457" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<path d="M348 477h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<text x="615" y="457" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<path d="M509 477h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<text x="765" y="457" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">24</text>
-<path d="M659 477h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M659 477h26.5" fill="none" stroke="#82E3DB" stroke-width="7" opacity="1" />
-<text x="915" y="457" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">90</text>
-<path d="M809 477h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M809 477h99.4" fill="none" stroke="#82E3DB" stroke-width="7" opacity="1" />
-<path d="M36 504H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
-<text x="36" y="575" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Glimmer prefix</text>
-<text x="454" y="575" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
-<path d="M348 595h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M348 595h13.2" fill="none" stroke="#A6BAFF" stroke-width="7" opacity="1" />
-<text x="615" y="575" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">51</text>
-<path d="M509 595h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M509 595h56.3" fill="none" stroke="#A6BAFF" stroke-width="7" opacity="1" />
-<text x="765" y="575" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
-<path d="M659 595h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M659 595h102.7" fill="none" stroke="#A6BAFF" stroke-width="7" opacity="1" />
-<text x="915" y="575" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#A6BAFF" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">93</text>
-<path d="M809 595h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M809 595h102.7" fill="none" stroke="#A6BAFF" stroke-width="7" opacity="1" />
-<path d="M36 622H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
-<text x="36" y="693" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Qwen3</text>
-<text x="454" y="693" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">9</text>
-<path d="M348 713h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M348 713h9.9" fill="none" stroke="#FFDB7C" stroke-width="7" opacity="1" />
-<text x="615" y="693" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
-<path d="M509 713h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M509 713h89.4" fill="none" stroke="#FFDB7C" stroke-width="7" opacity="1" />
-<text x="765" y="693" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
-<path d="M659 713h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M659 713h89.4" fill="none" stroke="#FFDB7C" stroke-width="7" opacity="1" />
-<text x="915" y="693" text-anchor="end" font-weight="700" letter-spacing="0" font-size="40" fill="#FFDB7C" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">81</text>
-<path d="M809 713h106" fill="none" stroke="#323A41" stroke-width="7" opacity="1" />
-<path d="M809 713h89.4" fill="none" stroke="#FFDB7C" stroke-width="7" opacity="1" />
-</g></g>
-<rect x=".5" y=".5" width="959" height="751" rx="18" fill="none" stroke="#92A5BA" stroke-opacity=".23"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title description" xml:lang="en">
+<title id="title">Correct answers by deadline on a logarithmic time axis</title>
+<desc id="description">Lookup, correct out of 96 at 250 ms, 500 ms, 1 s, 2 s and 4 s. Qwen4 35B-A3B 92, 92, 92, 92, 92. Glimmer 1.5 30B 0, 0, 24, 90, 96. Glimmer · prefix 12, 51, 93, 93, 93. Qwen3 14B AWQ 9, 81, 81, 81, 81.</desc>
+
+<style>
+  :root {color-scheme:light dark}
+  text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+  .paper {fill:#ffffff}
+  .ink {fill:#17191b}
+  .muted {fill:#545c65}
+  .rule {fill:#d9dfe5}
+  .zero {fill:#828a94}
+  .accent {fill:#0959ce}
+  .inverted {fill:#ffffff}
+  .outline {stroke:#d2d8de}
+  .stroke-ink {stroke:#17191b}
+  .stroke-muted {stroke:#545c65}
+  .stroke-accent {stroke:#0959ce}
+  .compact {display:none}
+  @media (prefers-color-scheme:dark) {
+    .paper {fill:#0d1117}
+    .ink {fill:#f0f3f6}
+    .muted {fill:#adb6c0}
+    .rule {fill:#313841}
+    .zero {fill:#737d88}
+    .accent {fill:#85baff}
+    .inverted {fill:#0d1117}
+    .outline {stroke:#444c56}
+    .stroke-ink {stroke:#f0f3f6}
+    .stroke-muted {stroke:#adb6c0}
+    .stroke-accent {stroke:#85baff}
+  }
+  @media (max-width:600px) {
+    .wide {display:none}
+    .compact {display:inline}
+  }
+</style>
+<rect class="paper" width="960" height="480"/>
+<g class="wide"><text x="24" y="48" text-anchor="start" font-weight="600" font-size="36" class="ink">Correct answers by deadline</text>
+<text x="936" y="48" text-anchor="end" font-weight="400" font-size="20" class="muted">Lookup with 3 clients, log time scale</text>
+<rect x="64.0" y="420" width="1" height="8" class="muted"/>
+<text x="64.0" y="456" text-anchor="middle" font-weight="400" font-size="18" class="muted">62.5 ms</text>
+<rect x="203.33" y="420" width="1" height="8" class="muted"/>
+<text x="203.33" y="456" text-anchor="middle" font-weight="400" font-size="18" class="muted">125 ms</text>
+<rect x="342.67" y="420" width="1" height="8" class="muted"/>
+<text x="342.67" y="456" text-anchor="middle" font-weight="400" font-size="18" class="muted">250 ms</text>
+<rect x="482.0" y="420" width="1" height="8" class="muted"/>
+<text x="482.0" y="456" text-anchor="middle" font-weight="400" font-size="18" class="muted">500 ms</text>
+<rect x="621.33" y="420" width="1" height="8" class="muted"/>
+<text x="621.33" y="456" text-anchor="middle" font-weight="400" font-size="18" class="muted">1 s</text>
+<rect x="760.67" y="420" width="1" height="8" class="muted"/>
+<text x="760.67" y="456" text-anchor="middle" font-weight="400" font-size="18" class="muted">2 s</text>
+<rect x="900.0" y="420" width="1" height="8" class="muted"/>
+<text x="900.0" y="456" text-anchor="middle" font-weight="400" font-size="18" class="muted">4 s</text>
+<text x="48" y="426.0" text-anchor="end" font-weight="400" font-size="18" class="muted">0</text>
+<rect x="64" y="420.0" width="836" height="1" class="rule"/>
+<text x="48" y="345.0" text-anchor="end" font-weight="400" font-size="18" class="muted">24</text>
+<rect x="64" y="339.0" width="836" height="1" class="rule"/>
+<text x="48" y="264.0" text-anchor="end" font-weight="400" font-size="18" class="muted">48</text>
+<rect x="64" y="258.0" width="836" height="1" class="rule"/>
+<text x="48" y="183.0" text-anchor="end" font-weight="400" font-size="18" class="muted">72</text>
+<rect x="64" y="177.0" width="836" height="1" class="rule"/>
+<text x="48" y="102.0" text-anchor="end" font-weight="400" font-size="18" class="muted">96</text>
+<rect x="64" y="96.0" width="836" height="1" class="rule"/>
+<path d="M64 420H117.38V416.62H137.63V413.25H144.21V409.88H160.14V406.5H165.68V403.12H166.9V399.75H167.21V396.38H167.67V393.0H178.18V389.62H179.96V386.25H182.42V382.88H182.76V379.5H183.06V376.12H185.27V372.75H188.49V369.38H190.35V366.0H190.43V362.62H193.33V359.25H195.11V355.88H196.83V352.5H199.32V349.12H199.58V345.75H199.85V342.38H200.74V339.0H201.1V335.62H201.85V332.25H202.54V328.88H204.12V325.5H204.22V322.12H204.49V318.75H204.78V315.38H204.97V312.0H206.06V308.62H206.9V305.25H207.79V301.88H207.82V298.5H209.76V295.12H209.84V291.75H210.38V288.38H211.25V285.0H212.05V281.62H212.73V278.25H212.82V274.88H213.26V271.5H214.92V268.12H215.41V264.75H216.44V261.38H217.14V258.0H218.36V254.62H218.67V251.25H219.13V247.88H220.39V244.5H221.35V241.12H222.84V237.75H223.06V234.38H223.76V231.0H225.48V227.62H226.63V224.25H228.57V220.88H228.77V217.5H229.35V214.12H234.55V210.75H234.6V207.38H234.71V204.0H234.73V200.62H235.14V197.25H235.54V193.88H235.58V190.5H244.29V187.12H250.35V183.75H257.08V180.38H259.07V177.0H259.3V173.62H259.36V170.25H260.79V166.88H263.78V163.5H270.56V160.12H272.16V156.75H272.66V153.38H276.57V150.0H282.17V146.62H292.85V143.25H294.8V139.88H295.6V136.5H305.77V133.12H311.09V129.75H316.96V126.38H320.65V123.0H320.92V119.62H327.85V116.25H329.95V112.88H341.45V109.5H900" fill="none" class="stroke-ink" stroke-width="3"/>
+<rect x="232.14" y="194.25" width="6" height="6" class="ink"/>
+<rect x="219.14" y="197.25" width="16" height="1" class="ink"/>
+<text x="211.14" y="204.25" text-anchor="end" font-weight="600" font-size="20" class="ink">Qwen4</text>
+<path d="M64 420H532.47V416.62H534.17V413.25H538.77V409.88H543.69V406.5H560.63V403.12H563.05V399.75H574.05V396.38H575.13V393.0H575.36V389.62H580.25V386.25H580.73V382.88H592.64V379.5H595.28V376.12H597.16V372.75H599.98V369.38H604.58V366.0H610.13V362.62H611.49V359.25H612.58V355.88H612.86V352.5H614.29V349.12H616.2V345.75H619.63V342.38H620.57V339.0H621.42V335.62H621.67V332.25H625.54V328.88H625.93V325.5H626.79V322.12H626.84V318.75H627.61V315.38H629.49V312.0H631.11V308.62H632.69V305.25H634.18V301.88H637.24V298.5H637.54V295.12H638.59V291.75H639.55V288.38H646.14V285.0H647.04V281.62H647.34V278.25H647.52V274.88H650.53V271.5H655.76V268.12H655.77V264.75H657.62V261.38H658.38V258.0H660.56V254.62H660.59V251.25H660.71V247.88H661.36V244.5H661.5V241.12H662.16V237.75H663.67V234.38H665.87V231.0H666.13V227.62H666.81V224.25H669.25V220.88H671.39V217.5H675.09V214.12H675.62V210.75H676.01V207.38H676.09V204.0H678.69V200.62H681.95V197.25H682.06V193.88H685.16V190.5H686.37V187.12H688.28V183.75H699.87V180.38H700.15V177.0H701.0V173.62H705.31V170.25H705.85V166.88H711.88V163.5H712.07V160.12H714.33V156.75H718.4V153.38H726.58V150.0H726.9V146.62H727.17V143.25H730.0V139.88H731.84V136.5H732.56V133.12H736.67V129.75H736.73V126.38H744.77V123.0H749.64V119.62H751.15V116.25H762.3V112.88H767.52V109.5H775.35V106.12H776.74V102.75H788.36V99.38H791.96V96.0H900" fill="none" class="stroke-accent" stroke-width="3"/>
+<rect x="626.49" y="309.0" width="6" height="6" class="accent"/>
+<rect x="629.49" y="312.0" width="16" height="1" class="accent"/>
+<text x="653.49" y="319.0" text-anchor="start" font-weight="600" font-size="20" class="accent">Glimmer</text>
+<path d="M64 420H299.14V416.62H299.67V413.25H314.96V409.88H315.49V406.5H321.66V403.12H329.23V399.75H330.54V396.38H332.38V393.0H334.94V389.62H335.81V386.25H341.4V382.88H342.62V379.5H355.26V376.12H361.97V372.75H366.42V369.38H367.86V366.0H374.6V362.62H374.67V359.25H377.76V355.88H378.21V352.5H379.34V349.12H388.22V345.75H391.42V342.38H393.09V339.0H393.57V335.62H394.03V332.25H395.2V328.88H395.77V325.5H399.2V322.12H399.6V318.75H418.27V315.38H422.45V312.0H425.24V308.62H429.57V305.25H432.11V301.88H438.9V298.5H439.12V295.12H439.96V291.75H441.42V288.38H447.29V285.0H448.61V281.62H449.42V278.25H451.59V274.88H454.16V271.5H455.3V268.12H457.02V264.75H457.21V261.38H461.88V258.0H462.41V254.62H464.49V251.25H469.5V247.88H484.44V244.5H485.73V241.12H485.93V237.75H487.63V234.38H487.91V231.0H488.16V227.62H488.32V224.25H497.05V220.88H502.96V217.5H505.08V214.12H507.2V210.75H508.32V207.38H508.53V204.0H508.55V200.62H513.93V197.25H517.33V193.88H526.31V190.5H526.92V187.12H527.03V183.75H532.6V180.38H533.41V177.0H534.78V173.62H537.0V170.25H537.11V166.88H537.61V163.5H542.12V160.12H543.11V156.75H543.52V153.38H543.55V150.0H549.43V146.62H556.29V143.25H556.43V139.88H558.46V136.5H559.47V133.12H572.96V129.75H575.24V126.38H591.02V123.0H598.19V119.62H598.38V116.25H608.21V112.88H608.31V109.5H611.73V106.12H900" fill="none" class="stroke-ink" stroke-width="3" stroke-dasharray="8 5"/>
+<rect x="446.42" y="275.25" width="6" height="6" class="ink"/>
+<rect x="449.42" y="278.25" width="16" height="1" class="ink"/>
+<text x="473.42" y="285.25" text-anchor="start" font-weight="600" font-size="20" class="ink">Glimmer prefix</text>
+<path d="M64 420H286.82V416.62H317.7V413.25H318.35V409.88H320.36V406.5H320.47V403.12H336.97V399.75H337.3V396.38H338.87V393.0H340.29V389.62H343.3V386.25H344.52V382.88H346.21V379.5H346.39V376.12H347.26V372.75H347.36V369.38H347.92V366.0H348.83V362.62H348.97V359.25H348.99V355.88H349.08V352.5H349.25V349.12H349.92V345.75H350.26V342.38H350.35V339.0H350.57V335.62H350.57V332.25H353.22V328.88H353.69V325.5H353.76V322.12H353.76V318.75H353.81V315.38H354.04V312.0H355.23V308.62H355.33V305.25H355.7V301.88H355.93V298.5H356.19V295.12H356.33V291.75H356.6V288.38H356.8V285.0H356.96V281.62H357.12V278.25H357.14V274.88H358.0V271.5H359.09V268.12H359.15V264.75H359.17V261.38H359.74V258.0H359.84V254.62H360.68V251.25H361.28V247.88H361.61V244.5H361.64V241.12H362.02V237.75H363.27V234.38H363.54V231.0H363.62V227.62H363.63V224.25H363.88V220.88H364.07V217.5H364.3V214.12H364.56V210.75H365.52V207.38H372.0V204.0H374.79V200.62H383.62V197.25H384.51V193.88H386.22V190.5H388.27V187.12H389.96V183.75H392.45V180.38H394.05V177.0H394.72V173.62H395.06V170.25H395.29V166.88H395.51V163.5H395.65V160.12H396.45V156.75H397.42V153.38H398.48V150.0H406.48V146.62H900" fill="none" class="stroke-muted" stroke-width="3" stroke-dasharray="3 4"/>
+<rect x="352.33" y="302.25" width="6" height="6" class="muted"/>
+<rect x="339.33" y="305.25" width="16" height="1" class="muted"/>
+<text x="331.33" y="312.25" text-anchor="end" font-weight="600" font-size="20" class="muted">Qwen3</text>
+</g>
+<g class="compact"><text x="24" y="64" text-anchor="start" font-weight="600" font-size="44" class="ink">Correct answers by deadline</text>
+<text x="24" y="120" text-anchor="start" font-weight="400" font-size="34" class="muted">96 lookup requests per profile</text>
+<text x="448" y="192" text-anchor="end" font-weight="400" font-size="32" class="muted">250 ms</text>
+<text x="608" y="192" text-anchor="end" font-weight="400" font-size="32" class="muted">500 ms</text>
+<text x="724" y="192" text-anchor="end" font-weight="400" font-size="32" class="muted">1 s</text>
+<text x="828" y="192" text-anchor="end" font-weight="400" font-size="32" class="muted">2 s</text>
+<text x="936" y="192" text-anchor="end" font-weight="400" font-size="32" class="muted">4 s</text>
+<rect x="24" y="208" width="912" height="2" class="rule"/>
+<text x="24" y="252" text-anchor="start" font-weight="600" font-size="34" class="ink">Qwen4</text>
+<text x="448" y="252" text-anchor="end" font-weight="400" font-size="34" class="ink">92</text>
+<text x="608" y="252" text-anchor="end" font-weight="400" font-size="34" class="ink">92</text>
+<text x="724" y="252" text-anchor="end" font-weight="400" font-size="34" class="ink">92</text>
+<text x="828" y="252" text-anchor="end" font-weight="400" font-size="34" class="ink">92</text>
+<text x="936" y="252" text-anchor="end" font-weight="400" font-size="34" class="ink">92</text>
+<rect x="24" y="272" width="912" height="2" class="rule"/>
+<text x="24" y="316" text-anchor="start" font-weight="600" font-size="34" class="ink">Glimmer</text>
+<text x="448" y="316" text-anchor="end" font-weight="400" font-size="34" class="ink">0</text>
+<text x="608" y="316" text-anchor="end" font-weight="400" font-size="34" class="ink">0</text>
+<text x="724" y="316" text-anchor="end" font-weight="400" font-size="34" class="ink">24</text>
+<text x="828" y="316" text-anchor="end" font-weight="400" font-size="34" class="ink">90</text>
+<text x="936" y="316" text-anchor="end" font-weight="400" font-size="34" class="ink">96</text>
+<rect x="24" y="336" width="912" height="2" class="rule"/>
+<text x="24" y="380" text-anchor="start" font-weight="600" font-size="34" class="ink">Glimmer prefix</text>
+<text x="448" y="380" text-anchor="end" font-weight="400" font-size="34" class="ink">12</text>
+<text x="608" y="380" text-anchor="end" font-weight="400" font-size="34" class="ink">51</text>
+<text x="724" y="380" text-anchor="end" font-weight="400" font-size="34" class="ink">93</text>
+<text x="828" y="380" text-anchor="end" font-weight="400" font-size="34" class="ink">93</text>
+<text x="936" y="380" text-anchor="end" font-weight="400" font-size="34" class="ink">93</text>
+<rect x="24" y="400" width="912" height="2" class="rule"/>
+<text x="24" y="444" text-anchor="start" font-weight="600" font-size="34" class="ink">Qwen3</text>
+<text x="448" y="444" text-anchor="end" font-weight="400" font-size="34" class="ink">9</text>
+<text x="608" y="444" text-anchor="end" font-weight="400" font-size="34" class="ink">81</text>
+<text x="724" y="444" text-anchor="end" font-weight="400" font-size="34" class="ink">81</text>
+<text x="828" y="444" text-anchor="end" font-weight="400" font-size="34" class="ink">81</text>
+<text x="936" y="444" text-anchor="end" font-weight="400" font-size="34" class="ink">81</text>
+</g>
 </svg>

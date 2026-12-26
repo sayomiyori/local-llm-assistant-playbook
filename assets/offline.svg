@@ -1,23 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="36" viewBox="0 0 150 36" role="img" aria-labelledby="title description">
-<title id="title">Offline tests</title>
-<desc id="description">Night Atlas · Offline tests</desc>
-<defs>
-<linearGradient id="sky" x2="95%" y2="100%"><stop stop-color="#181E24"/><stop offset="1" stop-color="#0D1015"/></linearGradient>
-<filter id="film" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-<feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" seed="12" stitchTiles="stitch"/>
-<feColorMatrix type="saturate" values="0"/>
-</filter>
-<radialGradient id="tint"><stop stop-color="#A6BAFF" stop-opacity=".24"/>
-<stop offset="1" stop-color="#A6BAFF" stop-opacity="0"/></radialGradient>
-<linearGradient id="rim" x2="1" y2="0"><stop stop-color="#A6BAFF" stop-opacity=".7"/>
-<stop offset="1" stop-color="#A6BAFF" stop-opacity=".04"/></linearGradient>
-<clipPath id="frame"><rect width="150" height="36" rx="9"/></clipPath></defs>
-<g clip-path="url(#frame)" font-family="Arial,Helvetica,Liberation Sans,sans-serif">
-<rect width="150" height="36" fill="url(#sky)"/>
-<rect width="150" height="36" fill="#888" opacity="0.05" filter="url(#film)"/>
-<circle cx="17" cy="18" r="30" fill="url(#tint)" opacity="1"/><rect x=".6" y=".6" width="148.8" height="34.8" rx="8.5" stroke="url(#rim)" fill="none"/><path d="M-6-8h-3V8h3M6-8h3V8H6M-5 0l3 3 6-7" fill="none" stroke="#A6BAFF" stroke-width="1.65" opacity="1" transform="translate(19 18)" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M37 9V27" fill="none" stroke="#A6BAFF" stroke-width="1" opacity="0.32" />
-<text x="44" y="23" text-anchor="start" font-weight="700" letter-spacing="0" font-size="14" fill="#FFF7EA">Offline tests</text>
-</g>
-<rect x=".5" y=".5" width="149" height="35" rx="9" fill="none" stroke="#92A5BA" stroke-opacity=".23"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="36" viewBox="0 0 148 36" role="img" aria-labelledby="title description" xml:lang="en">
+<title id="title">Tests Offline</title>
+<desc id="description">Tests Offline</desc>
+
+<style>
+  :root {color-scheme:light dark}
+  text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+  .paper {fill:#ffffff}
+  .ink {fill:#17191b}
+  .muted {fill:#545c65}
+  .rule {fill:#d9dfe5}
+  .zero {fill:#828a94}
+  .accent {fill:#0959ce}
+  .inverted {fill:#ffffff}
+  .outline {stroke:#d2d8de}
+  .stroke-ink {stroke:#17191b}
+  .stroke-muted {stroke:#545c65}
+  .stroke-accent {stroke:#0959ce}
+  .compact {display:none}
+  @media (prefers-color-scheme:dark) {
+    .paper {fill:#0d1117}
+    .ink {fill:#f0f3f6}
+    .muted {fill:#adb6c0}
+    .rule {fill:#313841}
+    .zero {fill:#737d88}
+    .accent {fill:#85baff}
+    .inverted {fill:#0d1117}
+    .outline {stroke:#444c56}
+    .stroke-ink {stroke:#f0f3f6}
+    .stroke-muted {stroke:#adb6c0}
+    .stroke-accent {stroke:#85baff}
+  }
+  @media (max-width:600px) {
+    .wide {display:none}
+    .compact {display:inline}
+  }
+</style>
+<rect class="paper" width="148" height="36"/>
+<rect class="outline" x=".5" y=".5" width="147" height="35" rx="3" fill="none"/><text x="12" y="23" text-anchor="start" font-weight="400" font-size="14" class="muted">Tests</text>
+<text x="136" y="23" text-anchor="end" font-weight="600" font-size="14" class="ink">Offline</text>
+
 </svg>

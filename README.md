@@ -1,6 +1,12 @@
 # Local LLM Assistant Playbook
 
-<img src="assets/hero.svg" width="100%" alt="One GPU. Zero Cloud. Local AI assistant benchmarks for Qwen4, Muse Glimmer and Qwen3 on a single RTX 3090" />
+<p align="center"><img src="assets/hero.svg" width="384" alt="sayomiyori" /></p>
+
+**English** · [Русский](README.ru.md) · [Run it](docs/setup.md) · [Lab notebook](docs/experiments.md) · [FAQ](docs/faq.md) · [Data](results/summary.json)
+
+We compared three local LLMs on one RTX 3090. Each assistant had to find the right record in a fictional astronomy log, give its value and cite the source. The questions are in English and Russian.
+
+With three requests in flight and full context, **Glimmer 1.5 30B** passed all 96 checks at 2,073 ms p95. **Qwen4 35B-A3B** passed 93 at 162 ms p95. Qwen3 14B AWQ passed 72 at 339 ms p95.
 
 <p align="center">
   <a href="docs/setup.md"><img src="assets/hardware.svg" width="138" alt="RTX 3090 · 24 GB" /></a>
@@ -9,15 +15,12 @@
   <a href="test_atlas.py"><img src="assets/offline.svg" width="138" alt="Offline tests" /></a>
 </p>
 
-**English** · [Русский](README.ru.md) · [Run it](docs/setup.md) · [Lab notebook](docs/experiments.md) · [FAQ](docs/faq.md) · [Data](results/summary.json)
-
-**Which local LLM makes a reliable AI assistant on one 24 GB GPU?** We tested Qwen4 35B-A3B, Muse Glimmer 1.5 30B and Qwen3 14B AWQ on a fictional astronomy log. The task is simple to explain and surprisingly easy to get wrong. Read the question, identify the object, give its value and cite the exact record. Ask for clarification or report uncertainty when needed.
-
-**Glimmer was the most accurate. Qwen4 was the fastest.** With three requests in flight and all records supplied, Glimmer answered 96/96 correctly at 2,073 ms p95. Qwen4 reached 93/96 at 162 ms p95. The lab includes 1,536 measurements, a Python runner and an offline verifier. No hosted model API is required.
-
 ## RAG vs full context on an RTX 3090
 
-<img src="assets/results.svg" width="100%" alt="Exact responses and p95 latency with full context and local retrieval at three concurrent requests" />
+<img src="assets/results.svg" loading="lazy" width="100%" alt="Exact responses and p95 latency with full context and local retrieval at three concurrent requests" />
+
+<details>
+<summary>All 8 configurations, latency and throughput</summary>
 
 | Profile | Context | Exact | Bare JSON | p50 ms | p95 ms | Req/s |
 |:--|:--|--:|--:|--:|--:|--:|
@@ -30,19 +33,21 @@
 | Qwen3 14B AWQ | Full | 72/96 | 96/96 | 272 | 339 | 10.69 |
 | Qwen3 14B AWQ | Lookup | 81/96 | 84/96 | 271 | 333 | 10.48 |
 
-Each row has **32 different questions × 3 repeats** with three simultaneous requests. A valid answer needs the right state, literal value and source IDs. The semantic score permits one outer JSON fence. Bare JSON counts unwrapped responses accepted by the closed-set parser. Unrecognized values do not count even when the JSON syntax is valid. Timings are warm local HTTP completions. [Single-request results](docs/experiments.md) · [How we score](docs/method.md) · [Per-question summaries](results/cases.csv)
+</details>
 
-## How many correct answers arrive within a second?
+Each configuration uses **32 questions × 3 repeats** with three simultaneous requests. A valid answer needs the right state, literal value and source IDs. The semantic score permits one outer JSON fence. Bare JSON counts unwrapped responses accepted by the closed-set parser. Unrecognized values do not count even when the JSON syntax is valid. Timings are warm local HTTP completions. [Single-request results](docs/experiments.md) · [How we score](docs/method.md) · [Per-question summaries](results/cases.csv)
+
+## Accuracy under a one-second deadline
 
 Count a response only if it is correct and arrives by the deadline. With three clients and local lookup, **92 of 96 Qwen4 responses** were correct and took at most 250 ms each. At one second, Glimmer with a prefix reached 93 and standard Glimmer reached 24. Given enough time, standard Glimmer got all 96 right. [How to read the plot](docs/experiments.md#reading-the-plots)
 
-<img src="assets/latency.svg" width="100%" alt="Correct answers within one second out of 96 lookup attempts. Qwen4 92, Glimmer 24, Glimmer prefix 93, Qwen3 81." />
+<img src="assets/latency.svg" loading="lazy" width="100%" alt="Correct answers within one second out of 96 lookup attempts. Qwen4 92, Glimmer 24, Glimmer prefix 93, Qwen3 81." />
 
 ## Which questions tripped up the models?
 
-**One question explains the gap.** Q16 names Mica-7B and Mica-7, then asks in Russian for the sector of the second object. The correct record is N05, West. Glimmer in prefix mode sometimes returned a conflict citing N10 and N63. Those records do disagree, but they describe the first object. Across the four conditions the prefix profile lost nine answers on that case, all with valid JSON. [Question bank](data/questions.json) · [Source log](data/atlas.json) · [Prefix trace](results/glimmer-fast.jsonl)
+Q16 names Mica-7B and Mica-7, then asks in Russian for the sector of the second object. The correct record is N05, West. Glimmer in prefix mode sometimes returned a conflict citing N10 and N63. Those records do disagree, but they describe the first object. Across the four conditions the prefix profile lost nine answers on that case, all with valid JSON. [Question bank](data/questions.json) · [Source log](data/atlas.json) · [Prefix trace](results/glimmer-fast.jsonl)
 
-<img src="assets/questions.svg" width="100%" alt="Misses out of 384 per profile. Qwen4 14, Glimmer 0, Glimmer prefix 9, Qwen3 78. All nine prefix misses were on Q16." />
+<img src="assets/questions.svg" loading="lazy" width="100%" alt="Misses out of 384 per profile. Qwen4 14, Glimmer 0, Glimmer prefix 9, Qwen3 78. All nine prefix misses were on Q16." />
 
 ## Run the benchmark locally
 
@@ -77,4 +82,4 @@ The runner writes to a new file under `runs/`. It only connects to loopback. Mod
 
 ## Read the results in context
 
-Night Atlas v1 measures evidence-backed answers in English and Russian. The four profiles run different engine and quantization combinations. The prefix variant changes the response protocol. This small authored dataset cannot predict general intelligence, long-context performance or resistance to all prompt injection. Model weights were unchanged. [Limitations](docs/method.md) · [Repository map](PROJECT-MAP.md) · [Plain-text index](llms.txt)
+The benchmark measures evidence-backed answers in English and Russian. The four profiles run different engine and quantization combinations. The prefix variant changes the response protocol. This small authored dataset cannot predict general intelligence, long-context performance or resistance to all prompt injection. Model weights were unchanged. [Limitations](docs/method.md) · [Repository map](PROJECT-MAP.md) · [Plain-text index](llms.txt)

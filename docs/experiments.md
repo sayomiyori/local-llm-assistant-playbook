@@ -1,6 +1,6 @@
 # Lab notebook · 26 December 2026 UTC
 
-The measurements below are from Night Atlas v1. The hypotheses describe why each factor matters. The analysis is exploratory. The four profiles ran in sequence on one RTX 3090. No measured case was removed. The baseline uses one active request. See the [parallel comparison](../README.md) for three active requests.
+This exploratory run compares four profiles on the same questions. The four profiles ran in sequence on one RTX 3090. No measured case was removed. The baseline uses one active request. See the [parallel comparison](../README.md) for three active requests.
 
 | Profile | Context | Exact | Bare JSON | p50 ms | p95 ms | Req/s |
 |:--|:--|--:|--:|--:|--:|--:|
@@ -17,7 +17,7 @@ The measurements below are from Night Atlas v1. The hypotheses describe why each
 
 The [response time comparison](../assets/results.svg) uses a linear millisecond scale. The pass count includes the evidence check. The p95 includes incorrect answers too.
 
-The [deadline curve](../assets/latency.svg) asks how many **correct** answers were available by each point in time. For each profile take the 96 lookup rows at concurrency three. Count every passing row with completion time at or below the threshold. A late or incorrect response contributes zero at that threshold. The time axis doubles at each tick. Each line ends at the total number of correct responses, with a dot at the last correct completion.
+The [deadline curve](../assets/latency.svg) asks how many **correct** answers were available by each point in time. For each profile take the 96 lookup rows at concurrency three. Count every passing row with completion time at or below the threshold. A late or incorrect response contributes zero at that threshold. The time axis doubles at each tick. The height at each deadline gives the number of correct responses at or below it. On small screens the figure switches to the five thresholds below.
 
 | Profile | 250 ms | 500 ms | 1 s | 2 s | 4 s |
 |:--|--:|--:|--:|--:|--:|
@@ -26,7 +26,7 @@ The [deadline curve](../assets/latency.svg) asks how many **correct** answers we
 | Glimmer prefix | 12 | 51 | 93 | 93 | 93 |
 | Qwen3 | 9 | 81 | 81 | 81 | 81 |
 
-The [miss map](../assets/questions.svg) covers all 1,536 responses. Each question appears in two context modes at two concurrency levels with three repeats. A dot means 12 passes. A number counts failures out of 12. On narrow screens the map sums misses within each [group of eight questions](method.md#evidence-and-cases). Q16 accounts for every prefix failure, while uncertainty accounts for 48 of the 78 Qwen3 misses.
+The [miss map](../assets/questions.svg) covers all 1,536 responses. Each question appears in two context modes at two concurrency levels with three repeats. A small square means 12 passes. A numbered cell counts failures out of 12. On narrow screens the map sums misses within each [group of eight questions](method.md#evidence-and-cases). Q16 accounts for every prefix failure, while uncertainty accounts for 48 of the 78 Qwen3 misses.
 
 All values are descriptive. Deadlines were applied after the run. No requests were interrupted. [Grouped cases](../results/cases.csv) · [Artwork generator](../tools/render.py)
 

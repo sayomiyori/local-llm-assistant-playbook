@@ -1,5 +1,5 @@
 {
-  "suite": "Night Atlas v1",
+  "suite": "Local LLM Assistant Playbook v1",
   "hardware": {
     "device": "1 x NVIDIA GeForce RTX 3090",
     "vram_mib": 24576,

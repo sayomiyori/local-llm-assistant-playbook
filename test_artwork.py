@@ -1,4 +1,4 @@
-"""Offline checks for the Night Atlas plots, cover and linked badges."""
+"""Offline checks for the benchmark plots, cover and linked badges."""
 import json
 from pathlib import Path
 import re
@@ -32,13 +32,21 @@ class ArtworkTests(unittest.TestCase):
                 self.assertNotRegex(body, r"(?i)<(?:script|image|foreignObject)|@import|\bhref=|\bon\w+=|url\((?!#)")
                 self.assertEqual((ROOT / name).read_bytes(), body.encode("utf-8"))
 
+    def test_flat_theme_and_wordmark(self):
+        title = ElementTree.fromstring(self.images["assets/hero.svg"])[0].text
+        self.assertEqual(title, "sayomiyori")
+        for name, body in self.images.items():
+            with self.subTest(asset=name):
+                self.assertIn("prefers-color-scheme:dark", body)
+                self.assertNotRegex(body, r"(?i)gradient|<filter|<animate|shadow|blur|turbulence|@keyframes")
+
     def test_badges_and_alt_text(self):
         for file in ("README.md", "README.ru.md"):
             doc = (ROOT / file).read_text(encoding="utf-8")
             images = re.findall(r'<img src="([^"]+)" [^>]*alt="([^"]+)"', doc)
             self.assertCountEqual([src for src, _ in images], self.images)
             links = re.findall(r'<a href="([^"]+)"><img src="assets/(\w+)\.svg"', doc)
-            self.assertCountEqual([key for _, key in links], render.BADGES)
+            self.assertCountEqual([key for _, key in links if key != "hero"], render.BADGES)
             for path, _ in links:
                 self.assertTrue((ROOT / path).is_file())
 

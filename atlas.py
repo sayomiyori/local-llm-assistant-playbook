@@ -1,4 +1,4 @@
-"""Night Atlas. A small, reproducible benchmark for evidence-backed local assistants."""
+"""A small, reproducible benchmark for evidence-backed local assistants."""
 import argparse
 import concurrent.futures
 import http.client

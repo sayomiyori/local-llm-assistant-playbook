@@ -1,6 +1,6 @@
 # Local LLM Assistant Playbook
 
-> Build and evaluate an evidence-backed local AI assistant on one NVIDIA RTX 3090. Reproducible English and Russian Night Atlas v1 experiments with Qwen4, Muse Glimmer and Qwen3.
+> Build and evaluate an evidence-backed local AI assistant on one NVIDIA RTX 3090. Reproducible English and Russian experiments with Qwen4, Muse Glimmer and Qwen3.
 
 ## Start here
 

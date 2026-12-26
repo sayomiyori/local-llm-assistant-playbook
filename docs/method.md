@@ -6,7 +6,7 @@ If a small reference file fits in the context window, does retrieval make the an
 
 ## Evidence and cases
 
-[Night Atlas](../data/atlas.json) contains 64 entirely fictional observations about 12 named objects. Each object has an alias, station, filter, period and sector. Four extra rows intentionally contradict four existing values. A period is just a string in this exercise. None of the records describe real science.
+[The observation log](../data/atlas.json) contains 64 entirely fictional observations about 12 named objects. Each object has an alias, station, filter, period and sector. Four extra rows intentionally contradict four existing values. A period is just a string in this exercise. None of the records describe real science.
 
 The [32 questions](../data/questions.json) are split evenly across four groups.
 

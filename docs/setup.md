@@ -1,6 +1,6 @@
 # How to run a local AI assistant benchmark on one 24 GB GPU
 
-Night Atlas is a read-only experiment. Start a **single** inference server on a dedicated test host, then run the client from this directory. The client always connects to the IPv4 loopback address. It uses no API key and follows no redirects. Keep the listener private, including from untrusted local applications. Use a separate machine or isolated runtime if that assumption does not hold.
+The benchmark sends read-only requests. Start a **single** inference server on a dedicated test host, then run the client from this directory. The client always connects to the IPv4 loopback address. It uses no API key and follows no redirects. Keep the listener private, including from untrusted local applications. Use a separate machine or isolated runtime if that assumption does not hold.
 
 ## 1. Check the dataset and scoring
 

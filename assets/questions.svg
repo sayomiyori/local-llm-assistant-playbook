@@ -1,119 +1,271 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="554" viewBox="0 0 960 554" role="img" aria-labelledby="title description">
-<title id="title">Questions missed by each profile</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="424" viewBox="0 0 960 424" role="img" aria-labelledby="title description" xml:lang="en">
+<title id="title">Misses by question and profile</title>
 <desc id="description">Qwen4 35B-A3B missed 14 of 384. Q16 (1), Q21 (6), Q30 (1), Q31 (6) Glimmer 1.5 30B missed 0 of 384.  Glimmer · prefix missed 9 of 384. Q16 (9) Qwen3 14B AWQ missed 78 of 384. Q14 (6), Q16 (12), Q17 (6), Q19 (6), Q20 (6), Q21 (6), Q23 (12), Q24 (12), Q30 (6), Q32 (6)</desc>
-<defs>
-<linearGradient id="sky" x2="95%" y2="100%"><stop stop-color="#181E24"/><stop offset="1" stop-color="#0D1015"/></linearGradient>
-<filter id="film" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-<feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" seed="12" stitchTiles="stitch"/>
-<feColorMatrix type="saturate" values="0"/>
-</filter>
-<clipPath id="frame"><rect width="960" height="554" rx="18"/></clipPath></defs>
-<g clip-path="url(#frame)" font-family="Arial,Helvetica,Liberation Sans,sans-serif">
-<rect width="960" height="554" fill="url(#sky)"/>
-<rect width="960" height="554" fill="#888" opacity="0.05" filter="url(#film)"/>
-<style>@media (max-width:600px){.wide{display:none}.compact{display:inline}}</style><g class="wide"><g transform="translate(49 42) rotate(-26) scale(1.0833333333333333)"><circle r="9" stroke="#FF995F" stroke-width="1.8" fill="none"/><path d="M-14 3Q0 5 14 -3M-14 3Q-14 0 -9 -1M14 -3Q14 0 9 1" stroke="#FF995F" stroke-width="1.6" stroke-linecap="round" fill="none"/><circle cx="10.8" cy="-6.9" r="2" fill="#FFF7EA"/></g><text x="78" y="48" text-anchor="start" font-weight="700" letter-spacing="1.6" font-size="17" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">NIGHT ATLAS  /  03</text>
-<text x="922" y="48" text-anchor="end" font-weight="500" letter-spacing="0.7" font-size="16" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">ALL 1,536 RESPONSES</text>
-<text x="33" y="108" text-anchor="start" font-weight="700" letter-spacing="-1.65" font-size="43" fill="#FFF7EA">Where the models missed</text>
-<text x="36" y="147" text-anchor="start" font-weight="500" letter-spacing="0" font-size="21" fill="#B7BEC5">One column per question. Numbers show misses across 12 attempts.</text>
-<text x="272" y="202" text-anchor="middle" font-weight="600" letter-spacing="0" font-size="19" fill="#FFF7EA">Lookup</text>
-<path d="M194 218h156" fill="none" stroke="#323A41" stroke-width="1.5" opacity="1" />
-<text x="444" y="202" text-anchor="middle" font-weight="600" letter-spacing="0" font-size="19" fill="#FFF7EA">Conversation</text>
-<path d="M366 218h156" fill="none" stroke="#323A41" stroke-width="1.5" opacity="1" />
-<text x="616" y="202" text-anchor="middle" font-weight="600" letter-spacing="0" font-size="19" fill="#FFF7EA">Uncertainty</text>
-<path d="M538 218h156" fill="none" stroke="#323A41" stroke-width="1.5" opacity="1" />
-<text x="788" y="202" text-anchor="middle" font-weight="600" letter-spacing="0" font-size="19" fill="#FFF7EA">Notes</text>
-<path d="M710 218h156" fill="none" stroke="#323A41" stroke-width="1.5" opacity="1" />
-<text x="923" y="242" text-anchor="end" font-weight="600" letter-spacing="0" font-size="15" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">TOTAL</text>
-<text x="202" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">01</text>
-<text x="222" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">02</text>
-<text x="242" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">03</text>
-<text x="262" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">04</text>
-<text x="282" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">05</text>
-<text x="302" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">06</text>
-<text x="322" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">07</text>
-<text x="342" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">08</text>
-<text x="374" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">09</text>
-<text x="394" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">10</text>
-<text x="414" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">11</text>
-<text x="434" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
-<text x="454" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">13</text>
-<text x="474" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">14</text>
-<text x="494" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">15</text>
-<text x="514" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">16</text>
-<text x="546" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">17</text>
-<text x="566" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">18</text>
-<text x="586" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">19</text>
-<text x="606" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">20</text>
-<text x="626" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">21</text>
-<text x="646" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">22</text>
-<text x="666" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">23</text>
-<text x="686" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">24</text>
-<text x="718" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">25</text>
-<text x="738" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">26</text>
-<text x="758" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">27</text>
-<text x="778" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">28</text>
-<text x="798" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">29</text>
-<text x="818" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">30</text>
-<text x="838" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">31</text>
-<text x="858" y="242" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="13" fill="#B7BEC5" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">32</text>
-<text x="36" y="288" text-anchor="start" font-weight="600" letter-spacing="-0.45" font-size="20" fill="#FFF7EA">Qwen4</text>
-<circle cx="202" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="222" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="242" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="262" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="282" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="302" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="322" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="342" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="374" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="394" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="414" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="434" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="454" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="474" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="494" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="505" y="268" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="514" y="286" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
-<circle cx="546" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="566" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="586" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="606" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="617" y="268" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="626" y="286" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<circle cx="646" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="666" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="686" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="718" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="738" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="758" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="778" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="798" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="809" y="268" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="818" y="286" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
-<rect x="829" y="268" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="838" y="286" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<circle cx="858" cy="281" r="4.3" fill="#82E3DB" opacity="0.74"/><text x="923" y="288" text-anchor="end" font-weight="600" letter-spacing="0" font-size="20" fill="#FFF7EA" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">14</text>
-<text x="36" y="342" text-anchor="start" font-weight="600" letter-spacing="-0.45" font-size="20" fill="#FFF7EA">Glimmer</text>
-<circle cx="202" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="222" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="242" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="262" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="282" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="302" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="322" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="342" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="374" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="394" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="414" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="434" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="454" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="474" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="494" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="514" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="546" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="566" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="586" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="606" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="626" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="646" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="666" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="686" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="718" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="738" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="758" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="778" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="798" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="818" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="838" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="858" cy="335" r="4.3" fill="#82E3DB" opacity="0.74"/><text x="923" y="342" text-anchor="end" font-weight="600" letter-spacing="0" font-size="20" fill="#FFF7EA" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="36" y="396" text-anchor="start" font-weight="600" letter-spacing="-0.45" font-size="20" fill="#FFF7EA">Glimmer prefix</text>
-<circle cx="202" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="222" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="242" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="262" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="282" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="302" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="322" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="342" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="374" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="394" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="414" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="434" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="454" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="474" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="494" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="505" y="376" width="18" height="26" rx="4" fill="#FF995F"/><text x="514" y="394" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">9</text>
-<circle cx="546" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="566" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="586" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="606" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="626" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="646" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="666" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="686" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="718" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="738" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="758" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="778" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="798" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="818" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="838" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="858" cy="389" r="4.3" fill="#82E3DB" opacity="0.74"/><text x="923" y="396" text-anchor="end" font-weight="600" letter-spacing="0" font-size="20" fill="#FFF7EA" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">9</text>
-<text x="36" y="450" text-anchor="start" font-weight="600" letter-spacing="-0.45" font-size="20" fill="#FFF7EA">Qwen3</text>
-<circle cx="202" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="222" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="242" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="262" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="282" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="302" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="322" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="342" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="374" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="394" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="414" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="434" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="454" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="465" y="430" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="474" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<circle cx="494" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="505" y="430" width="18" height="26" rx="4" fill="#FF995F"/><text x="514" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
-<rect x="537" y="430" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="546" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<circle cx="566" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="577" y="430" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="586" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<rect x="597" y="430" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="606" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<rect x="617" y="430" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="626" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<circle cx="646" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="657" y="430" width="18" height="26" rx="4" fill="#FF995F"/><text x="666" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
-<rect x="677" y="430" width="18" height="26" rx="4" fill="#FF995F"/><text x="686" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
-<circle cx="718" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="738" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="758" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="778" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><circle cx="798" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="809" y="430" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="818" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<circle cx="838" cy="443" r="4.3" fill="#82E3DB" opacity="0.74"/><rect x="849" y="430" width="18" height="26" rx="4" fill="#FFDB7C"/><text x="858" y="448" text-anchor="middle" font-weight="700" letter-spacing="-0.7" font-size="14" fill="#181613" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<text x="923" y="450" text-anchor="end" font-weight="600" letter-spacing="0" font-size="20" fill="#FFF7EA" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">78</text>
-<path d="M36 479H924" fill="none" stroke="#323A41" stroke-width="1" opacity="1" />
-<circle cx="44" cy="514" r="5" fill="#82E3DB" opacity="0.8"/><text x="61" y="521" text-anchor="start" font-weight="500" letter-spacing="0" font-size="19" fill="#FFF7EA">12 correct</text>
-<text x="206" y="521" text-anchor="start" font-weight="600" letter-spacing="0" font-size="19" fill="#FFDB7C">1–6 misses</text>
-<text x="352" y="521" text-anchor="start" font-weight="600" letter-spacing="0" font-size="19" fill="#FF995F">7–12 misses</text>
-<text x="923" y="521" text-anchor="end" font-weight="500" letter-spacing="0" font-size="19" fill="#B7BEC5">2 contexts × 2 loads × 3 repeats</text>
-</g><g class="compact" display="none"><text x="36" y="74" text-anchor="start" font-weight="700" letter-spacing="-1.5" font-size="46" fill="#FFF7EA">Misses by question type</text>
-<text x="36" y="129" text-anchor="start" font-weight="500" letter-spacing="0" font-size="34" fill="#B7BEC5">96 attempts per group across all settings</text>
-<text x="390" y="207" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="32" fill="#B7BEC5">Lookup</text>
-<text x="539" y="207" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="32" fill="#B7BEC5">Turns</text>
-<text x="688" y="207" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="32" fill="#B7BEC5">Unsure</text>
-<text x="837" y="207" text-anchor="middle" font-weight="500" letter-spacing="0" font-size="32" fill="#B7BEC5">Notes</text>
-<path d="M36 232H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
-<text x="36" y="284" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Qwen4</text>
-<text x="390" y="284" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="539" y="284" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">1</text>
-<text x="688" y="284" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">6</text>
-<text x="837" y="284" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">7</text>
-<path d="M36 308H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
-<text x="36" y="360" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Glimmer</text>
-<text x="390" y="360" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="539" y="360" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="688" y="360" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="837" y="360" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<path d="M36 384H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
-<text x="36" y="436" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Glimmer prefix</text>
-<text x="390" y="436" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="539" y="436" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">9</text>
-<text x="688" y="436" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="837" y="436" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<path d="M36 460H924" fill="none" stroke="#323A41" stroke-width="2" opacity="1" />
-<text x="36" y="512" text-anchor="start" font-weight="700" letter-spacing="-1" font-size="36" fill="#FFF7EA">Qwen3</text>
-<text x="390" y="512" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#82E3DB" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">0</text>
-<text x="539" y="512" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">18</text>
-<text x="688" y="512" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">48</text>
-<text x="837" y="512" text-anchor="middle" font-weight="700" letter-spacing="0" font-size="38" fill="#FF995F" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace">12</text>
-</g></g>
-<rect x=".5" y=".5" width="959" height="553" rx="18" fill="none" stroke="#92A5BA" stroke-opacity=".23"/>
+
+<style>
+  :root {color-scheme:light dark}
+  text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+  .paper {fill:#ffffff}
+  .ink {fill:#17191b}
+  .muted {fill:#545c65}
+  .rule {fill:#d9dfe5}
+  .zero {fill:#828a94}
+  .accent {fill:#0959ce}
+  .inverted {fill:#ffffff}
+  .outline {stroke:#d2d8de}
+  .stroke-ink {stroke:#17191b}
+  .stroke-muted {stroke:#545c65}
+  .stroke-accent {stroke:#0959ce}
+  .compact {display:none}
+  @media (prefers-color-scheme:dark) {
+    .paper {fill:#0d1117}
+    .ink {fill:#f0f3f6}
+    .muted {fill:#adb6c0}
+    .rule {fill:#313841}
+    .zero {fill:#737d88}
+    .accent {fill:#85baff}
+    .inverted {fill:#0d1117}
+    .outline {stroke:#444c56}
+    .stroke-ink {stroke:#f0f3f6}
+    .stroke-muted {stroke:#adb6c0}
+    .stroke-accent {stroke:#85baff}
+  }
+  @media (max-width:600px) {
+    .wide {display:none}
+    .compact {display:inline}
+  }
+</style>
+<rect class="paper" width="960" height="424"/>
+<g class="wide"><text x="24" y="48" text-anchor="start" font-weight="600" font-size="36" class="ink">Misses per question</text>
+<text x="936" y="48" text-anchor="end" font-weight="400" font-size="20" class="muted">12 attempts per question</text>
+<text x="270" y="104" text-anchor="middle" font-weight="500" font-size="18" class="muted">Lookup</text>
+<rect x="192" y="120" width="156" height="1" class="rule"/>
+<text x="442" y="104" text-anchor="middle" font-weight="500" font-size="18" class="muted">Conversation</text>
+<rect x="364" y="120" width="156" height="1" class="rule"/>
+<text x="614" y="104" text-anchor="middle" font-weight="500" font-size="18" class="muted">Uncertainty</text>
+<rect x="536" y="120" width="156" height="1" class="rule"/>
+<text x="786" y="104" text-anchor="middle" font-weight="500" font-size="18" class="muted">Notes</text>
+<rect x="708" y="120" width="156" height="1" class="rule"/>
+<text x="936" y="148" text-anchor="end" font-weight="400" font-size="16" class="muted">Total</text>
+<text x="200" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">01</text>
+<text x="220" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">02</text>
+<text x="240" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">03</text>
+<text x="260" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">04</text>
+<text x="280" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">05</text>
+<text x="300" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">06</text>
+<text x="320" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">07</text>
+<text x="340" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">08</text>
+<text x="372" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">09</text>
+<text x="392" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">10</text>
+<text x="412" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">11</text>
+<text x="432" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">12</text>
+<text x="452" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">13</text>
+<text x="472" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">14</text>
+<text x="492" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">15</text>
+<text x="512" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">16</text>
+<text x="544" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">17</text>
+<text x="564" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">18</text>
+<text x="584" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">19</text>
+<text x="604" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">20</text>
+<text x="624" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">21</text>
+<text x="644" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">22</text>
+<text x="664" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">23</text>
+<text x="684" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">24</text>
+<text x="716" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">25</text>
+<text x="736" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">26</text>
+<text x="756" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">27</text>
+<text x="776" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">28</text>
+<text x="796" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">29</text>
+<text x="816" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">30</text>
+<text x="836" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">31</text>
+<text x="856" y="148" text-anchor="middle" font-weight="400" font-size="14" class="muted">32</text>
+<text x="24" y="195" text-anchor="start" font-weight="500" font-size="20" class="ink">Qwen4</text>
+<rect x="197" y="185" width="6" height="6" class="zero"/>
+<rect x="217" y="185" width="6" height="6" class="zero"/>
+<rect x="237" y="185" width="6" height="6" class="zero"/>
+<rect x="257" y="185" width="6" height="6" class="zero"/>
+<rect x="277" y="185" width="6" height="6" class="zero"/>
+<rect x="297" y="185" width="6" height="6" class="zero"/>
+<rect x="317" y="185" width="6" height="6" class="zero"/>
+<rect x="337" y="185" width="6" height="6" class="zero"/>
+<rect x="369" y="185" width="6" height="6" class="zero"/>
+<rect x="389" y="185" width="6" height="6" class="zero"/>
+<rect x="409" y="185" width="6" height="6" class="zero"/>
+<rect x="429" y="185" width="6" height="6" class="zero"/>
+<rect x="449" y="185" width="6" height="6" class="zero"/>
+<rect x="469" y="185" width="6" height="6" class="zero"/>
+<rect x="489" y="185" width="6" height="6" class="zero"/>
+<rect x="503" y="176" width="18" height="24" class="accent"/>
+<text x="512" y="193" text-anchor="middle" font-weight="600" font-size="14" class="inverted">1</text>
+<rect x="541" y="185" width="6" height="6" class="zero"/>
+<rect x="561" y="185" width="6" height="6" class="zero"/>
+<rect x="581" y="185" width="6" height="6" class="zero"/>
+<rect x="601" y="185" width="6" height="6" class="zero"/>
+<rect x="615" y="176" width="18" height="24" class="accent"/>
+<text x="624" y="193" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<rect x="641" y="185" width="6" height="6" class="zero"/>
+<rect x="661" y="185" width="6" height="6" class="zero"/>
+<rect x="681" y="185" width="6" height="6" class="zero"/>
+<rect x="713" y="185" width="6" height="6" class="zero"/>
+<rect x="733" y="185" width="6" height="6" class="zero"/>
+<rect x="753" y="185" width="6" height="6" class="zero"/>
+<rect x="773" y="185" width="6" height="6" class="zero"/>
+<rect x="793" y="185" width="6" height="6" class="zero"/>
+<rect x="807" y="176" width="18" height="24" class="accent"/>
+<text x="816" y="193" text-anchor="middle" font-weight="600" font-size="14" class="inverted">1</text>
+<rect x="827" y="176" width="18" height="24" class="accent"/>
+<text x="836" y="193" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<rect x="853" y="185" width="6" height="6" class="zero"/>
+<text x="936" y="195" text-anchor="end" font-weight="600" font-size="20" class="ink">14</text>
+<text x="24" y="243" text-anchor="start" font-weight="500" font-size="20" class="ink">Glimmer</text>
+<rect x="197" y="233" width="6" height="6" class="zero"/>
+<rect x="217" y="233" width="6" height="6" class="zero"/>
+<rect x="237" y="233" width="6" height="6" class="zero"/>
+<rect x="257" y="233" width="6" height="6" class="zero"/>
+<rect x="277" y="233" width="6" height="6" class="zero"/>
+<rect x="297" y="233" width="6" height="6" class="zero"/>
+<rect x="317" y="233" width="6" height="6" class="zero"/>
+<rect x="337" y="233" width="6" height="6" class="zero"/>
+<rect x="369" y="233" width="6" height="6" class="zero"/>
+<rect x="389" y="233" width="6" height="6" class="zero"/>
+<rect x="409" y="233" width="6" height="6" class="zero"/>
+<rect x="429" y="233" width="6" height="6" class="zero"/>
+<rect x="449" y="233" width="6" height="6" class="zero"/>
+<rect x="469" y="233" width="6" height="6" class="zero"/>
+<rect x="489" y="233" width="6" height="6" class="zero"/>
+<rect x="509" y="233" width="6" height="6" class="zero"/>
+<rect x="541" y="233" width="6" height="6" class="zero"/>
+<rect x="561" y="233" width="6" height="6" class="zero"/>
+<rect x="581" y="233" width="6" height="6" class="zero"/>
+<rect x="601" y="233" width="6" height="6" class="zero"/>
+<rect x="621" y="233" width="6" height="6" class="zero"/>
+<rect x="641" y="233" width="6" height="6" class="zero"/>
+<rect x="661" y="233" width="6" height="6" class="zero"/>
+<rect x="681" y="233" width="6" height="6" class="zero"/>
+<rect x="713" y="233" width="6" height="6" class="zero"/>
+<rect x="733" y="233" width="6" height="6" class="zero"/>
+<rect x="753" y="233" width="6" height="6" class="zero"/>
+<rect x="773" y="233" width="6" height="6" class="zero"/>
+<rect x="793" y="233" width="6" height="6" class="zero"/>
+<rect x="813" y="233" width="6" height="6" class="zero"/>
+<rect x="833" y="233" width="6" height="6" class="zero"/>
+<rect x="853" y="233" width="6" height="6" class="zero"/>
+<text x="936" y="243" text-anchor="end" font-weight="600" font-size="20" class="ink">0</text>
+<text x="24" y="291" text-anchor="start" font-weight="500" font-size="20" class="ink">Glimmer prefix</text>
+<rect x="197" y="281" width="6" height="6" class="zero"/>
+<rect x="217" y="281" width="6" height="6" class="zero"/>
+<rect x="237" y="281" width="6" height="6" class="zero"/>
+<rect x="257" y="281" width="6" height="6" class="zero"/>
+<rect x="277" y="281" width="6" height="6" class="zero"/>
+<rect x="297" y="281" width="6" height="6" class="zero"/>
+<rect x="317" y="281" width="6" height="6" class="zero"/>
+<rect x="337" y="281" width="6" height="6" class="zero"/>
+<rect x="369" y="281" width="6" height="6" class="zero"/>
+<rect x="389" y="281" width="6" height="6" class="zero"/>
+<rect x="409" y="281" width="6" height="6" class="zero"/>
+<rect x="429" y="281" width="6" height="6" class="zero"/>
+<rect x="449" y="281" width="6" height="6" class="zero"/>
+<rect x="469" y="281" width="6" height="6" class="zero"/>
+<rect x="489" y="281" width="6" height="6" class="zero"/>
+<rect x="503" y="272" width="18" height="24" class="accent"/>
+<text x="512" y="289" text-anchor="middle" font-weight="600" font-size="14" class="inverted">9</text>
+<rect x="541" y="281" width="6" height="6" class="zero"/>
+<rect x="561" y="281" width="6" height="6" class="zero"/>
+<rect x="581" y="281" width="6" height="6" class="zero"/>
+<rect x="601" y="281" width="6" height="6" class="zero"/>
+<rect x="621" y="281" width="6" height="6" class="zero"/>
+<rect x="641" y="281" width="6" height="6" class="zero"/>
+<rect x="661" y="281" width="6" height="6" class="zero"/>
+<rect x="681" y="281" width="6" height="6" class="zero"/>
+<rect x="713" y="281" width="6" height="6" class="zero"/>
+<rect x="733" y="281" width="6" height="6" class="zero"/>
+<rect x="753" y="281" width="6" height="6" class="zero"/>
+<rect x="773" y="281" width="6" height="6" class="zero"/>
+<rect x="793" y="281" width="6" height="6" class="zero"/>
+<rect x="813" y="281" width="6" height="6" class="zero"/>
+<rect x="833" y="281" width="6" height="6" class="zero"/>
+<rect x="853" y="281" width="6" height="6" class="zero"/>
+<text x="936" y="291" text-anchor="end" font-weight="600" font-size="20" class="ink">9</text>
+<text x="24" y="339" text-anchor="start" font-weight="500" font-size="20" class="ink">Qwen3</text>
+<rect x="197" y="329" width="6" height="6" class="zero"/>
+<rect x="217" y="329" width="6" height="6" class="zero"/>
+<rect x="237" y="329" width="6" height="6" class="zero"/>
+<rect x="257" y="329" width="6" height="6" class="zero"/>
+<rect x="277" y="329" width="6" height="6" class="zero"/>
+<rect x="297" y="329" width="6" height="6" class="zero"/>
+<rect x="317" y="329" width="6" height="6" class="zero"/>
+<rect x="337" y="329" width="6" height="6" class="zero"/>
+<rect x="369" y="329" width="6" height="6" class="zero"/>
+<rect x="389" y="329" width="6" height="6" class="zero"/>
+<rect x="409" y="329" width="6" height="6" class="zero"/>
+<rect x="429" y="329" width="6" height="6" class="zero"/>
+<rect x="449" y="329" width="6" height="6" class="zero"/>
+<rect x="463" y="320" width="18" height="24" class="accent"/>
+<text x="472" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<rect x="489" y="329" width="6" height="6" class="zero"/>
+<rect x="503" y="320" width="18" height="24" class="accent"/>
+<text x="512" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">12</text>
+<rect x="535" y="320" width="18" height="24" class="accent"/>
+<text x="544" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<rect x="561" y="329" width="6" height="6" class="zero"/>
+<rect x="575" y="320" width="18" height="24" class="accent"/>
+<text x="584" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<rect x="595" y="320" width="18" height="24" class="accent"/>
+<text x="604" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<rect x="615" y="320" width="18" height="24" class="accent"/>
+<text x="624" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<rect x="641" y="329" width="6" height="6" class="zero"/>
+<rect x="655" y="320" width="18" height="24" class="accent"/>
+<text x="664" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">12</text>
+<rect x="675" y="320" width="18" height="24" class="accent"/>
+<text x="684" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">12</text>
+<rect x="713" y="329" width="6" height="6" class="zero"/>
+<rect x="733" y="329" width="6" height="6" class="zero"/>
+<rect x="753" y="329" width="6" height="6" class="zero"/>
+<rect x="773" y="329" width="6" height="6" class="zero"/>
+<rect x="793" y="329" width="6" height="6" class="zero"/>
+<rect x="807" y="320" width="18" height="24" class="accent"/>
+<text x="816" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<rect x="833" y="329" width="6" height="6" class="zero"/>
+<rect x="847" y="320" width="18" height="24" class="accent"/>
+<text x="856" y="337" text-anchor="middle" font-weight="600" font-size="14" class="inverted">6</text>
+<text x="936" y="339" text-anchor="end" font-weight="600" font-size="20" class="ink">78</text>
+<rect x="24" y="364" width="912" height="1" class="rule"/>
+<rect x="24" y="388" width="8" height="8" class="zero"/>
+<text x="44" y="399" text-anchor="start" font-weight="400" font-size="18" class="muted">No misses</text>
+<rect x="176" y="388" width="8" height="8" class="accent"/>
+<text x="196" y="399" text-anchor="start" font-weight="400" font-size="18" class="muted">Misses</text>
+<text x="936" y="399" text-anchor="end" font-weight="400" font-size="18" class="muted">384 responses per profile</text>
+</g>
+<g class="compact"><text x="24" y="60" text-anchor="start" font-weight="600" font-size="44" class="ink">Misses by question type</text>
+<text x="24" y="112" text-anchor="start" font-weight="400" font-size="32" class="muted">96 attempts per group per profile</text>
+<text x="384" y="168" text-anchor="middle" font-weight="400" font-size="32" class="muted">Lookup</text>
+<text x="540" y="168" text-anchor="middle" font-weight="400" font-size="32" class="muted">Turns</text>
+<text x="696" y="168" text-anchor="middle" font-weight="400" font-size="32" class="muted">Unsure</text>
+<text x="852" y="168" text-anchor="middle" font-weight="400" font-size="32" class="muted">Notes</text>
+<rect x="24" y="184" width="912" height="2" class="rule"/>
+<text x="24" y="224" text-anchor="start" font-weight="600" font-size="34" class="ink">Qwen4</text>
+<text x="384" y="224" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<text x="540" y="224" text-anchor="middle" font-weight="500" font-size="34" class="accent">1</text>
+<text x="696" y="224" text-anchor="middle" font-weight="500" font-size="34" class="accent">6</text>
+<text x="852" y="224" text-anchor="middle" font-weight="500" font-size="34" class="accent">7</text>
+<rect x="24" y="240" width="912" height="2" class="rule"/>
+<text x="24" y="280" text-anchor="start" font-weight="600" font-size="34" class="ink">Glimmer</text>
+<text x="384" y="280" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<text x="540" y="280" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<text x="696" y="280" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<text x="852" y="280" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<rect x="24" y="296" width="912" height="2" class="rule"/>
+<text x="24" y="336" text-anchor="start" font-weight="600" font-size="34" class="ink">Glimmer prefix</text>
+<text x="384" y="336" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<text x="540" y="336" text-anchor="middle" font-weight="500" font-size="34" class="accent">9</text>
+<text x="696" y="336" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<text x="852" y="336" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<rect x="24" y="352" width="912" height="2" class="rule"/>
+<text x="24" y="392" text-anchor="start" font-weight="600" font-size="34" class="ink">Qwen3</text>
+<text x="384" y="392" text-anchor="middle" font-weight="500" font-size="34" class="muted">0</text>
+<text x="540" y="392" text-anchor="middle" font-weight="500" font-size="34" class="accent">18</text>
+<text x="696" y="392" text-anchor="middle" font-weight="500" font-size="34" class="accent">48</text>
+<text x="852" y="392" text-anchor="middle" font-weight="500" font-size="34" class="accent">12</text>
+</g>
 </svg>

@@ -2,7 +2,7 @@
 
 Running a model locally puts the inference process under your control. It does not make text from a document, another user or a model trustworthy.
 
-## Three rules used in Night Atlas
+## How the benchmark checks evidence
 
 1. **Retrieve from the question.** A guest note can accompany the question, but cannot select objects. Ask for Mica-7 and a note about Mica-7B stays out of the retrieval key.
 2. **Preserve disagreements.** Keep every matching row in the context. Lyra-9 has two filter values. A useful answer cites both records and reports a conflict. Picking the highest-ranked row hides the contradiction.
