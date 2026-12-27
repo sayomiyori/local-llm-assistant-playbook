@@ -18,6 +18,8 @@
 
 The [plot guide](docs/experiments.md#reading-the-plots) explains the p95 comparison, correct-by-deadline plot and question map. [render.py](tools/render.py) validates the traces and builds the three plots, cover and four linked badges locally with the Python standard library. Run `.venv/bin/python tools/render.py` from the repository root to regenerate them. Run `.venv/bin/python tools/render.py --check` to detect stale SVGs. [Artwork tests](test_artwork.py) check the figures and the links in both READMEs.
 
+The [observation revision figure](docs/refresh.md#which-answer-did-the-literal-response-match) has its own [generator](tools/render_refresh.py). Run `.venv/bin/python -B tools/render_refresh.py --check` to validate all 720 cells and the [post-run breakdown](results/refresh/evidence.json). The [figure tests](test_refresh_art.py) compare each cell with the paired question for the opposite position.
+
 ## Follow an experiment
 
 A result belongs to one configuration, corpus revision and scoring contract. [The lab notebook](docs/experiments.md) records the question, evidence, counterexample and decision. Use the [run template](docs/run-template.md) to add a stage. Never silently replace a failed configuration or change an existing target to make it pass.

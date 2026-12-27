@@ -1,0 +1,37 @@
+{
+  "groups": {
+    "same": {
+      "correct": 109,
+      "peer": 28,
+      "different": 7
+    },
+    "peer_revise": {
+      "correct": 105,
+      "peer": 36,
+      "different": 3
+    },
+    "peer_remove": {
+      "correct": 110,
+      "peer": 28,
+      "different": 6
+    },
+    "selected_revise": {
+      "correct": 116,
+      "peer": 25,
+      "different": 3
+    },
+    "selected_remove": {
+      "correct": 79,
+      "peer": 47,
+      "different": 18
+    }
+  },
+  "totals": {
+    "correct": 519,
+    "peer": 164,
+    "different": 37
+  },
+  "peer_with_citations": 136,
+  "prompt_edits_with_a_miss": 71,
+  "missed_all_three": 65
+}

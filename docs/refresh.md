@@ -66,6 +66,16 @@ Require an exact state, value and complete citation set. Keep timeouts and parse
 
 Both versions passed in 519 pairs. The resolved input recovered 201 answers with no measured losses. All 1,440 outputs parsed as bare JSON. No response cited a record outside its input. An allowlist of citation IDs would therefore have caught none of the 201 wrong answers.
 
+### Which answer did the literal response match?
+
+<img src="../assets/refresh.svg" width="100%" alt="Of 201 errors, 164 were exact matches for the other object and 37 differed from both answers. With the target field withdrawn, 65 of 144 answers were wrong." />
+
+The target is the object requested in the second turn. The peer is the other object in the same comparison. On a large screen each block has eight questions in columns and three repeats in rows. On a phone the bars show error counts by type of edit.
+
+This is a post-run diagnosis. Of the 164 matches for the other object, 136 included its exact citations. The remaining 28 matched its missing response with no citations. That overlap alone cannot reveal which object the model considered. Of the 240 distinct combinations of wording and revision, 71 failed at least once. Of those, 65 failed on every repeat.
+
+[Counts by change](../results/refresh/evidence.json) · [Figure generator](../tools/render_refresh.py) · [Independent cell checks](../test_refresh_art.py)
+
 ### A correct citation for the wrong subject
 
 In O07 with remove-A, the reader sees Mica-7B and Mica-7, then asks for the second object's sector. Only Mica-7B still has sector observations. On the first repeat, the literal response reported a conflict and cited N10 and N63. That is a faithful summary of Mica-7B. The reader asked about Mica-7, whose sector was missing.
@@ -76,6 +86,7 @@ The six pairs and the grammar were already used in an earlier experiment. The 72
 
 ```sh
 .venv/bin/python -B refresh.py
+.venv/bin/python -B tools/render_refresh.py --check
 ```
 
-This command reconstructs every edit, validates row order and vocabulary, scores all pairs again and compares the result with the checked-in summary. It works offline.
+The first command reconstructs every edit, validates row order and vocabulary, scores all pairs again and compares the result with the checked-in summary. The second verifies both the figure and the error counts. Both work offline.
