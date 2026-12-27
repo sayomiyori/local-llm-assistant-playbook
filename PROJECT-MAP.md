@@ -10,6 +10,7 @@
 4. [Summary](results/summary.json) contains timing, error counts, case stability and hashes. [Per-question CSV](results/cases.csv) has one line per profile, context mode, concurrency and question.
 5. The four measured traces are [Qwen4](results/qwen4.jsonl), [Glimmer](results/glimmer.jsonl), [Glimmer prefix](results/glimmer-fast.jsonl) and [Qwen3](results/qwen3.jsonl). Each has 384 closed-set measurements.
 6. [Tests](test_atlas.py), [verification](tools/verify.py) and [chart generation](tools/render.py) are independent of a running model.
+7. [Glimmer Q8](docs/glimmer-q8.md) covers a separate 384-attempt run. The [comparison tool](tools/glimmer_q8.py) checks it against the original prefix trace. The plots below still describe the initial four profiles.
 
 ## Read or update the charts
 

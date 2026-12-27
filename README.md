@@ -15,6 +15,8 @@ With three requests in flight and full context, **Glimmer 1.5 30B** passed all 9
   <a href="test_atlas.py"><img src="assets/offline.svg" width="138" alt="Offline tests" /></a>
 </p>
 
+**Follow-up · [Glimmer Q8 draft](docs/glimmer-q8.md)**. In 384 additional trials, lookup p95 with three clients fell from 892 to 466 ms. Both runs passed 93/96. Full-context p95 rose from 617 to 752 ms. The charts below show the original four profiles.
+
 ## RAG vs full context on an RTX 3090
 
 <img src="assets/results.svg" loading="lazy" width="100%" alt="Exact responses and p95 latency with full context and local retrieval at three concurrent requests" />

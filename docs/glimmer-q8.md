@@ -33,3 +33,24 @@ With the server running, use a second terminal at the repository root.
 ```
 
 The [comparison tool](../tools/glimmer_q8.py) checks the original input hashes and regrades the complete trace. It rejects duplicate or missing attempts, unknown fields, invalid times and values outside the fictional vocabulary. An external run never updates the published comparison.
+
+## Results
+
+Each arrow runs from the original BF16 draft configuration to the Q8 configuration. Every row has 96 attempts per configuration.
+
+| Context | Clients | Correct | p50 ms | p95 ms | Correct by 1 s | Correct by 2 s | Requests/s |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full | 1 | 94 → 93 | 215.25 → 107.67 | 257.51 → 147.49 | 94 → 93 | 94 → 93 | 4.93 → 9.23 |
+| Full | 3 | 95 → 94 | 508.00 → 247.36 | 617.43 → 751.91 | 95 → 91 | 95 → 94 | 5.97 → 9.83 |
+| Lookup | 1 | 93 → 93 | 182.20 → 120.78 | 478.59 → 237.58 | 93 → 93 | 93 → 93 | 4.85 → 6.94 |
+| Lookup | 3 | 93 → 93 | 447.18 → 295.44 | 892.07 → 466.19 | 93 → 93 | 93 → 93 | 5.96 → 9.58 |
+
+The median fell in all four conditions. At three clients with full context, three correct completions crossed the one-second deadline. That cost is easy to miss if you track only requests per second.
+
+Both configurations failed on the same question. Q16 lists Mica-7B and Mica-7, then asks in Russian for the sector of the second object. The correct answer is West, from N05. The Q8 configuration missed 11 of the 12 repetitions of Q16. Across all questions it scored 373/384, compared with 375/384 in the earlier run. These are repeated measurements of 32 questions. They cannot establish accuracy equivalence on new questions.
+
+For this dataset, use Q8 with lookup when lower p95 matters. Keep the ordinal-reference failure as a regression case. Rerun both configurations in alternating order before attributing the difference to draft precision alone.
+
+[384 measurements](../results/glimmer-q8/trace.jsonl) · [Full comparison and hashes](../results/glimmer-q8/comparison.json) · [Runner](../atlas.py)
+
+Verify the archived measurements offline with `.venv/bin/python tools/glimmer_q8.py`.

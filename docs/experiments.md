@@ -75,3 +75,7 @@ All values are descriptive. Deadlines were applied after the run. No requests we
 The [verifier](../tools/verify.py) reconstructs the available evidence, verifies one row per condition and repeat, recomputes labels and checks all 1,536 timings for structural consistency. It rebuilds the summary and CSV from the four result files. It cannot establish a second independent hardware run.
 
 **Next experiment.** Pre-register a separate evaluation with held-out object aliases, alternate wording, nonmatching identifiers and newly authored conflicting facts. Compare retrieval recall and downstream accuracy under fixed context and decoding budgets. [New experiment template](run-template.md)
+
+## Stage 7 · What changes with a Q8 draft?
+
+With the same Glimmer prefix protocol and three clients, lookup p95 dropped from 892 to 466 ms at 93/96 correct. Full-context p95 rose from 617 to 752 ms. All 11 Q8 misses involved the same two-turn reference, Q16. Keep that failure visible when choosing a runtime. [Protocol, paired results and limitations](glimmer-q8.md)

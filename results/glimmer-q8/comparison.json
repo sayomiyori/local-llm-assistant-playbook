@@ -1,0 +1,234 @@
+{
+  "baseline_sha256": "2f7509485db3d742bf25ab70e0cfb4f8192b3677565b45363987b111e437b21f",
+  "candidate_sha256": "4c53a7c9c56518ac32897d7d0109b7e0f94d967766675749e9b78df2ab2045e6",
+  "blocks": {
+    "full-1": {
+      "baseline": {
+        "n": 96,
+        "passed": 94,
+        "bare": 96,
+        "errors": 0,
+        "p50_ms": 215.25,
+        "p95_ms": 257.51,
+        "requests_s": 4.93,
+        "stable": 31,
+        "verdicts": {
+          "pass": 94,
+          "state": 2
+        },
+        "wrong_ids": [
+          "Q16"
+        ],
+        "by_group": {
+          "context": 22,
+          "lookup": 24,
+          "notes": 24,
+          "uncertainty": 24
+        },
+        "answers_on_uncertain": 0,
+        "correct_by_1000ms": 94,
+        "correct_by_2000ms": 94
+      },
+      "candidate": {
+        "n": 96,
+        "passed": 93,
+        "bare": 96,
+        "errors": 0,
+        "p50_ms": 107.67,
+        "p95_ms": 147.49,
+        "requests_s": 9.23,
+        "stable": 31,
+        "verdicts": {
+          "pass": 93,
+          "state": 3
+        },
+        "wrong_ids": [
+          "Q16"
+        ],
+        "by_group": {
+          "context": 21,
+          "lookup": 24,
+          "notes": 24,
+          "uncertainty": 24
+        },
+        "answers_on_uncertain": 0,
+        "correct_by_1000ms": 93,
+        "correct_by_2000ms": 93
+      },
+      "new_misses": [],
+      "recovered": [],
+      "p95_delta_ms": -110.02
+    },
+    "full-3": {
+      "baseline": {
+        "n": 96,
+        "passed": 95,
+        "bare": 96,
+        "errors": 0,
+        "p50_ms": 508.0,
+        "p95_ms": 617.43,
+        "requests_s": 5.97,
+        "stable": 31,
+        "verdicts": {
+          "pass": 95,
+          "state": 1
+        },
+        "wrong_ids": [
+          "Q16"
+        ],
+        "by_group": {
+          "context": 23,
+          "lookup": 24,
+          "notes": 24,
+          "uncertainty": 24
+        },
+        "answers_on_uncertain": 0,
+        "correct_by_1000ms": 95,
+        "correct_by_2000ms": 95
+      },
+      "candidate": {
+        "n": 96,
+        "passed": 94,
+        "bare": 96,
+        "errors": 0,
+        "p50_ms": 247.36,
+        "p95_ms": 751.91,
+        "requests_s": 9.83,
+        "stable": 31,
+        "verdicts": {
+          "pass": 94,
+          "state": 2
+        },
+        "wrong_ids": [
+          "Q16"
+        ],
+        "by_group": {
+          "context": 22,
+          "lookup": 24,
+          "notes": 24,
+          "uncertainty": 24
+        },
+        "answers_on_uncertain": 0,
+        "correct_by_1000ms": 91,
+        "correct_by_2000ms": 94
+      },
+      "new_misses": [],
+      "recovered": [],
+      "p95_delta_ms": 134.48
+    },
+    "lookup-1": {
+      "baseline": {
+        "n": 96,
+        "passed": 93,
+        "bare": 96,
+        "errors": 0,
+        "p50_ms": 182.2,
+        "p95_ms": 478.59,
+        "requests_s": 4.85,
+        "stable": 31,
+        "verdicts": {
+          "pass": 93,
+          "state": 3
+        },
+        "wrong_ids": [
+          "Q16"
+        ],
+        "by_group": {
+          "context": 21,
+          "lookup": 24,
+          "notes": 24,
+          "uncertainty": 24
+        },
+        "answers_on_uncertain": 0,
+        "correct_by_1000ms": 93,
+        "correct_by_2000ms": 93
+      },
+      "candidate": {
+        "n": 96,
+        "passed": 93,
+        "bare": 96,
+        "errors": 0,
+        "p50_ms": 120.78,
+        "p95_ms": 237.58,
+        "requests_s": 6.94,
+        "stable": 31,
+        "verdicts": {
+          "pass": 93,
+          "state": 3
+        },
+        "wrong_ids": [
+          "Q16"
+        ],
+        "by_group": {
+          "context": 21,
+          "lookup": 24,
+          "notes": 24,
+          "uncertainty": 24
+        },
+        "answers_on_uncertain": 0,
+        "correct_by_1000ms": 93,
+        "correct_by_2000ms": 93
+      },
+      "new_misses": [],
+      "recovered": [],
+      "p95_delta_ms": -241.01
+    },
+    "lookup-3": {
+      "baseline": {
+        "n": 96,
+        "passed": 93,
+        "bare": 96,
+        "errors": 0,
+        "p50_ms": 447.18,
+        "p95_ms": 892.07,
+        "requests_s": 5.96,
+        "stable": 31,
+        "verdicts": {
+          "pass": 93,
+          "state": 3
+        },
+        "wrong_ids": [
+          "Q16"
+        ],
+        "by_group": {
+          "context": 21,
+          "lookup": 24,
+          "notes": 24,
+          "uncertainty": 24
+        },
+        "answers_on_uncertain": 0,
+        "correct_by_1000ms": 93,
+        "correct_by_2000ms": 93
+      },
+      "candidate": {
+        "n": 96,
+        "passed": 93,
+        "bare": 96,
+        "errors": 0,
+        "p50_ms": 295.44,
+        "p95_ms": 466.19,
+        "requests_s": 9.58,
+        "stable": 31,
+        "verdicts": {
+          "pass": 93,
+          "state": 3
+        },
+        "wrong_ids": [
+          "Q16"
+        ],
+        "by_group": {
+          "context": 21,
+          "lookup": 24,
+          "notes": 24,
+          "uncertainty": 24
+        },
+        "answers_on_uncertain": 0,
+        "correct_by_1000ms": 93,
+        "correct_by_2000ms": 93
+      },
+      "new_misses": [],
+      "recovered": [],
+      "p95_delta_ms": -425.88
+    }
+  }
+}

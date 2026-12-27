@@ -17,3 +17,4 @@
 - [Machine-readable results](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/results/summary.json)
 - [Questions and targets](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/data/questions.json)
 - [Local evaluation client](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/atlas.py)
+- [Glimmer Q8 draft, deadline checks and 384 follow-up measurements](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/glimmer-q8.md)
