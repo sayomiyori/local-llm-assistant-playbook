@@ -79,3 +79,7 @@ The [verifier](../tools/verify.py) reconstructs the available evidence, verifies
 ## Stage 7 · What changes with a Q8 draft?
 
 With the same Glimmer prefix protocol and three clients, lookup p95 dropped from 892 to 466 ms at 93/96 correct. Full-context p95 rose from 617 to 752 ms. All 11 Q8 misses involved the same two-turn reference, Q16. Keep that failure visible when choosing a runtime. [Protocol, paired results and limitations](glimmer-q8.md)
+
+## Stage 8 · Does the model know which object came first?
+
+Reverse the object order, swap first for second and repeat in English and Russian. Holding the evidence fixed, replacing the ordinal with an exact code recovered 37 answers across 144 pairs, moving from 107/144 to 144/144. The grammar is intentionally narrow. [Paired results, controls and scope](ordinal-protocol.md)

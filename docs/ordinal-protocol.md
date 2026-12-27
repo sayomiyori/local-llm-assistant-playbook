@@ -20,3 +20,26 @@ Include evidence selection, optional resolution, both local HTTP calls and outpu
 .venv/bin/python -B -m unittest test_ordinals
 .venv/bin/python -B ordinals.py --run runs/ordinals.jsonl --port 8080
 ```
+
+## Results
+
+| Check | Literal reference | Exact object code |
+| --- | ---: | ---: |
+| Correct, all attempts | 107/144 | 144/144 |
+| English | 51/72 | 72/72 |
+| Russian | 56/72 | 72/72 |
+| First object | 47/72 | 72/72 |
+| Second object | 60/72 | 72/72 |
+| Conflicts with both citations | 36/48 | 48/48 |
+| Median | 122.19 ms | 105.15 ms |
+| p95 | 153.02 ms | 133.65 ms |
+
+All correct responses arrived within one second. In 107 paired attempts both versions passed. Replacing the ordinal recovered the other 37, with no observed regressions. Thirteen distinct prompts failed at least once with literal wording. The hardest cases in this sample were references to the first object.
+
+For example, O05 names Mica-7B before Mica-7. The first object has two conflicting sector observations. The literal response missed the target in all three trials. Expanding the first reference to Mica-7B recovered both citations each time. The model still received the second object's observations.
+
+**Decision.** When a pair is unambiguous and ordered, bind the reference before asking the model for evidence. Preserve the wording if the pattern is ambiguous. The 48 prompts came from six pairs and a small set of templates on the same log that exposed Q16. This experiment provides no estimate for unseen syntax, ambiguous pronouns or general conversation.
+
+[Closed-set trace](../results/ordinals/trace.jsonl) · [Paired counts and digests](../results/ordinals/comparison.json) · [Protocol commit](https://github.com/sayomiyori/local-llm-assistant-playbook/commit/03ca513af6db7382f843561ae14f2f0fb54df2bd)
+
+Recheck the archive without a GPU with `.venv/bin/python -B ordinals.py`.

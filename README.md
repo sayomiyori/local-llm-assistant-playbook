@@ -17,6 +17,8 @@ With three requests in flight and full context, **Glimmer 1.5 30B** passed all 9
 
 **Follow-up · [Glimmer Q8 draft](docs/glimmer-q8.md)**. In 384 additional trials, lookup p95 with three clients fell from 892 to 466 ms. Both runs passed 93/96. Full-context p95 rose from 617 to 752 ms. The charts below show the original four profiles.
 
+[Which object came first?](docs/ordinal-protocol.md) With the same records, spelling out the object ID raised Glimmer's exact score from 107/144 to 144/144 on 48 templated prompts.
+
 ## RAG vs full context on an RTX 3090
 
 <img src="assets/results.svg" loading="lazy" width="100%" alt="Exact responses and p95 latency with full context and local retrieval at three concurrent requests" />
