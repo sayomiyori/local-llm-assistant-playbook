@@ -21,6 +21,8 @@ With three requests in flight and full context, **Glimmer 1.5 30B** passed all 9
 
 [What happens when the log changes?](docs/refresh.md) Across 720 paired prompts, all citation IDs appeared in the supplied records. Glimmer still gave 201 wrong answers with literal references. Binding the displayed object code before reading the latest evidence passed all 720 checks on this grammar.
 
+[Does the answer survive four phrasings?](docs/wording.md) Only 12 of 60 targets passed all three rounds in both languages and both positions with literal references. The explicit codes passed 60/60. This reuses the observation trace above.
+
 ## RAG vs full context on an RTX 3090
 
 <img src="assets/results.svg" loading="lazy" width="100%" alt="Exact responses and p95 latency with full context and local retrieval at three concurrent requests" />

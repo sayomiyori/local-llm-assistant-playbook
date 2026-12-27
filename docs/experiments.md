@@ -87,3 +87,7 @@ Reverse the object order, swap first for second and repeat in English and Russia
 ## Stage 9 · What if the observations change between turns?
 
 [Five versions of the same observations](refresh.md) distinguish an edited field from a missing one. Across 720 matched trials, Glimmer answered 519 correctly with a literal reference and 720 with an explicit code. With the requested field withdrawn, it scored 79/144 and 144/144 respectively. Every citation belonged to the supplied evidence even when the answer was wrong. Preserve the displayed order, refresh the evidence and verify the referenced subject.
+
+## Stage 10 · Does the answer survive a change of wording?
+
+[Regroup the observation revision trace](wording.md) by subject, field and evidence version. With a literal ordinal, 12 of 60 targets passed all four forms in all three rounds. With explicit object codes, 60 of 60 passed. The position comparison changed the list and the question together. This stage reuses the saved attempts offline.

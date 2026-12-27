@@ -20,6 +20,8 @@ The [plot guide](docs/experiments.md#reading-the-plots) explains the p95 compari
 
 The [observation revision figure](docs/refresh.md#which-answer-did-the-literal-response-match) has its own [generator](tools/render_refresh.py). Run `.venv/bin/python -B tools/render_refresh.py --check` to validate all 720 cells and the [post-run breakdown](results/refresh/evidence.json). The [figure tests](test_refresh_art.py) compare each cell with the paired question for the opposite position.
 
+[Wording stability](docs/wording.md) groups the published trace by subject and evidence version. Run `.venv/bin/python -B tools/wording.py` for an offline check of the [matched results](results/refresh/wording.json). [Tests](test_wording.py) cover directional counts, trace completeness and truncated answers.
+
 ## Follow an experiment
 
 A result belongs to one configuration, corpus revision and scoring contract. [The lab notebook](docs/experiments.md) records the question, evidence, counterexample and decision. Use the [run template](docs/run-template.md) to add a stage. Never silently replace a failed configuration or change an existing target to make it pass.

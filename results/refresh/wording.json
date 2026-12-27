@@ -1,0 +1,1373 @@
+{
+  "literal": {
+    "attempts_passed": 519,
+    "all_twelve": 12,
+    "correct_forms_per_round": {
+      "0": 0,
+      "1": 6,
+      "2": 55,
+      "3": 73,
+      "4": 46
+    },
+    "en_vs_ru": {
+      "both": 220,
+      "left_only": 17,
+      "right_only": 62,
+      "neither": 61
+    },
+    "first_vs_second": {
+      "both": 165,
+      "left_only": 75,
+      "right_only": 114,
+      "neither": 6
+    },
+    "per_target": [
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 2,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 2,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 2,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "same",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "same",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "same",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 2,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "same",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 0,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "same",
+        "passed": {
+          "en1": 0,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 2,
+          "ru1": 3,
+          "ru2": 0
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 0,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 2,
+          "ru1": 3,
+          "ru2": 3
+        }
+      }
+    ]
+  },
+  "resolved": {
+    "attempts_passed": 720,
+    "all_twelve": 60,
+    "correct_forms_per_round": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 180
+    },
+    "en_vs_ru": {
+      "both": 360,
+      "left_only": 0,
+      "right_only": 0,
+      "neither": 0
+    },
+    "first_vs_second": {
+      "both": 360,
+      "left_only": 0,
+      "right_only": 0,
+      "neither": 0
+    },
+    "per_target": [
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-13",
+        "field": "period",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Foam-3",
+        "field": "period",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-14",
+        "field": "alias",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Ibis-4",
+        "field": "alias",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-19",
+        "field": "filter",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Lyra-9",
+        "field": "filter",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7",
+        "field": "sector",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Mica-7B",
+        "field": "sector",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-12",
+        "field": "filter",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Opal-2",
+        "field": "filter",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-15",
+        "field": "station",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "remove-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "remove-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "revise-A",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "revise-B",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      },
+      {
+        "subject": "Vale-5",
+        "field": "station",
+        "edit": "same",
+        "passed": {
+          "en1": 3,
+          "en2": 3,
+          "ru1": 3,
+          "ru2": 3
+        }
+      }
+    ]
+  },
+  "trace_sha256": "a01b4e819957643a3d7665ccc76fa2df52227a6e09620b93fcb1bd266b47ee05"
+}
