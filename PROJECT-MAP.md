@@ -12,6 +12,7 @@
 6. [Tests](test_atlas.py), [verification](tools/verify.py) and [chart generation](tools/render.py) are independent of a running model.
 7. [Glimmer Q8](docs/glimmer-q8.md) covers a separate 384-attempt run. The [comparison tool](tools/glimmer_q8.py) checks it against the original prefix trace. The plots below still describe the initial four profiles.
 8. [Two-turn reference resolution](docs/ordinal-protocol.md) compares 144 paired attempts with unchanged records. [The runner](ordinals.py) saves only closed-set fields. [Tests](test_ordinals.py) check resolver controls, evidence identity and pairing.
+9. [Changing observations](docs/refresh.md) separates list order from fresh evidence. [The runner](refresh.py) compares literal and resolved follow-ups with identical evidence. [Tests](test_refresh.py) also cover the three offline policies.
 
 ## Read or update the charts
 
