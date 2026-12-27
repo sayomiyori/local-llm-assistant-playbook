@@ -19,3 +19,4 @@
 - [Local evaluation client](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/atlas.py)
 - [Glimmer Q8 draft, deadline checks and 384 follow-up measurements](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/glimmer-q8.md)
 - [Two-turn reference resolution with fixed evidence and 144 matched pairs](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/ordinal-protocol.md)
+- [Resolving references after an observation changes, 480 offline checks and 720 paired prompts](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/refresh.md)

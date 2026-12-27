@@ -1,0 +1,113 @@
+{
+  "lookup_controls": {
+    "saved_answer": {
+      "kept": 144,
+      "reversed": 144,
+      "passed": 288,
+      "n": 480
+    },
+    "current_rank": {
+      "kept": 240,
+      "reversed": 0,
+      "passed": 240,
+      "n": 480
+    },
+    "displayed_id": {
+      "kept": 240,
+      "reversed": 240,
+      "passed": 480,
+      "n": 480
+    }
+  },
+  "paired": {
+    "both": 519,
+    "gained": 201,
+    "lost": 0,
+    "neither": 0
+  },
+  "literal": {
+    "passed": 519,
+    "n": 720,
+    "groups": {
+      "peer_remove": {
+        "passed": 110,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      },
+      "peer_revise": {
+        "passed": 105,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      },
+      "same": {
+        "passed": 109,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      },
+      "selected_remove": {
+        "passed": 79,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      },
+      "selected_revise": {
+        "passed": 116,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      }
+    },
+    "p50_ms": 121.1,
+    "p95_ms": 249.63,
+    "correct_by_1s": 519
+  },
+  "resolved": {
+    "passed": 720,
+    "n": 720,
+    "groups": {
+      "peer_remove": {
+        "passed": 144,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      },
+      "peer_revise": {
+        "passed": 144,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      },
+      "same": {
+        "passed": 144,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      },
+      "selected_remove": {
+        "passed": 144,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      },
+      "selected_revise": {
+        "passed": 144,
+        "n": 144,
+        "matches_previous": 0,
+        "unseen_citation": 0
+      }
+    },
+    "p50_ms": 101.98,
+    "p95_ms": 235.15,
+    "correct_by_1s": 720
+  },
+  "sha256": {
+    "refresh.py": "97de707a09779c4e4d747e49fd34e0c6b11a648360f07bf93e67e78f1372ac8f",
+    "ordinals.py": "57f50c078478e497a92b39b31f1211f00332080f9c39b75bb6404a69af686801",
+    "atlas.py": "8ed7efe8932ca907629cbeb4660ca3e407f33859fc3e8cfa0c2671870c2297f3",
+    "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
+    "trace": "a01b4e819957643a3d7665ccc76fa2df52227a6e09620b93fcb1bd266b47ee05"
+  }
+}

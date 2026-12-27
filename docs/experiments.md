@@ -83,3 +83,7 @@ With the same Glimmer prefix protocol and three clients, lookup p95 dropped from
 ## Stage 8 · Does the model know which object came first?
 
 Reverse the object order, swap first for second and repeat in English and Russian. Holding the evidence fixed, replacing the ordinal with an exact code recovered 37 answers across 144 pairs, moving from 107/144 to 144/144. The grammar is intentionally narrow. [Paired results, controls and scope](ordinal-protocol.md)
+
+## Stage 9 · What if the observations change between turns?
+
+[Five versions of the same observations](refresh.md) distinguish an edited field from a missing one. Across 720 matched trials, Glimmer answered 519 correctly with a literal reference and 720 with an explicit code. With the requested field withdrawn, it scored 79/144 and 144/144 respectively. Every citation belonged to the supplied evidence even when the answer was wrong. Preserve the displayed order, refresh the evidence and verify the referenced subject.

@@ -47,3 +47,35 @@ Require an exact state, value and complete citation set. Keep timeouts and parse
 ```
 
 [Protocol tests](../test_refresh.py) verify the six pairs, 30 evidence snapshots, all 240 target states, paired order and output vocabulary. The offline controls require no running model.
+
+## Results from 720 paired prompts
+
+[Protocol committed before inference](https://github.com/sayomiyori/local-llm-assistant-playbook/commit/f2c2a31c8572aebd24d2afd56a6419d4d1afe785) · [All 1,440 responses](../results/refresh/trace.jsonl) · [Summary and hashes](../results/refresh/summary.json)
+
+| Observation change | Literal reference | Resolved code |
+| --- | ---: | ---: |
+| No change | 109/144 | 144/144 |
+| Other object corrected | 105/144 | 144/144 |
+| Other object's field withdrawn | 110/144 | 144/144 |
+| Selected object corrected | 116/144 | 144/144 |
+| Selected object's field withdrawn | 79/144 | 144/144 |
+| **Exact answers** | **519/720** | **720/720** |
+| Correct by one second | 519/720 | 720/720 |
+| Median | 121.10 ms | 101.98 ms |
+| p95 | 249.63 ms | 235.15 ms |
+
+Both versions passed in 519 pairs. The resolved input recovered 201 answers with no measured losses. All 1,440 outputs parsed as bare JSON. No response cited a record outside its input. An allowlist of citation IDs would therefore have caught none of the 201 wrong answers.
+
+### A correct citation for the wrong subject
+
+In O07 with remove-A, the reader sees Mica-7B and Mica-7, then asks for the second object's sector. Only Mica-7B still has sector observations. On the first repeat, the literal response reported a conflict and cited N10 and N63. That is a faithful summary of Mica-7B. The reader asked about Mica-7, whose sector was missing.
+
+Keep the IDs in the order shown. When the request is unambiguous, bind the code to that order and look up its current observations. Check every citation against both the subject and the field. Treat a withdrawal as missing evidence.
+
+The six pairs and the grammar were already used in an earlier experiment. The 720 pairs include repeated prompts. They cannot establish accuracy on unseen phrasing. Both arms share one warm server, so the timing difference alone does not establish a speedup.
+
+```sh
+.venv/bin/python -B refresh.py
+```
+
+This command reconstructs every edit, validates row order and vocabulary, scores all pairs again and compares the result with the checked-in summary. It works offline.
