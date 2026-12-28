@@ -1,15 +1,15 @@
 """Draw the author's wordmark and the benchmark figures from the verified traces."""
 import argparse
 import csv
-from html import escape
 import io
 import json
 import math
-from pathlib import Path
 import sys
+from html import escape
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from tools.verify import ROOT, NAMES, build, require  # noqa: E402
+from tools.verify import NAMES, ROOT, build, require
 
 SHORT = {"qwen4": "Qwen4", "glimmer": "Glimmer", "glimmer-fast": "Glimmer prefix", "qwen3": "Qwen3"}
 BADGES = ("hardware", "corpus", "samples", "offline")
