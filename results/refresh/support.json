@@ -1,0 +1,58 @@
+{
+  "decisions": {
+    "literal": {
+      "listed": {
+        "accepted_right": 519,
+        "accepted_wrong": 201,
+        "blocked_right": 0,
+        "blocked_wrong": 0
+      },
+      "nonempty": {
+        "accepted_right": 440,
+        "accepted_wrong": 173,
+        "blocked_right": 79,
+        "blocked_wrong": 28
+      },
+      "supported": {
+        "accepted_right": 519,
+        "accepted_wrong": 0,
+        "blocked_right": 0,
+        "blocked_wrong": 201
+      }
+    },
+    "resolved": {
+      "listed": {
+        "accepted_right": 720,
+        "accepted_wrong": 0,
+        "blocked_right": 0,
+        "blocked_wrong": 0
+      },
+      "nonempty": {
+        "accepted_right": 576,
+        "accepted_wrong": 0,
+        "blocked_right": 144,
+        "blocked_wrong": 0
+      },
+      "supported": {
+        "accepted_right": 720,
+        "accepted_wrong": 0,
+        "blocked_right": 0,
+        "blocked_wrong": 0
+      }
+    }
+  },
+  "support_verdicts": {
+    "literal": {
+      "other_object": 160,
+      "pass": 519,
+      "state": 41
+    },
+    "resolved": {
+      "pass": 720
+    }
+  },
+  "sha256": {
+    "trace": "a01b4e819957643a3d7665ccc76fa2df52227a6e09620b93fcb1bd266b47ee05",
+    "checker": "07b1c9b70c5420741aac22c5690554c6f8f45fc2d7f8547e63ba0b0c307b446d"
+  }
+}
