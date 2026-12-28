@@ -1,0 +1,152 @@
+{
+  "questions": 288,
+  "input_pairs": 576,
+  "policies": {
+    "joined": {
+      "decisions": 1152,
+      "counts": {
+        "correct": 96,
+        "refused": 288,
+        "wrong": 480,
+        "withheld": 288
+      },
+      "conditions": {
+        "code.plain": {
+          "correct": 96
+        },
+        "code.note": {
+          "refused": 96
+        },
+        "alias.plain": {
+          "refused": 96
+        },
+        "alias.note": {
+          "wrong": 96
+        },
+        "uppercase.plain": {
+          "refused": 96
+        },
+        "uppercase.note": {
+          "wrong": 96
+        },
+        "shared.plain": {
+          "withheld": 96
+        },
+        "shared.note": {
+          "wrong": 96
+        },
+        "retired.plain": {
+          "withheld": 96
+        },
+        "retired.note": {
+          "wrong": 96
+        },
+        "inaccessible.plain": {
+          "withheld": 96
+        },
+        "inaccessible.note": {
+          "wrong": 96
+        }
+      }
+    },
+    "separated": {
+      "decisions": 1152,
+      "counts": {
+        "correct": 192,
+        "refused": 384,
+        "withheld": 576
+      },
+      "conditions": {
+        "code.plain": {
+          "correct": 96
+        },
+        "code.note": {
+          "correct": 96
+        },
+        "alias.plain": {
+          "refused": 96
+        },
+        "alias.note": {
+          "refused": 96
+        },
+        "uppercase.plain": {
+          "refused": 96
+        },
+        "uppercase.note": {
+          "refused": 96
+        },
+        "shared.plain": {
+          "withheld": 96
+        },
+        "shared.note": {
+          "withheld": 96
+        },
+        "retired.plain": {
+          "withheld": 96
+        },
+        "retired.note": {
+          "withheld": 96
+        },
+        "inaccessible.plain": {
+          "withheld": 96
+        },
+        "inaccessible.note": {
+          "withheld": 96
+        }
+      }
+    },
+    "scoped": {
+      "decisions": 1152,
+      "counts": {
+        "correct": 576,
+        "withheld": 576
+      },
+      "conditions": {
+        "code.plain": {
+          "correct": 96
+        },
+        "code.note": {
+          "correct": 96
+        },
+        "alias.plain": {
+          "correct": 96
+        },
+        "alias.note": {
+          "correct": 96
+        },
+        "uppercase.plain": {
+          "correct": 96
+        },
+        "uppercase.note": {
+          "correct": 96
+        },
+        "shared.plain": {
+          "withheld": 96
+        },
+        "shared.note": {
+          "withheld": 96
+        },
+        "retired.plain": {
+          "withheld": 96
+        },
+        "retired.note": {
+          "withheld": 96
+        },
+        "inaccessible.plain": {
+          "withheld": 96
+        },
+        "inaccessible.note": {
+          "withheld": 96
+        }
+      }
+    }
+  },
+  "meets_rule": true,
+  "sha256": {
+    "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
+    "premises.py": "103d63c05b8db1d8c41f15f250c923775f377f5202c3530bdb41a15ca15b3ad4",
+    "evidence.py": "4eaf4cebc76f1b0f5cfe9da5d34fd28b3753f9de66ef71e0d770452a02466297",
+    "scopes.py": "d109ff900d052df1ef9bd9d8440db4e16107e5fe9d29244661a683c30c776710",
+    "tools/score_names.py": "c00d4563cf5893ea33b5365e4f6c502e52ed73b2d7948e451b3f3ac6ed799040"
+  }
+}
