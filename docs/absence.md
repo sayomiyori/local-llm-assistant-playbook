@@ -27,10 +27,13 @@ A second, offline policy uses the same original responses when a row exists and 
 
 ## Reproduce
 
-The [runner](../absence.py) generates all cases from the public log and P1 selections. The first two commands below are offline. The final command expects a running local [Glimmer Q8 server](glimmer-q8.md).
+The [runner](../absence.py) generates all cases from the public log and P1 selections. The first two commands below are offline. The collection command expects a running local [Glimmer Q8 server](glimmer-q8.md).
 
 ```sh
 .venv/bin/python -B -m unittest -q test_absence
 .venv/bin/python -B absence.py
 .venv/bin/python -B absence.py --port 8080 --run runs/p2.jsonl
+.venv/bin/python -B tools/score_absence.py --trace runs/p2.jsonl
 ```
+
+[The scorer](../tools/score_absence.py) compares both arms on the same question, view and round. A gain is an exact complete-arm reply where the original missed. A loss is the reverse. Repeated pairs are dependent. The replay uses the complete snapshot to check for absence before considering any generated answer.
