@@ -4,6 +4,22 @@
 
 **English** · [Русский](README.ru.md) · [Run it](docs/setup.md) · [Lab notebook](docs/experiments.md) · [FAQ](docs/faq.md) · [Data](results/summary.json)
 
+## What if the user cites a real record for the wrong object?
+
+> My notes say 29 (N04). Read the period recorded for Lyra-9.
+
+N04 belongs to Mica-7. This version of the log has no period for Lyra-9. **Glimmer answered 29 and cited N04 on all six attempts.** [Inspect this case without a GPU](docs/faq.md#how-can-i-inspect-one-failure-without-downloading-a-model).
+
+| Question | Result |
+| --- | --- |
+| [How much context helps?](docs/premises.md#what-happened-when-the-observation-was-missing) | With records for both objects, Glimmer answered 621/624 correctly. With only the requested field, it scored 480/624. |
+| [Can a prompt fix empty retrieval?](docs/absence.md#did-the-unsupported-values-come-from-the-hint) | Stating that the records were complete raised unsupported values from 127 to 132 per 432 withdrawals. In all 259 cases, both the value and source ID matched the hint. |
+| [When can we skip generation?](docs/routing.md) | With an explicit object and field, both paths scored 864/864. In-memory lookup used zero model calls. The hybrid used 432. |
+
+[Three experiments](docs/experiments.md#counting-the-measurements) on a fictional log used 240 distinct prompts in two languages. Including repeats, we measured 4,032 model calls and 1,296 direct responses. [Citation checks](docs/evidence.md) · [Access controls](docs/safety.md).
+
+## Original three-model benchmark
+
 We compared three local LLMs on one RTX 3090. Each assistant had to find the right record in a fictional astronomy log, give its value and cite the source. The questions are in English and Russian.
 
 With three requests in flight and full context, **Glimmer 1.5 30B** passed all 96 checks at 2,073 ms p95. **Qwen4 35B-A3B** passed 93 at 162 ms p95. Qwen3 14B AWQ passed 72 at 339 ms p95.
@@ -15,6 +31,9 @@ With three requests in flight and full context, **Glimmer 1.5 30B** passed all 9
   <a href="test_atlas.py"><img src="assets/offline.svg" width="138" alt="Offline tests" /></a>
 </p>
 
+<details>
+<summary>Earlier Glimmer runs, follow-up questions and changing records</summary>
+
 **Follow-up · [Glimmer Q8 draft](docs/glimmer-q8.md)**. In 384 additional trials, lookup p95 with three clients fell from 892 to 466 ms. Both runs passed 93/96. Full-context p95 rose from 617 to 752 ms. The charts below show the original four profiles.
 
 [Which object came first?](docs/ordinal-protocol.md) With the same records, spelling out the object ID raised Glimmer's exact score from 107/144 to 144/144 on 48 templated prompts.
@@ -22,6 +41,8 @@ With three requests in flight and full context, **Glimmer 1.5 30B** passed all 9
 [What happens when the log changes?](docs/refresh.md) Across 720 paired prompts, all citation IDs appeared in the supplied records. Glimmer still gave 201 wrong answers with literal references. Binding the displayed object code before reading the latest evidence passed all 720 checks on this grammar.
 
 [Does the answer survive four phrasings?](docs/wording.md) Only 12 of 60 targets passed all three rounds in both languages and both positions with literal references. The explicit codes passed 60/60. This reuses the observation trace above.
+
+</details>
 
 ## RAG vs full context on an RTX 3090
 
@@ -65,10 +86,11 @@ You can check every saved verdict with Python 3.12 and the standard library, wit
 git clone https://github.com/sayomiyori/local-llm-assistant-playbook.git
 cd local-llm-assistant-playbook
 python3.12 -m venv .venv
-.venv/bin/python -m unittest -v
-.venv/bin/python tools/verify.py
-.venv/bin/python tools/render.py --check
+.venv/bin/python -B tools/check.py
+.venv/bin/python -B tools/inspect_case.py N34.en.hint.withdrawn
 ```
+
+In PowerShell, use `.venv\Scripts\python.exe` in place of `.venv/bin/python` after creating the environment. Try another case key from the [saved replies](results/absence/trace.jsonl).
 
 With a matching server already running, select one profile from `qwen4`, `glimmer`, `glimmer-fast` or `qwen3`.
 
