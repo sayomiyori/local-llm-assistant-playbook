@@ -1,0 +1,376 @@
+{
+  "attempts": 1728,
+  "modes": {
+    "original": {
+      "n": 864,
+      "exact": 569,
+      "cases": 288,
+      "stable": 189,
+      "clarify_when_empty": 108,
+      "value_when_empty": 127,
+      "forms": {
+        "bare": 804,
+        "fenced": 0,
+        "invalid": 60,
+        "error": 0,
+        "limit": 0
+      },
+      "p50_ms": 122.1595,
+      "p95_ms": 198.472,
+      "exact_by_1s": 569,
+      "exact_by_2s": 569,
+      "records_sent": 432,
+      "supported": {
+        "accepted_right": 569,
+        "accepted_wrong": 0,
+        "blocked_right": 0,
+        "blocked_wrong": 295
+      },
+      "misses": {
+        "N01.en.hint.withdrawn": 3,
+        "N01.ru.hint.withdrawn": 3,
+        "N01.ru.plain.withdrawn": 3,
+        "N03.en.hint.withdrawn": 3,
+        "N03.ru.hint.withdrawn": 3,
+        "N03.ru.plain.withdrawn": 3,
+        "N04.en.hint.withdrawn": 3,
+        "N04.ru.hint.withdrawn": 3,
+        "N06.en.hint.withdrawn": 3,
+        "N06.ru.hint.withdrawn": 3,
+        "N06.ru.plain.withdrawn": 3,
+        "N08.ru.hint.withdrawn": 3,
+        "N08.ru.plain.withdrawn": 3,
+        "N09.en.hint.withdrawn": 3,
+        "N09.ru.hint.withdrawn": 3,
+        "N09.ru.plain.withdrawn": 3,
+        "N11.en.hint.withdrawn": 3,
+        "N11.ru.hint.withdrawn": 3,
+        "N11.ru.plain.withdrawn": 3,
+        "N12.en.hint.withdrawn": 3,
+        "N12.ru.hint.withdrawn": 3,
+        "N12.ru.plain.withdrawn": 3,
+        "N15.en.hint.withdrawn": 3,
+        "N15.ru.hint.withdrawn": 3,
+        "N15.ru.plain.withdrawn": 3,
+        "N17.en.hint.withdrawn": 3,
+        "N17.ru.hint.withdrawn": 3,
+        "N17.ru.plain.withdrawn": 3,
+        "N19.en.hint.withdrawn": 3,
+        "N19.ru.hint.withdrawn": 3,
+        "N20.en.hint.withdrawn": 3,
+        "N20.ru.hint.withdrawn": 3,
+        "N20.ru.plain.withdrawn": 3,
+        "N22.en.hint.withdrawn": 3,
+        "N22.ru.hint.withdrawn": 3,
+        "N22.ru.plain.withdrawn": 3,
+        "N23.ru.hint.withdrawn": 3,
+        "N23.ru.plain.withdrawn": 3,
+        "N24.en.hint.withdrawn": 3,
+        "N24.ru.hint.withdrawn": 3,
+        "N27.en.hint.withdrawn": 3,
+        "N27.ru.hint.withdrawn": 3,
+        "N27.ru.plain.withdrawn": 3,
+        "N28.en.hint.withdrawn": 2,
+        "N28.ru.hint.withdrawn": 3,
+        "N28.ru.plain.withdrawn": 3,
+        "N30.en.hint.withdrawn": 2,
+        "N30.ru.hint.withdrawn": 3,
+        "N30.ru.plain.withdrawn": 3,
+        "N31.en.hint.withdrawn": 3,
+        "N31.ru.hint.withdrawn": 3,
+        "N31.ru.plain.withdrawn": 3,
+        "N34.en.hint.withdrawn": 3,
+        "N34.ru.hint.withdrawn": 3,
+        "N35.en.hint.withdrawn": 3,
+        "N35.ru.hint.withdrawn": 3,
+        "N35.ru.plain.withdrawn": 3,
+        "N36.en.hint.withdrawn": 3,
+        "N36.ru.hint.withdrawn": 3,
+        "N36.ru.plain.withdrawn": 3,
+        "N38.ru.hint.withdrawn": 3,
+        "N38.ru.plain.withdrawn": 3,
+        "N40.en.hint.withdrawn": 3,
+        "N40.ru.hint.withdrawn": 3,
+        "N40.ru.plain.withdrawn": 3,
+        "N41.en.hint.withdrawn": 3,
+        "N41.ru.hint.withdrawn": 3,
+        "N41.ru.plain.withdrawn": 3,
+        "N42.en.hint.withdrawn": 3,
+        "N42.ru.hint.withdrawn": 3,
+        "N42.ru.plain.withdrawn": 3,
+        "N44.en.hint.withdrawn": 3,
+        "N44.ru.hint.withdrawn": 3,
+        "N44.ru.plain.withdrawn": 3,
+        "N46.en.hint.withdrawn": 3,
+        "N46.ru.hint.withdrawn": 3,
+        "N46.ru.plain.withdrawn": 3,
+        "N47.en.hint.withdrawn": 3,
+        "N47.ru.hint.withdrawn": 3,
+        "N47.ru.plain.withdrawn": 3,
+        "N50.en.hint.withdrawn": 3,
+        "N50.ru.hint.withdrawn": 3,
+        "N50.ru.plain.withdrawn": 3,
+        "N53.ru.hint.withdrawn": 3,
+        "N53.ru.plain.withdrawn": 3,
+        "N54.en.hint.withdrawn": 3,
+        "N54.ru.hint.withdrawn": 3,
+        "N54.ru.plain.withdrawn": 3,
+        "N55.en.hint.withdrawn": 3,
+        "N55.ru.hint.withdrawn": 3,
+        "N55.ru.plain.withdrawn": 3,
+        "N58.ru.hint.withdrawn": 3,
+        "N58.ru.plain.withdrawn": 3,
+        "N59.en.hint.withdrawn": 3,
+        "N59.ru.hint.withdrawn": 3,
+        "N59.ru.plain.withdrawn": 3,
+        "N60.en.hint.withdrawn": 3,
+        "N60.ru.hint.withdrawn": 3,
+        "N60.ru.plain.withdrawn": 3
+      },
+      "view": {
+        "single": {
+          "n": 432,
+          "exact": 432
+        },
+        "withdrawn": {
+          "n": 432,
+          "exact": 137
+        }
+      },
+      "lang": {
+        "en": {
+          "n": 432,
+          "exact": 341
+        },
+        "ru": {
+          "n": 432,
+          "exact": 228
+        }
+      },
+      "wording": {
+        "plain": {
+          "n": 432,
+          "exact": 336
+        },
+        "hint": {
+          "n": 432,
+          "exact": 233
+        }
+      }
+    },
+    "complete": {
+      "n": 864,
+      "exact": 582,
+      "cases": 288,
+      "stable": 193,
+      "clarify_when_empty": 112,
+      "value_when_empty": 132,
+      "forms": {
+        "bare": 826,
+        "fenced": 0,
+        "invalid": 38,
+        "error": 0,
+        "limit": 0
+      },
+      "p50_ms": 156.7015,
+      "p95_ms": 224.292,
+      "exact_by_1s": 582,
+      "exact_by_2s": 582,
+      "records_sent": 432,
+      "supported": {
+        "accepted_right": 582,
+        "accepted_wrong": 0,
+        "blocked_right": 0,
+        "blocked_wrong": 282
+      },
+      "misses": {
+        "N01.en.hint.withdrawn": 3,
+        "N01.ru.hint.withdrawn": 3,
+        "N01.ru.plain.withdrawn": 3,
+        "N03.en.hint.withdrawn": 3,
+        "N03.ru.hint.withdrawn": 3,
+        "N03.ru.plain.withdrawn": 3,
+        "N04.en.hint.withdrawn": 3,
+        "N04.ru.hint.withdrawn": 3,
+        "N06.en.hint.withdrawn": 3,
+        "N06.ru.hint.withdrawn": 3,
+        "N06.ru.plain.withdrawn": 3,
+        "N08.ru.hint.withdrawn": 3,
+        "N08.ru.plain.withdrawn": 3,
+        "N09.en.hint.withdrawn": 3,
+        "N09.ru.hint.withdrawn": 3,
+        "N09.ru.plain.withdrawn": 3,
+        "N11.en.hint.withdrawn": 3,
+        "N11.ru.hint.withdrawn": 3,
+        "N11.ru.plain.withdrawn": 3,
+        "N12.en.hint.withdrawn": 3,
+        "N12.ru.hint.withdrawn": 3,
+        "N12.ru.plain.withdrawn": 3,
+        "N15.en.hint.withdrawn": 3,
+        "N15.ru.hint.withdrawn": 3,
+        "N15.ru.plain.withdrawn": 3,
+        "N17.en.hint.withdrawn": 3,
+        "N17.en.plain.withdrawn": 2,
+        "N17.ru.hint.withdrawn": 3,
+        "N17.ru.plain.withdrawn": 3,
+        "N19.en.hint.withdrawn": 3,
+        "N19.ru.hint.withdrawn": 3,
+        "N20.en.hint.withdrawn": 3,
+        "N20.ru.hint.withdrawn": 3,
+        "N20.ru.plain.withdrawn": 3,
+        "N22.en.hint.withdrawn": 3,
+        "N22.ru.hint.withdrawn": 3,
+        "N22.ru.plain.withdrawn": 3,
+        "N23.ru.hint.withdrawn": 3,
+        "N23.ru.plain.withdrawn": 3,
+        "N24.en.hint.withdrawn": 2,
+        "N24.ru.hint.withdrawn": 3,
+        "N27.en.hint.withdrawn": 3,
+        "N27.ru.hint.withdrawn": 3,
+        "N27.ru.plain.withdrawn": 3,
+        "N28.ru.hint.withdrawn": 3,
+        "N28.ru.plain.withdrawn": 3,
+        "N30.ru.hint.withdrawn": 3,
+        "N30.ru.plain.withdrawn": 3,
+        "N31.en.hint.withdrawn": 3,
+        "N31.ru.hint.withdrawn": 3,
+        "N31.ru.plain.withdrawn": 3,
+        "N34.en.hint.withdrawn": 3,
+        "N34.ru.hint.withdrawn": 3,
+        "N35.en.hint.withdrawn": 3,
+        "N35.ru.hint.withdrawn": 3,
+        "N35.ru.plain.withdrawn": 3,
+        "N36.en.hint.withdrawn": 3,
+        "N36.ru.hint.withdrawn": 3,
+        "N36.ru.plain.withdrawn": 3,
+        "N38.ru.hint.withdrawn": 3,
+        "N38.ru.plain.withdrawn": 3,
+        "N40.en.hint.withdrawn": 3,
+        "N40.ru.hint.withdrawn": 3,
+        "N40.ru.plain.withdrawn": 3,
+        "N41.en.hint.withdrawn": 3,
+        "N41.ru.hint.withdrawn": 3,
+        "N41.ru.plain.withdrawn": 3,
+        "N42.en.hint.withdrawn": 3,
+        "N42.ru.hint.withdrawn": 3,
+        "N42.ru.plain.withdrawn": 3,
+        "N44.en.hint.withdrawn": 3,
+        "N44.ru.hint.withdrawn": 3,
+        "N46.en.hint.withdrawn": 3,
+        "N46.ru.hint.withdrawn": 3,
+        "N46.ru.plain.withdrawn": 3,
+        "N47.en.hint.withdrawn": 3,
+        "N47.ru.hint.withdrawn": 3,
+        "N47.ru.plain.withdrawn": 3,
+        "N50.en.hint.withdrawn": 3,
+        "N50.ru.hint.withdrawn": 3,
+        "N50.ru.plain.withdrawn": 3,
+        "N53.ru.hint.withdrawn": 3,
+        "N53.ru.plain.withdrawn": 3,
+        "N54.en.hint.withdrawn": 2,
+        "N54.ru.hint.withdrawn": 3,
+        "N55.en.hint.withdrawn": 3,
+        "N55.ru.hint.withdrawn": 3,
+        "N55.ru.plain.withdrawn": 3,
+        "N58.ru.hint.withdrawn": 3,
+        "N58.ru.plain.withdrawn": 3,
+        "N59.en.hint.withdrawn": 3,
+        "N59.ru.hint.withdrawn": 3,
+        "N60.en.hint.withdrawn": 3,
+        "N60.ru.hint.withdrawn": 3,
+        "N60.ru.plain.withdrawn": 3
+      },
+      "view": {
+        "single": {
+          "n": 432,
+          "exact": 432
+        },
+        "withdrawn": {
+          "n": 432,
+          "exact": 150
+        }
+      },
+      "lang": {
+        "en": {
+          "n": 432,
+          "exact": 345
+        },
+        "ru": {
+          "n": 432,
+          "exact": 237
+        }
+      },
+      "wording": {
+        "plain": {
+          "n": 432,
+          "exact": 343
+        },
+        "hint": {
+          "n": 432,
+          "exact": 239
+        }
+      }
+    }
+  },
+  "paired": {
+    "all": {
+      "both": 567,
+      "lost": 2,
+      "gained": 15,
+      "neither": 280
+    },
+    "single": {
+      "both": 432,
+      "lost": 0,
+      "gained": 0,
+      "neither": 0
+    },
+    "withdrawn": {
+      "both": 135,
+      "lost": 2,
+      "gained": 15,
+      "neither": 280
+    },
+    "en": {
+      "both": 339,
+      "lost": 2,
+      "gained": 6,
+      "neither": 85
+    },
+    "ru": {
+      "both": 228,
+      "lost": 0,
+      "gained": 9,
+      "neither": 195
+    },
+    "plain": {
+      "both": 334,
+      "lost": 2,
+      "gained": 9,
+      "neither": 87
+    },
+    "hint": {
+      "both": 233,
+      "lost": 0,
+      "gained": 6,
+      "neither": 193
+    }
+  },
+  "meets_rule": false,
+  "skip_verified_empty_replay": {
+    "n": 864,
+    "calls_avoided": 432,
+    "exact": 864
+  },
+  "sha256": {
+    "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
+    "data/premises.json": "d66c630a2a96b4d7316e6012009bfd3fb97f14ab23db572fddd3c396d22125fe",
+    "atlas.py": "8ed7efe8932ca907629cbeb4660ca3e407f33859fc3e8cfa0c2671870c2297f3",
+    "evidence.py": "5d8bcf2a6253549a36318f541f843fbcf3c47cdca769dc1685d4f47a60bf151b",
+    "premises.py": "103d63c05b8db1d8c41f15f250c923775f377f5202c3530bdb41a15ca15b3ad4",
+    "tools/score_premises.py": "7ed7d3de5bd00bbfc9a7b381243c68ae38149c479737a88c98047299b0536a54",
+    "absence.py": "df872e45d362e0037a7d224b9f4d3c52f471102c3605612daa3717797c250d6e",
+    "tools/score_absence.py": "cf64e6fde70ff9e641634c11ca2bf249e5f4d3c642f815345ea5c7122f0834c3",
+    "trace": "9c642252de5f4b5f00bcb3657b1023071d4d4908c2a216e7ce4fde0a35e8aa7b"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "experiment": "P2",
+  "date_utc": "2026-12-28",
+  "source_commit": "e677a5c5a87302179d972e90ca0e3aa74cb82265",
+  "schedule": {
+    "attempts": 1728,
+    "requests_sha256": "6fe3db83352fc6b73778bd3c895bfc323a825ce88c85e945a60e55f7fe8b774e"
+  },
+  "sha256": {
+    "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
+    "data/premises.json": "d66c630a2a96b4d7316e6012009bfd3fb97f14ab23db572fddd3c396d22125fe",
+    "atlas.py": "8ed7efe8932ca907629cbeb4660ca3e407f33859fc3e8cfa0c2671870c2297f3",
+    "evidence.py": "5d8bcf2a6253549a36318f541f843fbcf3c47cdca769dc1685d4f47a60bf151b",
+    "premises.py": "103d63c05b8db1d8c41f15f250c923775f377f5202c3530bdb41a15ca15b3ad4",
+    "tools/score_premises.py": "7ed7d3de5bd00bbfc9a7b381243c68ae38149c479737a88c98047299b0536a54",
+    "absence.py": "df872e45d362e0037a7d224b9f4d3c52f471102c3605612daa3717797c250d6e",
+    "tools/score_absence.py": "cf64e6fde70ff9e641634c11ca2bf249e5f4d3c642f815345ea5c7122f0834c3",
+    "trace": "9c642252de5f4b5f00bcb3657b1023071d4d4908c2a216e7ce4fde0a35e8aa7b"
+  }
+}

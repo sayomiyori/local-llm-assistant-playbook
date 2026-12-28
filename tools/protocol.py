@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+import absence
 import atlas
 import premises
 from tools.verify import digest, require
@@ -30,6 +31,12 @@ def p1():
         yield case.key, mode, repeat, messages, [r["id"] for r in rows]
 
 
+def p2():
+    for case, mode, repeat in absence.schedule():
+        messages, rows = absence.prepare(absence.question(case), absence.snapshot(case), mode)
+        yield case.key, mode, repeat, messages, [r["id"] for r in rows]
+
+
 def verify(folder, trials):
     root = ROOT / "results" / folder
     saved = json.loads((root / "run.json").read_bytes(), object_pairs_hook=atlas.unique)
@@ -41,3 +48,4 @@ def verify(folder, trials):
 
 if __name__ == "__main__":
     verify("premises", p1())
+    verify("absence", p2())
