@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT))
 import absence
 import atlas
 import premises
+import routing
 from tools.verify import digest, require
 
 
@@ -37,6 +38,16 @@ def p2():
         yield case.key, mode, repeat, messages, [r["id"] for r in rows]
 
 
+def p3():
+    for case, mode, repeat in routing.schedule():
+        text = absence.question(case)
+        messages, rows = premises.prepare(text, absence.snapshot(case), "field")
+        if mode == "direct" or len(rows) != 1:
+            messages = []
+        # Direct reads still need their question and selected evidence covered.
+        yield case.key, mode, repeat, [text, messages], [r["id"] for r in rows]
+
+
 def verify(folder, trials):
     root = ROOT / "results" / folder
     saved = json.loads((root / "run.json").read_bytes(), object_pairs_hook=atlas.unique)
@@ -49,3 +60,4 @@ def verify(folder, trials):
 if __name__ == "__main__":
     verify("premises", p1())
     verify("absence", p2())
+    verify("routing", p3())

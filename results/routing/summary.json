@@ -1,0 +1,92 @@
+{
+  "reads": 1728,
+  "modes": {
+    "hybrid": {
+      "n": 864,
+      "exact": 864,
+      "calls": 432,
+      "blocked": 0,
+      "unsupported": 0,
+      "exact_by_1s": 864,
+      "exact_by_2s": 864,
+      "p50_ms": 34.253778,
+      "p95_ms": 188.03092,
+      "single": {
+        "n": 432,
+        "exact": 432,
+        "calls": 432,
+        "blocked": 0,
+        "unsupported": 0,
+        "exact_by_1s": 432,
+        "exact_by_2s": 432,
+        "p50_ms": 125.832213,
+        "p95_ms": 188.703084
+      },
+      "withdrawn": {
+        "n": 432,
+        "exact": 432,
+        "calls": 0,
+        "blocked": 0,
+        "unsupported": 0,
+        "exact_by_1s": 432,
+        "exact_by_2s": 432,
+        "p50_ms": 0.143621,
+        "p95_ms": 0.196022
+      }
+    },
+    "direct": {
+      "n": 864,
+      "exact": 864,
+      "calls": 0,
+      "blocked": 0,
+      "unsupported": 0,
+      "exact_by_1s": 864,
+      "exact_by_2s": 864,
+      "p50_ms": 0.166967,
+      "p95_ms": 0.225683,
+      "single": {
+        "n": 432,
+        "exact": 432,
+        "calls": 0,
+        "blocked": 0,
+        "unsupported": 0,
+        "exact_by_1s": 432,
+        "exact_by_2s": 432,
+        "p50_ms": 0.195252,
+        "p95_ms": 0.239443
+      },
+      "withdrawn": {
+        "n": 432,
+        "exact": 432,
+        "calls": 0,
+        "blocked": 0,
+        "unsupported": 0,
+        "exact_by_1s": 432,
+        "exact_by_2s": 432,
+        "p50_ms": 0.143792,
+        "p95_ms": 0.181742
+      }
+    }
+  },
+  "hybrid_to_direct": {
+    "both": 864,
+    "lost": 0,
+    "gained": 0,
+    "neither": 0
+  },
+  "hybrid_matches_expectation": true,
+  "prefer_direct": true,
+  "sha256": {
+    "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
+    "data/premises.json": "d66c630a2a96b4d7316e6012009bfd3fb97f14ab23db572fddd3c396d22125fe",
+    "atlas.py": "8ed7efe8932ca907629cbeb4660ca3e407f33859fc3e8cfa0c2671870c2297f3",
+    "evidence.py": "5d8bcf2a6253549a36318f541f843fbcf3c47cdca769dc1685d4f47a60bf151b",
+    "premises.py": "103d63c05b8db1d8c41f15f250c923775f377f5202c3530bdb41a15ca15b3ad4",
+    "absence.py": "df872e45d362e0037a7d224b9f4d3c52f471102c3605612daa3717797c250d6e",
+    "scopes.py": "3bc7b0b9c22fad0006e06e3828800c9363719b07eb3282c16ce1d4424d247709",
+    "routing.py": "4a8a47918ecbf6d5da12c468939e6ec772aea3b764bd5741ff6cdfa03221bd2d",
+    "tools/score_premises.py": "7ed7d3de5bd00bbfc9a7b381243c68ae38149c479737a88c98047299b0536a54",
+    "tools/score_routing.py": "3743ac135986d4caa7ac11677e239f6bfa0e34be9fe5afcb980a9c9f81a08726",
+    "trace": "3d2d0769510c75fc6a4fa600efb4ab02963d7b390894edb3f9f00af587e454cf"
+  }
+}

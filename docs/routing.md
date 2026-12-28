@@ -2,6 +2,30 @@
 
 P3, 28 December 2026. A measured follow-up to the [verified absence replay](absence.md#offline-controls). The earlier result used saved model outputs. P3 runs the application on the same questions again. This is a systems check on a known fixture.
 
+## Both paths answered 864 of 864 requests
+
+For one explicit, verified field, **use the direct lookup**. It matched every hybrid reply with no model requests. The hybrid also matched the earlier replay estimate on this fixture. It called Glimmer for 432 known facts and handled the 432 verified absences itself. It made no unsupported releases and withheld no answers.
+
+| Host policy | Exact / 864 | Model requests | Median ms | p95 ms |
+| --- | ---: | ---: | ---: | ---: |
+| Hybrid | 864 | 432 | 34.254 | 188.031 |
+| Direct | 864 | 0 | 0.167 | 0.226 |
+
+The hybrid median falls between two very different paths. In this even split, it averages the slowest local return and the fastest generation. Look at the subsets before choosing a latency budget.
+
+| Path | Exact / 432 | Median ms | p95 ms |
+| --- | ---: | ---: | ---: |
+| Hybrid, present, Glimmer invoked | 432 | 125.832 | 188.703 |
+| Hybrid, withdrawn, local return | 432 | 0.144 | 0.196 |
+| Direct, present | 432 | 0.195 | 0.239 |
+| Direct, withdrawn | 432 | 0.144 | 0.182 |
+
+All 1,728 reads finished within one second. The server and model settings matched [P2](absence.md). A model request here means one generation, including its template call. Setup and the one generation used for warm-up are excluded.
+
+The input contains 144 distinct strings, two versions of each selection and three rounds. The object and field are explicit and a trusted, complete in-memory log is available. These conditions make direct lookup particularly strong. The measurement says nothing about resolving an ambiguous question, interpreting prose, retrieving partial documents or the latency of a network data source.
+
+[Measured reads](../results/routing/trace.jsonl) · [Scores](../results/routing/summary.json) · [Run manifest](../results/routing/run.json) · [Frozen source](https://github.com/sayomiyori/local-llm-assistant-playbook/tree/d6abc449b84a0dde4ad10b6df775e365a68e7079)
+
 ## Two policies
 
 Both start with a complete synthetic log, a host-selected reader and the [same permission checks](safety.md#two-observers-one-citation-id). Both resolve the exact object and field from the visible text. The application sees no score key.
@@ -28,3 +52,5 @@ Report median and nearest-rank p95 for each path. The hybrid distribution mixes 
 Only the last command contacts the running local model. See [the runner](../routing.py) and [runtime settings](premises.md#recorded-runtime).
 
 Use `.venv/bin/python -B tools/score_routing.py --trace runs/p3.jsonl` to validate a new run. The [scorer](../tools/score_routing.py) repeats every decision with the saved, closed-set proposal in place of the model. A fabricated call count, modified release, missing answer label or extra field stops scoring. The verifier checks the route and outcome. It cannot independently remeasure elapsed time.
+
+For the published run, execute `.venv/bin/python -B tools/score_routing.py` and `.venv/bin/python -B tools/protocol.py`. The P3 fingerprint includes the question and selected IDs for every read, with reconstructed client messages only where generation is scheduled. It reconstructs inputs from the collection revision. It cannot verify the server's internal processing.

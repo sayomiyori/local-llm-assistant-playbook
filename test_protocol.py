@@ -17,6 +17,13 @@ class ProtocolTests(unittest.TestCase):
     def test_frozen_run(self):
         protocol.verify("premises", protocol.p1())
         protocol.verify("absence", protocol.p2())
+        protocol.verify("routing", protocol.p3())
+
+    def test_routing_covers_reads_and_only_the_expected_generations(self):
+        plan = list(protocol.p3())
+        self.assertEqual(len(plan), 1728)
+        self.assertEqual(sum(bool(request[1]) for _, _, _, request, _ in plan), 432)
+        self.assertFalse(any(request[1] for _, mode, _, request, _ in plan if mode == "direct"))
 
     def test_notice_is_part_of_frozen_sequence(self):
         plan = list(protocol.p2())
