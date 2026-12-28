@@ -15,6 +15,7 @@ def index(records):
     if type(records) not in (list, tuple):
         raise ValueError("expected an observation list")
     by_id = {}
+    facts = set()
     for row in records:
         if type(row) is not dict or set(row) != {"id", "object", "field", "value"}:
             raise ValueError("unexpected record")
@@ -25,6 +26,11 @@ def index(records):
             raise ValueError("ambiguous or unknown source identity")
         if (row["field"], row["value"]) not in VALUES:
             raise ValueError("unknown observation value")
+        # A snapshot must be usable as a whole, even for fields we have not read yet.
+        fact = row["object"], row["field"], row["value"]
+        if fact in facts:
+            raise ValueError("duplicate observations outside this contract")
+        facts.add(fact)
         by_id[ref] = row
     return by_id
 
@@ -43,8 +49,6 @@ def _resolve(subject, field, by_id):
         return {"state": "missing", "answer": None, "refs": []}
     if len(matches) == 1:
         return {"state": "known", "answer": matches[0]["value"], "refs": [matches[0]["id"]]}
-    if len({r["value"] for r in matches}) == 1:
-        raise ValueError("duplicate observations outside this contract")
     return {"state": "conflict", "answer": None, "refs": sorted(r["id"] for r in matches)}
 
 

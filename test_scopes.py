@@ -118,6 +118,19 @@ class ScopeTests(unittest.TestCase):
             self.room.read("A", dict(self.read, complete=True), propose=propose)
         propose.assert_not_called()
 
+    def test_duplicate_value_invalidates_the_log_before_any_read(self):
+        handle, _ = self.room.begin("A", self.read)
+        duplicate = [dict(r, value="blue") if r["id"] in {"N33", "N61"} else r for r in atlas.NOTES]
+        with self.assertRaises(ValueError):
+            self.room.publish("dawn", duplicate, complete=True)
+        with self.assertRaises(PermissionError):
+            self.room.finish("A", handle, self.west)
+        with self.assertRaises(PermissionError):
+            self.room.read("A", self.read)
+        self.assertEqual(self.room.read("B", self.read), self.south)
+        self.room.publish("dawn", atlas.NOTES, complete=True)
+        self.assertEqual(self.room.read("A", self.read), self.west)
+
     def test_verified_empty_list_is_distinct_from_failed_refresh(self):
         self.room.publish("dawn", [], complete=True)
         self.assertEqual(self.room.read("A", self.read), {"state": "missing", "answer": None, "refs": []})

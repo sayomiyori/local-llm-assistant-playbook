@@ -36,6 +36,8 @@ The host grants access to whole objects. Before the model sees any rows, the roo
 
 A complete snapshot is a host assertion. The request cannot set it. A partial or malformed refresh makes that log unavailable and cancels pending replies. A read of an unavailable log raises the same generic error as a denied read. It never reports a missing fact. A new complete snapshot can restore access under a still-valid grant. The host must revoke grants when access changes.
 
+This fixture allows at most two records for a field. Two values express a disagreement. Two identical observations for the same object and field fall outside its contract. Originally that error surfaced only when reading the affected field. Validation now rejects the entire invalid snapshot on publication, cancels pending reads of that log and leaves the other log alone. A later valid snapshot restores the log. This is specific to the fixture. Sources that independently corroborate a fact need an explicit way to represent that agreement.
+
 The `read` method returns a verified absence or a complete disagreement directly. On one matching row the host can supply a proposal function. Its output still needs to pass the display check. With no proposal function, the room handles the whole closed task locally.
 
 Run `.venv/bin/python -B -m unittest -v test_scopes` offline. The [tests](../test_scopes.py) simulate host decisions in memory. They do not authenticate anyone or measure a live model. A concurrent service would also need atomic authorization and release, trusted session identity, expiry and cancellation on disconnect. See [the archived answer replay](evidence.md) for a separate measurement of the display rule.

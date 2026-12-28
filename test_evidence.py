@@ -73,6 +73,13 @@ class EvidenceTests(unittest.TestCase):
         same = [dict(r, value="blue") for r in self.rows if r["id"] in {"N33", "N61"}]
         with self.assertRaises(ValueError):
             ev.lookup("Lyra-9", "filter", same)
+        snapshot = [r for r in self.rows if r["id"] == "N05"] + same
+        with self.assertRaises(ValueError):
+            ev.index(snapshot)
+        with self.assertRaises(ValueError):
+            self.check(self.valid, current=snapshot, supplied=snapshot[:1])
+        # Repeated values on distinct objects and conflicting values on one field are legal.
+        self.assertEqual(len(ev.index(self.rows)), len(self.rows))
 
     def test_no_answer_key_or_model_needed(self):
         with patch.object(atlas, "GOLD", {}), patch.object(atlas, "infer", side_effect=AssertionError):
