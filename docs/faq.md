@@ -16,6 +16,25 @@ Our lookup first extracts object IDs, then supplies all matching records. It doe
 
 A shorter prompt changes the amount of work and the prefix available to reuse. The request queue, generated length, reasoning behavior and server implementation also affect the total. These experiments allow cache reuse and do not attribute any difference to one cause. To isolate caching, rerun with matched engine settings, record cache hits and alternate repeated and new prefixes.
 
+## How do I test RAG citation accuracy?
+
+Pick one question with a known answer. Record the object, the field and the IDs that support the answer. Then change one thing at a time.
+
+| Test | What to keep fixed | What to check |
+| --- | --- | --- |
+| [Swap two names](ordinal-protocol.md) | The observations | Does “the second one” follow the order the reader saw? |
+| [Correct a record](refresh.md#a-case-you-can-check-by-hand) | The object and question | Does the answer change when the evidence changes? |
+| [Withdraw the field](absence.md) | A misleading hint in the question | Does the assistant repeat the hint or report the missing value? |
+| [Change access mid-request](pending.md) | The proposed answer | Can the reader still see every cited record when the reply is ready? |
+
+In [720 paired follow-ups](refresh.md#results-from-720-paired-prompts), Glimmer cited only IDs that appeared in its input. With literal references it still missed 201 answers. In 164 of those, the answer was exactly right for the other object. An ID check alone missed every error. These were repeated questions about a fictional log.
+
+## When can I skip the LLM and use direct lookup?
+
+If you already know the object and field, try reading the value directly. In our [direct lookup experiment](routing.md), both approaches got 864 of 864 requests right. The hybrid called Glimmer 432 times. Direct lookup made no model calls.
+
+That result depends on a complete, authorized view of the log and an unambiguous question. Try [a nickname that conflicts with a note](names.md) and [a search that returns no rows](absence.md#offline-controls) before extending the rule to more questions.
+
 ## How can I reduce hallucinations?
 
 Keep validated facts outside the model. Ask it to select a value with the record IDs it used. On the application side, check whether those records match the requested object, attribute, value, revision and permissions. If two active sources disagree, preserve the disagreement. If the object is missing, ask for a name. If the object is identified and the field is absent, mark it unknown. See the [grounding checklist](safety.md).
