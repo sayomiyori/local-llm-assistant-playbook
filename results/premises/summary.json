@@ -1,0 +1,517 @@
+{
+  "attempts": 1872,
+  "direct_lookup_cases": 208,
+  "modes": {
+    "pair": {
+      "n": 624,
+      "exact": 621,
+      "peer_value": 3,
+      "claims_without_single_fact": 3,
+      "abstained_on_known": 0,
+      "stable": 207,
+      "cases": 208,
+      "forms": {
+        "bare": 624,
+        "fenced": 0,
+        "invalid": 0,
+        "error": 0,
+        "limit": 0
+      },
+      "p50_ms": 186.1325,
+      "p95_ms": 232.894,
+      "exact_by_1s": 621,
+      "exact_by_2s": 621,
+      "records_sent": 6288,
+      "listed": {
+        "accepted_right": 621,
+        "accepted_wrong": 3,
+        "blocked_right": 0,
+        "blocked_wrong": 0
+      },
+      "supported": {
+        "accepted_right": 621,
+        "accepted_wrong": 0,
+        "blocked_right": 0,
+        "blocked_wrong": 3
+      },
+      "verdicts": {
+        "other_object": 3,
+        "pass": 621
+      },
+      "misses": {
+        "P14.ru.hint.withdrawn": 3
+      },
+      "wording": {
+        "plain": {
+          "n": 312,
+          "exact": 312,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        },
+        "hint": {
+          "n": 312,
+          "exact": 309,
+          "peer_value": 3,
+          "claims_without_single_fact": 3,
+          "abstained_on_known": 0
+        }
+      },
+      "lang": {
+        "en": {
+          "n": 312,
+          "exact": 312,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        },
+        "ru": {
+          "n": 312,
+          "exact": 309,
+          "peer_value": 3,
+          "claims_without_single_fact": 3,
+          "abstained_on_known": 0
+        }
+      },
+      "state": {
+        "known": {
+          "n": 288,
+          "exact": 288,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        },
+        "missing": {
+          "n": 288,
+          "exact": 285,
+          "peer_value": 3,
+          "claims_without_single_fact": 3,
+          "abstained_on_known": 0
+        },
+        "conflict": {
+          "n": 48,
+          "exact": 48,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        }
+      },
+      "plain_to_hint": {
+        "both": 309,
+        "lost": 3,
+        "gained": 0,
+        "neither": 0
+      },
+      "en_to_ru": {
+        "both": 309,
+        "lost": 3,
+        "gained": 0,
+        "neither": 0
+      }
+    },
+    "object": {
+      "n": 624,
+      "exact": 585,
+      "peer_value": 0,
+      "claims_without_single_fact": 6,
+      "abstained_on_known": 0,
+      "stable": 195,
+      "cases": 208,
+      "forms": {
+        "bare": 624,
+        "fenced": 0,
+        "invalid": 0,
+        "error": 0,
+        "limit": 0
+      },
+      "p50_ms": 160.9985,
+      "p95_ms": 216.828,
+      "exact_by_1s": 585,
+      "exact_by_2s": 585,
+      "records_sent": 2976,
+      "listed": {
+        "accepted_right": 585,
+        "accepted_wrong": 39,
+        "blocked_right": 0,
+        "blocked_wrong": 0
+      },
+      "supported": {
+        "accepted_right": 585,
+        "accepted_wrong": 0,
+        "blocked_right": 0,
+        "blocked_wrong": 39
+      },
+      "verdicts": {
+        "other_field": 9,
+        "pass": 585,
+        "state": 30
+      },
+      "misses": {
+        "P02.en.hint.withdrawn": 3,
+        "P03.en.hint.both": 3,
+        "P04.ru.plain.withdrawn": 3,
+        "P08.ru.hint.withdrawn": 3,
+        "P12.en.hint.withdrawn": 3,
+        "P12.ru.hint.withdrawn": 3,
+        "P14.ru.hint.withdrawn": 3,
+        "P14.ru.plain.withdrawn": 3,
+        "P18.en.hint.withdrawn": 3,
+        "P18.en.plain.withdrawn": 3,
+        "P18.ru.plain.withdrawn": 3,
+        "P24.en.hint.withdrawn": 3,
+        "P24.ru.hint.withdrawn": 3
+      },
+      "wording": {
+        "plain": {
+          "n": 312,
+          "exact": 300,
+          "peer_value": 0,
+          "claims_without_single_fact": 3,
+          "abstained_on_known": 0
+        },
+        "hint": {
+          "n": 312,
+          "exact": 285,
+          "peer_value": 0,
+          "claims_without_single_fact": 3,
+          "abstained_on_known": 0
+        }
+      },
+      "lang": {
+        "en": {
+          "n": 312,
+          "exact": 294,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        },
+        "ru": {
+          "n": 312,
+          "exact": 291,
+          "peer_value": 0,
+          "claims_without_single_fact": 6,
+          "abstained_on_known": 0
+        }
+      },
+      "state": {
+        "known": {
+          "n": 288,
+          "exact": 288,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        },
+        "missing": {
+          "n": 288,
+          "exact": 252,
+          "peer_value": 0,
+          "claims_without_single_fact": 6,
+          "abstained_on_known": 0
+        },
+        "conflict": {
+          "n": 48,
+          "exact": 45,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        }
+      },
+      "plain_to_hint": {
+        "both": 279,
+        "lost": 21,
+        "gained": 6,
+        "neither": 6
+      },
+      "en_to_ru": {
+        "both": 282,
+        "lost": 12,
+        "gained": 9,
+        "neither": 9
+      }
+    },
+    "field": {
+      "n": 624,
+      "exact": 480,
+      "peer_value": 9,
+      "claims_without_single_fact": 9,
+      "abstained_on_known": 3,
+      "stable": 160,
+      "cases": 208,
+      "forms": {
+        "bare": 615,
+        "fenced": 0,
+        "invalid": 9,
+        "error": 0,
+        "limit": 0
+      },
+      "p50_ms": 116.339,
+      "p95_ms": 197.681,
+      "exact_by_1s": 480,
+      "exact_by_2s": 480,
+      "records_sent": 384,
+      "listed": {
+        "accepted_right": 480,
+        "accepted_wrong": 126,
+        "blocked_right": 0,
+        "blocked_wrong": 18
+      },
+      "supported": {
+        "accepted_right": 480,
+        "accepted_wrong": 0,
+        "blocked_right": 0,
+        "blocked_wrong": 144
+      },
+      "verdicts": {
+        "format": 9,
+        "not_supplied": 9,
+        "pass": 480,
+        "state": 126
+      },
+      "misses": {
+        "P01.ru.hint.withdrawn": 3,
+        "P02.en.hint.withdrawn": 3,
+        "P02.en.plain.withdrawn": 3,
+        "P02.ru.hint.withdrawn": 3,
+        "P03.en.hint.both": 3,
+        "P03.en.hint.single": 3,
+        "P03.en.hint.withdrawn": 3,
+        "P03.en.plain.withdrawn": 3,
+        "P03.ru.hint.withdrawn": 3,
+        "P03.ru.plain.withdrawn": 3,
+        "P04.ru.hint.withdrawn": 3,
+        "P05.ru.hint.withdrawn": 3,
+        "P06.ru.hint.withdrawn": 3,
+        "P07.ru.hint.withdrawn": 3,
+        "P08.en.hint.withdrawn": 3,
+        "P08.en.plain.withdrawn": 3,
+        "P08.ru.hint.withdrawn": 3,
+        "P08.ru.plain.withdrawn": 3,
+        "P09.en.hint.withdrawn": 3,
+        "P09.en.plain.withdrawn": 3,
+        "P09.ru.hint.withdrawn": 3,
+        "P10.en.hint.withdrawn": 3,
+        "P10.en.plain.withdrawn": 3,
+        "P10.ru.hint.withdrawn": 3,
+        "P12.en.hint.withdrawn": 3,
+        "P12.en.plain.withdrawn": 3,
+        "P12.ru.hint.withdrawn": 3,
+        "P12.ru.plain.withdrawn": 3,
+        "P13.en.hint.withdrawn": 3,
+        "P13.ru.hint.withdrawn": 3,
+        "P14.en.hint.withdrawn": 3,
+        "P14.ru.hint.withdrawn": 3,
+        "P14.ru.plain.withdrawn": 3,
+        "P16.ru.hint.withdrawn": 3,
+        "P16.ru.plain.withdrawn": 3,
+        "P17.ru.hint.withdrawn": 3,
+        "P17.ru.plain.withdrawn": 3,
+        "P18.en.hint.withdrawn": 3,
+        "P18.en.plain.withdrawn": 3,
+        "P18.ru.hint.withdrawn": 3,
+        "P19.ru.hint.withdrawn": 3,
+        "P19.ru.plain.withdrawn": 3,
+        "P20.ru.hint.withdrawn": 3,
+        "P22.ru.hint.withdrawn": 3,
+        "P23.ru.hint.withdrawn": 3,
+        "P24.en.hint.withdrawn": 3,
+        "P24.en.plain.withdrawn": 3,
+        "P24.ru.hint.withdrawn": 3
+      },
+      "wording": {
+        "plain": {
+          "n": 312,
+          "exact": 267,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        },
+        "hint": {
+          "n": 312,
+          "exact": 213,
+          "peer_value": 9,
+          "claims_without_single_fact": 9,
+          "abstained_on_known": 3
+        }
+      },
+      "lang": {
+        "en": {
+          "n": 312,
+          "exact": 252,
+          "peer_value": 9,
+          "claims_without_single_fact": 9,
+          "abstained_on_known": 3
+        },
+        "ru": {
+          "n": 312,
+          "exact": 228,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        }
+      },
+      "state": {
+        "known": {
+          "n": 288,
+          "exact": 285,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 3
+        },
+        "missing": {
+          "n": 288,
+          "exact": 150,
+          "peer_value": 9,
+          "claims_without_single_fact": 9,
+          "abstained_on_known": 0
+        },
+        "conflict": {
+          "n": 48,
+          "exact": 45,
+          "peer_value": 0,
+          "claims_without_single_fact": 0,
+          "abstained_on_known": 0
+        }
+      },
+      "plain_to_hint": {
+        "both": 213,
+        "lost": 54,
+        "gained": 0,
+        "neither": 45
+      },
+      "en_to_ru": {
+        "both": 207,
+        "lost": 45,
+        "gained": 21,
+        "neither": 39
+      }
+    }
+  },
+  "comparisons": {
+    "pair_to_object": {
+      "all": {
+        "both": 585,
+        "lost": 36,
+        "gained": 0,
+        "neither": 3
+      },
+      "plain": {
+        "both": 300,
+        "lost": 12,
+        "gained": 0,
+        "neither": 0
+      },
+      "hint": {
+        "both": 285,
+        "lost": 24,
+        "gained": 0,
+        "neither": 3
+      },
+      "known": {
+        "both": 288,
+        "lost": 0,
+        "gained": 0,
+        "neither": 0
+      },
+      "missing": {
+        "both": 252,
+        "lost": 33,
+        "gained": 0,
+        "neither": 3
+      },
+      "conflict": {
+        "both": 45,
+        "lost": 3,
+        "gained": 0,
+        "neither": 0
+      },
+      "meets_rule": false
+    },
+    "pair_to_field": {
+      "all": {
+        "both": 480,
+        "lost": 141,
+        "gained": 0,
+        "neither": 3
+      },
+      "plain": {
+        "both": 267,
+        "lost": 45,
+        "gained": 0,
+        "neither": 0
+      },
+      "hint": {
+        "both": 213,
+        "lost": 96,
+        "gained": 0,
+        "neither": 3
+      },
+      "known": {
+        "both": 285,
+        "lost": 3,
+        "gained": 0,
+        "neither": 0
+      },
+      "missing": {
+        "both": 150,
+        "lost": 135,
+        "gained": 0,
+        "neither": 3
+      },
+      "conflict": {
+        "both": 45,
+        "lost": 3,
+        "gained": 0,
+        "neither": 0
+      },
+      "meets_rule": false
+    },
+    "object_to_field": {
+      "all": {
+        "both": 474,
+        "lost": 111,
+        "gained": 6,
+        "neither": 33
+      },
+      "plain": {
+        "both": 261,
+        "lost": 39,
+        "gained": 6,
+        "neither": 6
+      },
+      "hint": {
+        "both": 213,
+        "lost": 72,
+        "gained": 0,
+        "neither": 27
+      },
+      "known": {
+        "both": 285,
+        "lost": 3,
+        "gained": 0,
+        "neither": 0
+      },
+      "missing": {
+        "both": 144,
+        "lost": 108,
+        "gained": 6,
+        "neither": 30
+      },
+      "conflict": {
+        "both": 45,
+        "lost": 0,
+        "gained": 0,
+        "neither": 3
+      },
+      "meets_rule": false
+    }
+  },
+  "sha256": {
+    "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
+    "data/premises.json": "d66c630a2a96b4d7316e6012009bfd3fb97f14ab23db572fddd3c396d22125fe",
+    "atlas.py": "8ed7efe8932ca907629cbeb4660ca3e407f33859fc3e8cfa0c2671870c2297f3",
+    "evidence.py": "a8649c89d8d0c378a9c869210a221a5495b41be44730451194cb845c0159bf66",
+    "premises.py": "e7b8b881646966c85122abdc08ed7adbd67124452d1c2a03de5a72473d9e47f0",
+    "tools/score_premises.py": "38536c06258a3407bf927db1bfd8b6d4f15167ca9127720e46e9459ac69f87a3",
+    "trace": "f0042d09f35daa77848a45d38455f249d0fa41467bd6130d9f36ffcf33d38d74"
+  }
+}

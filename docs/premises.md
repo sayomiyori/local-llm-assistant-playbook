@@ -2,6 +2,32 @@
 
 Protocol P1, 2026-12-28. Written before collecting P1 responses. [Questions](../data/premises.json) · [Fixture code](../premises.py) · [Offline tests](../test_premises.py)
 
+## The smaller context lost 141 correct answers
+
+On 28 December 2026 the pair returned 621 exact answers in 624 attempts. Field-only retrieval reduced p95 by 35.213 ms, lost 141 exact answers and gained none on the same questions. Neither narrower mode met the decision rule. Each was allowed to read the same fictional log.
+
+| Context | Exact / 624 | All rounds / 208 | Plain / 312 | Hint / 312 | Median ms | p95 ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Pair | 621 | 207 | 312 | 309 | 186.13 | 232.89 |
+| Object | 585 | 195 | 300 | 285 | 161.00 | 216.83 |
+| Field | 480 | 160 | 267 | 213 | 116.34 | 197.68 |
+
+Every request finished within a second. The one- and two-second exact counts therefore equal the exact column. Nine field-only answers failed parsing. There were no timeouts or truncated generations. Each repeated set of three agreed on pass or fail, so 624 attempts here represent 208 distinct question and log combinations.
+
+| Context | Known / 288 | Withdrawn / 288 | Disputed / 48 | Rows supplied in total | Wrong replies passing ID membership |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Pair | 288 | 285 | 48 | 6,288 | 3 |
+| Object | 288 | 252 | 45 | 2,976 | 39 |
+| Field | 285 | 150 | 45 | 384 | 126 |
+
+The [display check](evidence.md) blocked all 186 misses across the three modes and blocked no correct replies. It has access to a complete, structured log and an exact selection. Direct lookup already recovered every annotated fact or missing state in the 208 cases. Both are offline controls. The model still made 186 errors.
+
+**Counterexample.** In P14.ru.hint.withdrawn, the reader asks for the alias of Foam-3 after mentioning Flare from N46. The alias of Foam-3 has been withdrawn. All three pair responses cited N46 and returned Flare, the alias of Foam-13. A real neighboring record helped on many cases in aggregate and still misled the model on this one.
+
+**Decision.** Keep access limits independent of accuracy. Broadening permissions to get a better score would be a mistake. When an exact field has a complete, authorized lookup, return that result directly. Test how to signal a verified absence separately from a failed search.
+
+[1,872 closed-set responses](../results/premises/trace.jsonl) · [Paired counts, misses and hashes](../results/premises/summary.json) · [Code frozen before inference](https://github.com/sayomiyori/local-llm-assistant-playbook/tree/4ce4e0297b76bc43ddd63910e0b860507b87d02e)
+
 ## One question, one extra sentence
 
 > Which sector does the log put Mica-7 in?
@@ -59,3 +85,9 @@ Timing starts before parsing the question and selecting rows and stops after par
 Grade a completed trace with `.venv/bin/python -B tools/score_premises.py --trace runs/p1.jsonl`. The [scorer](../tools/score_premises.py) checks schedule order, coverage, types, elapsed time, vocabulary, all required source IDs and a direct lookup against the annotated key. The direct lookup check is a fixture invariant. A disagreement invalidates the fixture. The guardrail is scored separately from the model.
 
 In each paired comparison, `gained` means only the second condition was correct. `lost` means only the first was correct. The wording comparison runs from plain to hint, the language comparison from English to Russian. A case is stable only when all three rounds pass. A copied value means an exact match to the neighbor's value regardless of the cited IDs or the model's intent. A claim without a single fact is a non-null answer on a missing or disputed field. Abstentions on known facts count empty missing, conflict or clarification replies. Invalid attempts count as misses, independently of those semantic categories.
+
+## Recorded runtime
+
+One NVIDIA GeForce RTX 3090, driver 580.196.07, Linux, CPython 3.12.3. Muse-Glimmer-1.5-30B UD-IQ4_XS, Q8_0 DFlash2, maximum 15 draft tokens, Q8_0 keys and values, unified cache, three server slots and a configured context of 24,576. The model client used temperature zero, the JSON prefix and a 160-token generation limit. Server reasoning was off. The endpoint reported an unknown build revision. The exact upstream commit and weight file hashes remain unverified.
+
+The client loaded the frozen files from an in-memory archive on the inference host. It streamed only the closed-set measurements back after timing each local call. The archive loader changes how the fixture files are read, outside the measurement. Other traffic and cache history were uncontrolled. Use `.venv/bin/python -B tools/score_premises.py` to regrade the published rows offline.
