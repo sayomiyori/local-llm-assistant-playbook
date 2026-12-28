@@ -1,5 +1,6 @@
 """These tests use two invented logs with deliberately colliding observation IDs."""
 import unittest
+from unittest.mock import Mock
 
 import atlas
 from scopes import ReadingRoom
@@ -8,9 +9,9 @@ from scopes import ReadingRoom
 class ScopeTests(unittest.TestCase):
     def setUp(self):
         self.room = ReadingRoom()
-        self.room.publish("dawn", atlas.NOTES)
+        self.room.publish("dawn", atlas.NOTES, complete=True)
         self.alternate = [dict(r, value="South") if r["id"] == "N05" else r for r in atlas.NOTES]
-        self.room.publish("dusk", self.alternate)
+        self.room.publish("dusk", self.alternate, complete=True)
         self.room.grant("A", "dawn", ["Mica-7", "Lyra-9"])
         self.room.grant("B", "dusk", ["Mica-7"])
         self.read = {"operation": "read", "subject": "Mica-7", "field": "sector"}
@@ -59,7 +60,7 @@ class ScopeTests(unittest.TestCase):
         self.assertIsNone(self.room.finish("A", a, self.south))
         a, _ = self.room.begin("A", self.read)
         b, _ = self.room.begin("B", self.read)
-        self.room.publish("dawn", self.alternate)
+        self.room.publish("dawn", self.alternate, complete=True)
         with self.assertRaises(PermissionError):
             self.room.finish("A", a, self.west)
         self.assertEqual(self.room.finish("B", b, self.south), self.south)
@@ -86,6 +87,55 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual([r["id"] for r in rows if r["field"] == "filter"], conflict["refs"])
         reverse = dict(conflict, refs=["N61", "N33"])
         self.assertEqual(self.room.finish("A", handle, reverse), conflict)
+
+    def test_only_confirmed_empty_or_disputed_reads_bypass_generation(self):
+        propose = Mock(return_value=self.west)
+        self.assertEqual(self.room.read("A", self.read, propose=propose), self.west)
+        self.assertEqual([r["id"] for r in propose.call_args.args[0]], ["N05"])
+        dispute = dict(self.read, subject="Lyra-9", field="filter")
+        self.assertEqual(self.room.read("A", dispute, propose=propose),
+                         {"state": "conflict", "answer": None, "refs": ["N33", "N61"]})
+        self.room.publish("dawn", [r for r in atlas.NOTES if r["id"] != "N05"], complete=True)
+        self.assertEqual(self.room.read("A", self.read, propose=propose),
+                         {"state": "missing", "answer": None, "refs": []})
+        propose.assert_called_once()
+        self.assertEqual(self.room.read("B", self.read), self.south)
+
+    def test_partial_or_malformed_refresh_is_never_a_missing_fact(self):
+        propose = Mock()
+        for rows, signal in (([], False), ([], 1), ([], "yes"), ([{}], True)):
+            handle, _ = self.room.begin("A", self.read)
+            with self.assertRaises(ValueError):
+                self.room.publish("dawn", rows, complete=signal)
+            with self.assertRaises(PermissionError):
+                self.room.finish("A", handle, self.west)
+            with self.assertRaises(PermissionError):
+                self.room.read("A", self.read, propose=propose)
+            self.assertEqual(self.room.read("B", self.read), self.south)
+            self.room.publish("dawn", atlas.NOTES, complete=True)
+        with self.assertRaises(PermissionError):
+            self.room.read("A", dict(self.read, complete=True), propose=propose)
+        propose.assert_not_called()
+
+    def test_revocation_during_generation_withholds_the_answer(self):
+        def pending(_rows):
+            self.room.revoke("A")
+            return self.west
+
+        with self.assertRaises(PermissionError):
+            self.room.read("A", self.read, propose=pending)
+        self.assertEqual(self.room.read("B", self.read), self.south)
+
+    def test_a_failed_callback_cannot_cancel_a_new_read(self):
+        handles = []
+
+        def replace(_rows):
+            handles.append(self.room.begin("A", self.read)[0])
+            raise TimeoutError
+
+        with self.assertRaises(TimeoutError):
+            self.room.read("A", self.read, propose=replace)
+        self.assertEqual(self.room.finish("A", handles[0], self.west), self.west)
 
 
 if __name__ == "__main__":

@@ -26,13 +26,18 @@ class ReadingRoom:
         self._access = {}
         self._pending = {}
 
-    def publish(self, book, rows):
+    def publish(self, book, rows, *, complete):
+        """Only a host-verified complete snapshot can establish absence."""
         if type(book) is not str or not book:
             raise ValueError("invalid log")
-        self._books[book] = tuple(row.copy() for row in evidence.index(rows).values())
+        # A partial or malformed refresh must also cancel any pending release.
+        self._books.pop(book, None)
         for reader, pending in list(self._pending.items()):
             if pending.book == book:
                 del self._pending[reader]
+        if complete is not True:
+            raise ValueError("snapshot unavailable")
+        self._books[book] = tuple(row.copy() for row in evidence.index(rows).values())
 
     def grant(self, reader, book, subjects):
         allowed = frozenset(subjects)
@@ -48,7 +53,7 @@ class ReadingRoom:
 
     def _visible(self, reader, subject, field):
         grant = self._access.get(reader)
-        if grant is None or subject not in grant[1]:
+        if grant is None or grant[0] not in self._books or subject not in grant[1]:
             raise PermissionError("read unavailable")
         book, _ = grant
         # The grant covers the whole object. Do not cut a disagreement in half.
@@ -78,3 +83,18 @@ class ReadingRoom:
         if verdict != "pass":
             return None
         return evidence.lookup(pending.subject, pending.field, rows)
+
+    def read(self, reader, request, *, propose=None):
+        """Resolve empty or disputed selections locally. A model is optional for single facts."""
+        handle, rows = self.begin(reader, request)
+        try:
+            if len(rows) == 1 and propose is not None:
+                proposal = propose(rows)
+            else:
+                proposal = evidence.lookup(request["subject"], request["field"], rows)
+            return self.finish(reader, handle, proposal)
+        finally:
+            # A failed callback may have started a newer read. Retire only this one.
+            pending = self._pending.get(reader)
+            if pending is not None and pending.handle is handle:
+                del self._pending[reader]

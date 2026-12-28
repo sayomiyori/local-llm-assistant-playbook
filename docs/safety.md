@@ -34,6 +34,10 @@ The [reading room](../scopes.py) is a deliberately small, single-threaded exampl
 
 The host grants access to whole objects. Before the model sees any rows, the room restricts them to the permitted log, subject and field. An opaque handle stays in the application. Each reader can have one outstanding read. A new read replaces it. Revocation, a new grant or a revision of that log cancels it. Even an invalid proposal consumes its own handle. A handle presented by another reader cannot consume the original.
 
+A complete snapshot is a host assertion. The request cannot set it. A partial or malformed refresh makes that log unavailable and cancels pending replies. A read of an unavailable log raises the same generic error as a denied read. It never reports a missing fact. A new complete snapshot can restore access under a still-valid grant. The host must revoke grants when access changes.
+
+The `read` method returns a verified absence or a complete disagreement directly. On one matching row the host can supply a proposal function. Its output still needs to pass the display check. With no proposal function, the room handles the whole closed task locally.
+
 Run `.venv/bin/python -B -m unittest -v test_scopes` offline. The [tests](../test_scopes.py) simulate host decisions in memory. They do not authenticate anyone or measure a live model. A concurrent service would also need atomic authorization and release, trusted session identity, expiry and cancellation on disconnect. See [the archived answer replay](evidence.md) for a separate measurement of the display rule.
 
 ## How the benchmark checks evidence
