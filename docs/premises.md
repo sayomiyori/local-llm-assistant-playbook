@@ -41,3 +41,17 @@ The grammar recognizes a single exact code and one field from a short English an
 - Count exact answers, stable cases across all three repeats, incorrect claims on missing or disputed facts, missed known facts and literal copies of the neighboring value. Separate language, wording and evidence state. Show both directions of every comparison. Repeated answers to one question are dependent.
 - Apply the [display check](evidence.md) offline. Keep accepted mistakes, blocked mistakes and blocked correct proposals separate. Compare against direct lookup with no generation. A block never becomes a correct answer.
 - Report median and nearest-rank p95 for complete requests, plus exact answers by one and two seconds. Include parsing and both local model calls. Exclude fixture construction, warm-up, offline regrading and rendering. Keep cache reuse enabled. No extrapolation to a browser or other hardware.
+
+## Run with a local model
+
+First run the [offline checks](../test_premises.py). The first two commands below have no network calls. The last command requires the [local Glimmer endpoint](glimmer-q8.md) on your chosen loopback port. Use a fresh output name each time.
+
+```sh
+.venv/bin/python -B -m unittest -q test_premises
+.venv/bin/python -B premises.py
+.venv/bin/python -B premises.py --port 8080 --run runs/p1.jsonl
+```
+
+The runner asks for the station of Foam-3 once per mode before the first measured case. A failed warm-up aborts the run. The measured cases stay in adjacent triples. Their order uses seeds 8121, 8122 and 8123. The starting mode for each case advances every round. A fixed cyclic order balances first position but can leave cache effects from the preceding mode.
+
+Timing starts before parsing the question and selecting rows and stops after parsing the reply. A failed request retains its measured time and one of three labels, `error`, `limit` or `invalid`. Unrecognized text is discarded. The runner cannot verify that the selected loopback port actually serves Glimmer. Record the runtime separately.

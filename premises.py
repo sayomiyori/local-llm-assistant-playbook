@@ -1,8 +1,12 @@
 """Paired questions with a plausible but misplaced observation from a second object."""
+import argparse
 from dataclasses import dataclass
+import http.client
 import json
 from pathlib import Path
+import random
 import re
+import time
 
 import atlas
 import evidence
@@ -103,3 +107,71 @@ def prepare(text, readable, mode):
     messages = [{"role": "system", "content": atlas.PROMPT + "\n".join(lines)},
                 {"role": "user", "content": json.dumps({"turns": [text]}, ensure_ascii=False)}]
     return messages, rows
+
+
+def schedule():
+    """Each mode leads once per case. Shuffle whole triples, keeping comparisons adjacent."""
+    for repeat in range(1, 4):
+        batch = list(enumerate(cases()))
+        random.Random(8120 + repeat).shuffle(batch)
+        for i, case in batch:
+            start = (i + repeat - 1) % len(MODES)
+            for mode in MODES[start:] + MODES[:start]:
+                yield case, mode, repeat
+
+
+def measure(text, readable, mode, port):
+    started = time.perf_counter()
+    messages, _ = prepare(text, readable, mode)
+    result, form = None, "error"
+    try:
+        body, done = atlas.infer("glimmer-fast", port, messages)
+        if not done:
+            form = "limit"
+        elif not isinstance(body, str) or len(body) > 8192:
+            form = "invalid"
+        else:
+            result, form = atlas.parse(body)
+    except (OSError, ValueError, TypeError, KeyError, IndexError, http.client.HTTPException):
+        pass
+    ms = round(1000 * (time.perf_counter() - started), 3)
+    return dict(ms=ms, form=form, output=result)
+
+
+def samples(port):
+    """Emit every attempt exactly once. No model text or exception message leaves measure."""
+    if type(port) is not int or not 1 <= port <= 65535:
+        raise ValueError("invalid loopback port")
+    for mode in MODES:
+        warm = measure("Which station observed Foam-3?", atlas.NOTES, mode, port)
+        if warm["output"] is None:
+            raise RuntimeError("local warm-up failed")
+    for case, mode, repeat in schedule():
+        row = measure(question(case), snapshot(case), mode, port)
+        yield dict(q=case.key, mode=mode, repeat=repeat, **row)
+
+
+def run(path, port):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("x", encoding="utf-8", newline="\n") as out:
+        for i, row in enumerate(samples(port), 1):
+            print(json.dumps(row, separators=(",", ":"), allow_nan=False), file=out)
+            if i % 156 == 0:
+                out.flush()
+                print(i, "attempts", flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run", type=Path, help="write a new trace from an already running local model")
+    parser.add_argument("--port", type=int, default=8080)
+    args = parser.parse_args()
+    if args.run is None:
+        print(len({question(c) for c in cases()}), "strings,", len(list(cases())), "cases,",
+              len(list(schedule())), "scheduled attempts. No inference.")
+        return
+    run(args.run, args.port)
+
+
+if __name__ == "__main__":
+    main()

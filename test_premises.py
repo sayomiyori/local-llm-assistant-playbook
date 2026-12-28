@@ -3,6 +3,7 @@ from collections import Counter
 import json
 import re
 import unittest
+from unittest.mock import patch
 
 import atlas
 import evidence
@@ -73,6 +74,57 @@ class FixtureTests(unittest.TestCase):
                 p.prepare(text, atlas.NOTES, "pair")
         with self.assertRaises(ValueError):
             p.prepare("Opal-2 period", atlas.NOTES, "unknown")
+
+
+class RunTests(unittest.TestCase):
+    def test_adjacent_triples_rotate_first_mode(self):
+        plan = list(p.schedule())
+        self.assertEqual(len(plan), 1872)
+        self.assertEqual(len(set(plan)), len(plan))
+        first = Counter()
+        for i in range(0, len(plan), 3):
+            block = plan[i:i + 3]
+            self.assertEqual({mode for _, mode, _ in block}, set(p.MODES))
+            self.assertEqual(len({(case, repeat) for case, _, repeat in block}), 1)
+            first[block[0][:2]] += 1
+        self.assertEqual(first, {(case, mode): 1 for case in p.cases() for mode in p.MODES})
+        self.assertEqual(plan, list(p.schedule()))
+
+    def test_lossy_recording_on_limit_invalid_text_and_failure(self):
+        text = "Sector for Mica-7?"
+        good = dict(state="known", answer="West", refs=["N05"])
+        failures = [(json.dumps(good), False), ("unrecorded", True), ("x" * 8193, True),
+                    ('{"state":"missing","state":"known","refs":[],"answer":null}', True),
+                    OSError("unrecorded")]
+        with patch.object(atlas, "infer", side_effect=failures) as infer:
+            for form in ("limit", "invalid", "invalid", "invalid", "error"):
+                row = p.measure(text, atlas.NOTES, "field", 8080)
+                self.assertEqual(row["form"], form)
+                self.assertIsNone(row["output"])
+                self.assertEqual(set(row), {"ms", "form", "output"})
+                self.assertNotIn("unrecorded", str(row))
+            self.assertEqual(infer.call_count, 5)
+
+    def test_invalid_port_or_existing_path_makes_no_request(self):
+        with patch.object(atlas, "infer") as infer:
+            for port in (0, 65536, True, "8080"):
+                with self.assertRaises(ValueError):
+                    next(p.samples(port))
+            with self.assertRaises(FileExistsError):
+                p.run(p.ROOT / "data" / "premises.json", 8080)
+            infer.assert_not_called()
+
+    def test_first_three_calls_are_excluded_and_never_retried(self):
+        good = (json.dumps(dict(state="known", answer="HEBE", refs=["N27"])), True)
+        with patch.object(atlas, "infer", side_effect=[good] * 3 + [TimeoutError()]) as infer:
+            first = next(p.samples(8080))
+            self.assertEqual(infer.call_count, 4)
+            self.assertEqual(first["form"], "error")
+            self.assertEqual(first["q"], next(p.schedule())[0].key)
+        with patch.object(atlas, "infer", side_effect=TimeoutError()) as infer:
+            with self.assertRaises(RuntimeError):
+                next(p.samples(8080))
+            self.assertEqual(infer.call_count, 1)
 
 
 if __name__ == "__main__":
