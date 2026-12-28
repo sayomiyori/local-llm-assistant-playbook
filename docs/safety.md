@@ -28,6 +28,14 @@ Count rejected correct replies as well as accepted mistakes. Blocking every resp
 
 These are design inputs. The examples below use invented data and grant no tools to a model.
 
+## Two observers, one citation ID
+
+The [reading room](../scopes.py) is a deliberately small, single-threaded example. Two fictional logs use N05 for Mica-7's sector. A sees West in one log and B sees South in another. The host chooses the reader from authenticated context. The request can name only the read operation, an object and a field. There is no operation for editing a log.
+
+The host grants access to whole objects. Before the model sees any rows, the room restricts them to the permitted log, subject and field. An opaque handle stays in the application. Each reader can have one outstanding read. A new read replaces it. Revocation, a new grant or a revision of that log cancels it. Even an invalid proposal consumes its own handle. A handle presented by another reader cannot consume the original.
+
+Run `.venv/bin/python -B -m unittest -v test_scopes` offline. The [tests](../test_scopes.py) simulate host decisions in memory. They do not authenticate anyone or measure a live model. A concurrent service would also need atomic authorization and release, trusted session identity, expiry and cancellation on disconnect. See [the archived answer replay](evidence.md) for a separate measurement of the display rule.
+
 ## How the benchmark checks evidence
 
 1. **Retrieve from the question.** A guest note can accompany the question, but cannot select objects. Ask for Mica-7 and a note about Mica-7B stays out of the retrieval key.

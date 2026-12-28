@@ -52,14 +52,15 @@ def review(proposal, *, subject, field, current, supplied):
     current is the authorized snapshot, supplied is the subset sent to the model.
     Both come from the application. Neither is extracted from the model's JSON.
     """
-    if type(proposal) is not dict:
+    if type(proposal) is not dict or type(proposal.get("refs")) is not list:
         return "format"
     try:
         cleaned, _ = atlas.parse(json.dumps(proposal, allow_nan=False))
     except (ValueError, TypeError, RecursionError):
         return "format"
-    if cleaned != proposal:
+    if cleaned is None:
         return "format"
+    proposal = cleaned
 
     latest = index(current)
     expected = _resolve(subject, field, latest)

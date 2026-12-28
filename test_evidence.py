@@ -32,6 +32,9 @@ class EvidenceTests(unittest.TestCase):
         one = dict(state="known", answer="rose", refs=["N33"])
         short = [r for r in self.rows if r["id"] != "N61"]
         self.assertEqual(self.check(both, **args), "pass")
+        self.assertEqual(self.check(dict(both, refs=["N61", "N33"]), **args), "pass")
+        self.assertEqual(self.check(dict(both, refs=("N33", "N61")), **args), "format")
+        self.assertEqual(self.check(dict(both, refs=["N33", "N33"]), **args), "format")
         self.assertEqual(self.check(one, short, **args), "state")
         self.assertEqual(self.check(both, short, **args), "not_supplied")
         self.assertEqual(self.check(dict(both, refs=["N33"]), **args), "refs")
