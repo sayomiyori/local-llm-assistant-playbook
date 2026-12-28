@@ -7,11 +7,10 @@ The benchmark sends read-only requests. Start a **single** inference server on a
 The measured client used CPython 3.12.3 on Linux. Only standard library modules are required. The commands below assume a local virtual environment at `.venv`. Use the equivalent interpreter path on Windows.
 
 ```bash
-.venv/bin/python -m unittest -v
-.venv/bin/python tools/verify.py
+.venv/bin/python -B tools/check.py
 ```
 
-All validation can run offline. The model weights and server software are separate downloads. Check upstream licenses before using them. Save the exact model revision and server build for any new experiment.
+[The offline runner](../tools/check.py) runs the unit tests, checks every archived experiment and verifies the generated figures with the current interpreter. It stops on the first failure. None of its commands starts a model or requests a rewrite of the archived evidence. On Windows, use `.\.venv\Scripts\python.exe -B tools\check.py` from the repository root. The model weights and server software are separate downloads. Check upstream licenses before using them. Save the exact model revision and server build for any new experiment.
 
 ## 2. Choose a server
 

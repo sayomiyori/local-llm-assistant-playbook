@@ -6,3 +6,6 @@ runs/
 *.log
 *.gguf
 *.safetensors
+.serena/
+.ruff_cache/
+.mypy_cache/
