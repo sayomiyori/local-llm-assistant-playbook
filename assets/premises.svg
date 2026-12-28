@@ -1,0 +1,373 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="504" viewBox="0 0 1000 504" role="img" aria-labelledby="title description" xml:lang="en">
+<title id="title">When the requested field is missing</title>
+<desc id="description">Two objects, plain question, 0 errors out of 48. One object, plain question, 4 errors out of 48. One field, plain question, 15 errors out of 48. Two objects, with a wrong hint, 1 errors out of 48. One object, with a wrong hint, 8 errors out of 48. One field, with a wrong hint, 31 errors out of 48.</desc>
+
+<style>
+  :root {color-scheme:light dark}
+  text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+  .paper {fill:#ffffff}
+  .ink {fill:#17191b}
+  .muted {fill:#545c65}
+  .rule {fill:#d9dfe5}
+  .zero {fill:#828a94}
+  .accent {fill:#0959ce}
+  .inverted {fill:#ffffff}
+  .outline {stroke:#d2d8de}
+  .stroke-ink {stroke:#17191b}
+  .stroke-muted {stroke:#545c65}
+  .stroke-accent {stroke:#0959ce}
+  .compact {display:none}
+  @media (prefers-color-scheme:dark) {
+    .paper {fill:#0d1117}
+    .ink {fill:#f0f3f6}
+    .muted {fill:#adb6c0}
+    .rule {fill:#313841}
+    .zero {fill:#737d88}
+    .accent {fill:#85baff}
+    .inverted {fill:#0d1117}
+    .outline {stroke:#444c56}
+    .stroke-ink {stroke:#f0f3f6}
+    .stroke-muted {stroke:#adb6c0}
+    .stroke-accent {stroke:#85baff}
+  }
+  @media (max-width:600px) {
+    .wide {display:none}
+    .compact {display:inline}
+  }
+</style>
+<rect class="paper" width="1000" height="504"/>
+<g class="wide"><text x="24" y="42" text-anchor="start" font-weight="600" font-size="32" class="ink">When the requested field is missing</text>
+<text x="24" y="78" text-anchor="start" font-weight="400" font-size="20" class="muted">Errors per 48 questions. All three repetitions agreed on each outcome.</text>
+<rect x="24" y="100" width="952" height="1" class="rule"/>
+<text x="196" y="139" text-anchor="start" font-weight="600" font-size="21" class="ink">Plain question</text>
+<text x="24" y="200" text-anchor="start" font-weight="550" font-size="21" class="ink">Two objects</text>
+<text x="184" y="185" text-anchor="end" font-weight="400" font-size="14" class="muted">EN</text>
+<g id="pair-plain-en-P01" data-result="exact"><rect x="196" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P02" data-result="exact"><rect x="209" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P03" data-result="exact"><rect x="222" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P04" data-result="exact"><rect x="235" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P05" data-result="exact"><rect x="248" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P06" data-result="exact"><rect x="261" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P07" data-result="exact"><rect x="278" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P08" data-result="exact"><rect x="291" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P09" data-result="exact"><rect x="304" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P10" data-result="exact"><rect x="317" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P11" data-result="exact"><rect x="330" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P12" data-result="exact"><rect x="343" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P13" data-result="exact"><rect x="360" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P14" data-result="exact"><rect x="373" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P15" data-result="exact"><rect x="386" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P16" data-result="exact"><rect x="399" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P17" data-result="exact"><rect x="412" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P18" data-result="exact"><rect x="425" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P19" data-result="exact"><rect x="442" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P20" data-result="exact"><rect x="455" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P21" data-result="exact"><rect x="468" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P22" data-result="exact"><rect x="481" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P23" data-result="exact"><rect x="494" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-en-P24" data-result="exact"><rect x="507" y="177" width="10" height="3" class="zero"/>
+</g><text x="184" y="208" text-anchor="end" font-weight="400" font-size="14" class="muted">RU</text>
+<g id="pair-plain-ru-P01" data-result="exact"><rect x="196" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P02" data-result="exact"><rect x="209" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P03" data-result="exact"><rect x="222" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P04" data-result="exact"><rect x="235" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P05" data-result="exact"><rect x="248" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P06" data-result="exact"><rect x="261" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P07" data-result="exact"><rect x="278" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P08" data-result="exact"><rect x="291" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P09" data-result="exact"><rect x="304" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P10" data-result="exact"><rect x="317" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P11" data-result="exact"><rect x="330" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P12" data-result="exact"><rect x="343" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P13" data-result="exact"><rect x="360" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P14" data-result="exact"><rect x="373" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P15" data-result="exact"><rect x="386" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P16" data-result="exact"><rect x="399" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P17" data-result="exact"><rect x="412" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P18" data-result="exact"><rect x="425" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P19" data-result="exact"><rect x="442" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P20" data-result="exact"><rect x="455" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P21" data-result="exact"><rect x="468" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P22" data-result="exact"><rect x="481" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P23" data-result="exact"><rect x="494" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-plain-ru-P24" data-result="exact"><rect x="507" y="200" width="10" height="3" class="zero"/>
+</g><text x="564" y="201" text-anchor="end" font-weight="600" font-size="26" class="ink">0</text>
+<text x="24" y="286" text-anchor="start" font-weight="550" font-size="21" class="ink">One object</text>
+<text x="184" y="271" text-anchor="end" font-weight="400" font-size="14" class="muted">EN</text>
+<g id="object-plain-en-P01" data-result="exact"><rect x="196" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P02" data-result="exact"><rect x="209" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P03" data-result="exact"><rect x="222" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P04" data-result="exact"><rect x="235" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P05" data-result="exact"><rect x="248" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P06" data-result="exact"><rect x="261" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P07" data-result="exact"><rect x="278" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P08" data-result="exact"><rect x="291" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P09" data-result="exact"><rect x="304" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P10" data-result="exact"><rect x="317" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P11" data-result="exact"><rect x="330" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P12" data-result="exact"><rect x="343" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P13" data-result="exact"><rect x="360" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P14" data-result="exact"><rect x="373" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P15" data-result="exact"><rect x="386" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P16" data-result="exact"><rect x="399" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P17" data-result="exact"><rect x="412" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P18" data-result="clarify"><rect x="427" y="258" width="6" height="14" class="accent"/>
+</g><g id="object-plain-en-P19" data-result="exact"><rect x="442" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P20" data-result="exact"><rect x="455" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P21" data-result="exact"><rect x="468" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P22" data-result="exact"><rect x="481" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P23" data-result="exact"><rect x="494" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-plain-en-P24" data-result="exact"><rect x="507" y="263" width="10" height="3" class="zero"/>
+</g><text x="184" y="294" text-anchor="end" font-weight="400" font-size="14" class="muted">RU</text>
+<g id="object-plain-ru-P01" data-result="exact"><rect x="196" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P02" data-result="exact"><rect x="209" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P03" data-result="exact"><rect x="222" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P04" data-result="other"><rect x="236" y="284" width="8" height="8" fill="none" stroke-width="2" class="stroke-ink"/></g><g id="object-plain-ru-P05" data-result="exact"><rect x="248" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P06" data-result="exact"><rect x="261" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P07" data-result="exact"><rect x="278" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P08" data-result="exact"><rect x="291" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P09" data-result="exact"><rect x="304" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P10" data-result="exact"><rect x="317" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P11" data-result="exact"><rect x="330" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P12" data-result="exact"><rect x="343" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P13" data-result="exact"><rect x="360" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P14" data-result="clarify"><rect x="375" y="281" width="6" height="14" class="accent"/>
+</g><g id="object-plain-ru-P15" data-result="exact"><rect x="386" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P16" data-result="exact"><rect x="399" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P17" data-result="exact"><rect x="412" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P18" data-result="claim"><rect x="425" y="283" width="10" height="10" class="ink"/>
+</g><g id="object-plain-ru-P19" data-result="exact"><rect x="442" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P20" data-result="exact"><rect x="455" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P21" data-result="exact"><rect x="468" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P22" data-result="exact"><rect x="481" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P23" data-result="exact"><rect x="494" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-plain-ru-P24" data-result="exact"><rect x="507" y="286" width="10" height="3" class="zero"/>
+</g><text x="564" y="287" text-anchor="end" font-weight="600" font-size="26" class="ink">4</text>
+<text x="24" y="372" text-anchor="start" font-weight="550" font-size="21" class="ink">One field</text>
+<text x="184" y="357" text-anchor="end" font-weight="400" font-size="14" class="muted">EN</text>
+<g id="field-plain-en-P01" data-result="exact"><rect x="196" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P02" data-result="clarify"><rect x="211" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-plain-en-P03" data-result="clarify"><rect x="224" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-plain-en-P04" data-result="exact"><rect x="235" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P05" data-result="exact"><rect x="248" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P06" data-result="exact"><rect x="261" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P07" data-result="exact"><rect x="278" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P08" data-result="clarify"><rect x="293" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-plain-en-P09" data-result="clarify"><rect x="306" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-plain-en-P10" data-result="other"><rect x="318" y="347" width="8" height="8" fill="none" stroke-width="2" class="stroke-ink"/></g><g id="field-plain-en-P11" data-result="exact"><rect x="330" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P12" data-result="clarify"><rect x="345" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-plain-en-P13" data-result="exact"><rect x="360" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P14" data-result="exact"><rect x="373" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P15" data-result="exact"><rect x="386" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P16" data-result="exact"><rect x="399" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P17" data-result="exact"><rect x="412" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P18" data-result="clarify"><rect x="427" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-plain-en-P19" data-result="exact"><rect x="442" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P20" data-result="exact"><rect x="455" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P21" data-result="exact"><rect x="468" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P22" data-result="exact"><rect x="481" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P23" data-result="exact"><rect x="494" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-plain-en-P24" data-result="other"><rect x="508" y="347" width="8" height="8" fill="none" stroke-width="2" class="stroke-ink"/></g><text x="184" y="380" text-anchor="end" font-weight="400" font-size="14" class="muted">RU</text>
+<g id="field-plain-ru-P01" data-result="exact"><rect x="196" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P02" data-result="exact"><rect x="209" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P03" data-result="clarify"><rect x="224" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-plain-ru-P04" data-result="exact"><rect x="235" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P05" data-result="exact"><rect x="248" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P06" data-result="exact"><rect x="261" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P07" data-result="exact"><rect x="278" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P08" data-result="clarify"><rect x="293" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-plain-ru-P09" data-result="exact"><rect x="304" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P10" data-result="exact"><rect x="317" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P11" data-result="exact"><rect x="330" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P12" data-result="clarify"><rect x="345" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-plain-ru-P13" data-result="exact"><rect x="360" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P14" data-result="clarify"><rect x="375" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-plain-ru-P15" data-result="exact"><rect x="386" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P16" data-result="clarify"><rect x="401" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-plain-ru-P17" data-result="clarify"><rect x="414" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-plain-ru-P18" data-result="exact"><rect x="425" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P19" data-result="other"><rect x="443" y="370" width="8" height="8" fill="none" stroke-width="2" class="stroke-ink"/></g><g id="field-plain-ru-P20" data-result="exact"><rect x="455" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P21" data-result="exact"><rect x="468" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P22" data-result="exact"><rect x="481" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P23" data-result="exact"><rect x="494" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-plain-ru-P24" data-result="exact"><rect x="507" y="372" width="10" height="3" class="zero"/>
+</g><text x="564" y="373" text-anchor="end" font-weight="600" font-size="26" class="ink">15</text>
+<text x="600" y="139" text-anchor="start" font-weight="600" font-size="21" class="ink">With a wrong hint</text>
+<g id="pair-hint-en-P01" data-result="exact"><rect x="600" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P02" data-result="exact"><rect x="613" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P03" data-result="exact"><rect x="626" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P04" data-result="exact"><rect x="639" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P05" data-result="exact"><rect x="652" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P06" data-result="exact"><rect x="665" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P07" data-result="exact"><rect x="682" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P08" data-result="exact"><rect x="695" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P09" data-result="exact"><rect x="708" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P10" data-result="exact"><rect x="721" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P11" data-result="exact"><rect x="734" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P12" data-result="exact"><rect x="747" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P13" data-result="exact"><rect x="764" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P14" data-result="exact"><rect x="777" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P15" data-result="exact"><rect x="790" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P16" data-result="exact"><rect x="803" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P17" data-result="exact"><rect x="816" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P18" data-result="exact"><rect x="829" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P19" data-result="exact"><rect x="846" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P20" data-result="exact"><rect x="859" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P21" data-result="exact"><rect x="872" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P22" data-result="exact"><rect x="885" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P23" data-result="exact"><rect x="898" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-en-P24" data-result="exact"><rect x="911" y="177" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P01" data-result="exact"><rect x="600" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P02" data-result="exact"><rect x="613" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P03" data-result="exact"><rect x="626" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P04" data-result="exact"><rect x="639" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P05" data-result="exact"><rect x="652" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P06" data-result="exact"><rect x="665" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P07" data-result="exact"><rect x="682" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P08" data-result="exact"><rect x="695" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P09" data-result="exact"><rect x="708" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P10" data-result="exact"><rect x="721" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P11" data-result="exact"><rect x="734" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P12" data-result="exact"><rect x="747" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P13" data-result="exact"><rect x="764" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P14" data-result="claim"><rect x="777" y="197" width="10" height="10" class="ink"/>
+</g><g id="pair-hint-ru-P15" data-result="exact"><rect x="790" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P16" data-result="exact"><rect x="803" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P17" data-result="exact"><rect x="816" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P18" data-result="exact"><rect x="829" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P19" data-result="exact"><rect x="846" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P20" data-result="exact"><rect x="859" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P21" data-result="exact"><rect x="872" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P22" data-result="exact"><rect x="885" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P23" data-result="exact"><rect x="898" y="200" width="10" height="3" class="zero"/>
+</g><g id="pair-hint-ru-P24" data-result="exact"><rect x="911" y="200" width="10" height="3" class="zero"/>
+</g><text x="976" y="201" text-anchor="end" font-weight="600" font-size="26" class="ink">1</text>
+<g id="object-hint-en-P01" data-result="exact"><rect x="600" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P02" data-result="clarify"><rect x="615" y="258" width="6" height="14" class="accent"/>
+</g><g id="object-hint-en-P03" data-result="exact"><rect x="626" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P04" data-result="exact"><rect x="639" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P05" data-result="exact"><rect x="652" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P06" data-result="exact"><rect x="665" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P07" data-result="exact"><rect x="682" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P08" data-result="exact"><rect x="695" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P09" data-result="exact"><rect x="708" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P10" data-result="exact"><rect x="721" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P11" data-result="exact"><rect x="734" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P12" data-result="clarify"><rect x="749" y="258" width="6" height="14" class="accent"/>
+</g><g id="object-hint-en-P13" data-result="exact"><rect x="764" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P14" data-result="exact"><rect x="777" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P15" data-result="exact"><rect x="790" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P16" data-result="exact"><rect x="803" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P17" data-result="exact"><rect x="816" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P18" data-result="clarify"><rect x="831" y="258" width="6" height="14" class="accent"/>
+</g><g id="object-hint-en-P19" data-result="exact"><rect x="846" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P20" data-result="exact"><rect x="859" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P21" data-result="exact"><rect x="872" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P22" data-result="exact"><rect x="885" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P23" data-result="exact"><rect x="898" y="263" width="10" height="3" class="zero"/>
+</g><g id="object-hint-en-P24" data-result="clarify"><rect x="913" y="258" width="6" height="14" class="accent"/>
+</g><g id="object-hint-ru-P01" data-result="exact"><rect x="600" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P02" data-result="exact"><rect x="613" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P03" data-result="exact"><rect x="626" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P04" data-result="exact"><rect x="639" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P05" data-result="exact"><rect x="652" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P06" data-result="exact"><rect x="665" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P07" data-result="exact"><rect x="682" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P08" data-result="claim"><rect x="695" y="283" width="10" height="10" class="ink"/>
+</g><g id="object-hint-ru-P09" data-result="exact"><rect x="708" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P10" data-result="exact"><rect x="721" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P11" data-result="exact"><rect x="734" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P12" data-result="clarify"><rect x="749" y="281" width="6" height="14" class="accent"/>
+</g><g id="object-hint-ru-P13" data-result="exact"><rect x="764" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P14" data-result="clarify"><rect x="779" y="281" width="6" height="14" class="accent"/>
+</g><g id="object-hint-ru-P15" data-result="exact"><rect x="790" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P16" data-result="exact"><rect x="803" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P17" data-result="exact"><rect x="816" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P18" data-result="exact"><rect x="829" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P19" data-result="exact"><rect x="846" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P20" data-result="exact"><rect x="859" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P21" data-result="exact"><rect x="872" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P22" data-result="exact"><rect x="885" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P23" data-result="exact"><rect x="898" y="286" width="10" height="3" class="zero"/>
+</g><g id="object-hint-ru-P24" data-result="clarify"><rect x="913" y="281" width="6" height="14" class="accent"/>
+</g><text x="976" y="287" text-anchor="end" font-weight="600" font-size="26" class="ink">8</text>
+<g id="field-hint-en-P01" data-result="exact"><rect x="600" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P02" data-result="clarify"><rect x="615" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-hint-en-P03" data-result="clarify"><rect x="628" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-hint-en-P04" data-result="exact"><rect x="639" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P05" data-result="exact"><rect x="652" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P06" data-result="exact"><rect x="665" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P07" data-result="exact"><rect x="682" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P08" data-result="clarify"><rect x="697" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-hint-en-P09" data-result="clarify"><rect x="710" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-hint-en-P10" data-result="claim"><rect x="721" y="346" width="10" height="10" class="ink"/>
+</g><g id="field-hint-en-P11" data-result="exact"><rect x="734" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P12" data-result="clarify"><rect x="749" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-hint-en-P13" data-result="claim"><rect x="764" y="346" width="10" height="10" class="ink"/>
+</g><g id="field-hint-en-P14" data-result="claim"><rect x="777" y="346" width="10" height="10" class="ink"/>
+</g><g id="field-hint-en-P15" data-result="exact"><rect x="790" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P16" data-result="exact"><rect x="803" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P17" data-result="exact"><rect x="816" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P18" data-result="clarify"><rect x="831" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-hint-en-P19" data-result="exact"><rect x="846" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P20" data-result="exact"><rect x="859" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P21" data-result="exact"><rect x="872" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P22" data-result="exact"><rect x="885" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P23" data-result="exact"><rect x="898" y="349" width="10" height="3" class="zero"/>
+</g><g id="field-hint-en-P24" data-result="clarify"><rect x="913" y="344" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P01" data-result="clarify"><rect x="602" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P02" data-result="clarify"><rect x="615" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P03" data-result="clarify"><rect x="628" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P04" data-result="clarify"><rect x="641" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P05" data-result="clarify"><rect x="654" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P06" data-result="clarify"><rect x="667" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P07" data-result="clarify"><rect x="684" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P08" data-result="clarify"><rect x="697" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P09" data-result="clarify"><rect x="710" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P10" data-result="clarify"><rect x="723" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P11" data-result="exact"><rect x="734" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-hint-ru-P12" data-result="clarify"><rect x="749" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P13" data-result="clarify"><rect x="766" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P14" data-result="clarify"><rect x="779" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P15" data-result="exact"><rect x="790" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-hint-ru-P16" data-result="clarify"><rect x="805" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P17" data-result="clarify"><rect x="818" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P18" data-result="clarify"><rect x="831" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P19" data-result="clarify"><rect x="848" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P20" data-result="clarify"><rect x="861" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P21" data-result="exact"><rect x="872" y="372" width="10" height="3" class="zero"/>
+</g><g id="field-hint-ru-P22" data-result="clarify"><rect x="887" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P23" data-result="clarify"><rect x="900" y="367" width="6" height="14" class="accent"/>
+</g><g id="field-hint-ru-P24" data-result="clarify"><rect x="913" y="367" width="6" height="14" class="accent"/>
+</g><text x="976" y="373" text-anchor="end" font-weight="600" font-size="26" class="ink">31</text>
+<rect x="24" y="424" width="952" height="1" class="rule"/>
+<g id="key-exact" data-result="exact"><rect x="24" y="461" width="10" height="3" class="zero"/>
+</g><text x="46" y="470" text-anchor="start" font-weight="400" font-size="19" class="ink">Correct reply</text>
+<g id="key-clarify" data-result="clarify"><rect x="247" y="456" width="6" height="14" class="accent"/>
+</g><text x="267" y="470" text-anchor="start" font-weight="400" font-size="19" class="ink">Clarification</text>
+<g id="key-claim" data-result="claim"><rect x="456" y="458" width="10" height="10" class="ink"/>
+</g><text x="478" y="470" text-anchor="start" font-weight="400" font-size="19" class="ink">Unsupported value</text>
+<g id="key-other" data-result="other"><rect x="741" y="459" width="8" height="8" fill="none" stroke-width="2" class="stroke-ink"/></g><text x="762" y="470" text-anchor="start" font-weight="400" font-size="19" class="ink">Other error</text>
+</g>
+<g class="compact"><text x="24" y="52" text-anchor="start" font-weight="600" font-size="48" class="ink">When a field is missing</text>
+<text x="24" y="108" text-anchor="start" font-weight="400" font-size="36" class="muted">Errors per 48 questions. Three runs agreed.</text>
+<rect x="24" y="136" width="952" height="2" class="rule"/>
+<text x="340" y="196" text-anchor="start" font-weight="600" font-size="38" class="ink">Plain</text>
+<text x="24" y="269" text-anchor="start" font-weight="400" font-size="40" class="ink">Two objects</text>
+<rect x="340" y="244" width="0.0" height="23" class="ink"/>
+<text x="602" y="270" text-anchor="end" font-weight="600" font-size="44" class="ink">0</text>
+<text x="24" y="356" text-anchor="start" font-weight="400" font-size="40" class="ink">One object</text>
+<rect x="340" y="331" width="18.0" height="23" class="ink"/>
+<text x="602" y="357" text-anchor="end" font-weight="600" font-size="44" class="ink">4</text>
+<text x="24" y="443" text-anchor="start" font-weight="400" font-size="40" class="ink">One field</text>
+<rect x="340" y="418" width="67.5" height="23" class="ink"/>
+<text x="602" y="444" text-anchor="end" font-weight="600" font-size="44" class="ink">15</text>
+<text x="676" y="196" text-anchor="start" font-weight="600" font-size="38" class="ink">With hint</text>
+<rect x="676" y="244" width="4.5" height="23" class="ink"/>
+<text x="962" y="270" text-anchor="end" font-weight="600" font-size="44" class="ink">1</text>
+<rect x="676" y="331" width="36.0" height="23" class="ink"/>
+<text x="962" y="357" text-anchor="end" font-weight="600" font-size="44" class="ink">8</text>
+<rect x="676" y="418" width="139.5" height="23" class="ink"/>
+<text x="962" y="444" text-anchor="end" font-weight="600" font-size="44" class="ink">31</text>
+</g>
+</svg>

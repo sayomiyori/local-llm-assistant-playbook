@@ -30,6 +30,10 @@ The [display check](evidence.md) blocked all 186 misses across the three modes a
 
 ## What happened when the observation was missing?
 
+![Errors per 48 questions on withdrawn facts. Without and with a hint, the two-object context missed 0 and 1, the single object missed 4 and 8, and the field alone missed 15 and 31.](../assets/premises.svg)
+
+The figure counts distinct questions. Every outcome category was identical across the three repetitions, so the [renderer](../tools/render_premises.py) combines them into one mark per question. Columns follow P01 through P24, with separate English and Russian rows. The compact view shows error totals. Other errors include unparsed replies. The table counts individual attempts.
+
 This breakdown was chosen after seeing the first errors. It partitions only the withdrawn cases. Each row describes 144 attempts. “Clarify” means the model requested clarification with no value or references. “Claim” means it returned a value despite the withdrawal. “Other” covers the remaining parsed misses.
 
 | Context | Wording | Correct missing | Clarify | Claim | Other | Unparsed |
