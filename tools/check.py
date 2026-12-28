@@ -21,6 +21,7 @@ CHECKS = (
     ("tools/score_absence.py",),
     ("tools/hints.py",),
     ("tools/score_routing.py",),
+    ("tools/pending.py",),
 )
 
 

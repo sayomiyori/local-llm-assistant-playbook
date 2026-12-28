@@ -1,0 +1,99 @@
+{
+  "selections": [
+    "N46",
+    "N06",
+    "N12",
+    "N22",
+    "N23",
+    "N58",
+    "N17",
+    "N01",
+    "N31",
+    "N41",
+    "N15",
+    "N27",
+    "N35",
+    "N53",
+    "N54",
+    "N30",
+    "N47",
+    "N04",
+    "N42",
+    "N11",
+    "N40",
+    "N55",
+    "N09",
+    "N24",
+    "N34",
+    "N20",
+    "N59",
+    "N36",
+    "N44",
+    "N28",
+    "N38",
+    "N08",
+    "N60",
+    "N19",
+    "N03",
+    "N50"
+  ],
+  "events": {
+    "unchanged": {
+      "released": 36,
+      "fresh_same": 36
+    },
+    "other_log": {
+      "released": 36,
+      "fresh_same": 36
+    },
+    "republish": {
+      "cancelled": 36,
+      "fresh_same": 36
+    },
+    "unrelated_field": {
+      "cancelled": 36,
+      "fresh_same": 36
+    },
+    "regrant": {
+      "cancelled": 36,
+      "fresh_same": 36
+    },
+    "correction": {
+      "cancelled": 36,
+      "fresh_revised": 36
+    },
+    "switch_log": {
+      "cancelled": 36,
+      "fresh_revised": 36
+    },
+    "withdrawal": {
+      "cancelled": 36,
+      "fresh_missing": 36
+    },
+    "revoke": {
+      "cancelled": 36,
+      "fresh_unavailable": 36
+    },
+    "partial": {
+      "cancelled": 36,
+      "fresh_unavailable": 36
+    },
+    "duplicate": {
+      "cancelled": 36,
+      "fresh_unavailable": 36
+    }
+  },
+  "fresh_after_cancellation": {
+    "same": 108,
+    "revised": 72,
+    "missing": 36,
+    "unavailable": 108
+  },
+  "sha256": {
+    "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
+    "scopes.py": "3bc7b0b9c22fad0006e06e3828800c9363719b07eb3282c16ce1d4424d247709",
+    "evidence.py": "4eaf4cebc76f1b0f5cfe9da5d34fd28b3753f9de66ef71e0d770452a02466297",
+    "tools/pending.py": "a3d6e749f978ae00e059608e628734197592475fe53b871dc7b9abf74f267192",
+    "results/absence/trace.jsonl": "9c642252de5f4b5f00bcb3657b1023071d4d4908c2a216e7ce4fde0a35e8aa7b"
+  }
+}
