@@ -1,4 +1,10 @@
-# Lab notebook · 26 December 2026 UTC
+# Lab notebook
+
+[Original comparison](#original-comparison) · [Citation checks and empty retrieval](#citation-checks-and-empty-retrieval) · [Offline reproduction](setup.md)
+
+## Original comparison
+
+26 December 2026 UTC
 
 This exploratory run compares four profiles on the same questions. The four profiles ran in sequence on one RTX 3090. No measured case was removed. The baseline uses one active request. See the [parallel comparison](../README.md) for three active requests.
 
@@ -91,3 +97,34 @@ Reverse the object order, swap first for second and repeat in English and Russia
 ## Stage 10 · Does the answer survive a change of wording?
 
 [Regroup the observation revision trace](wording.md) by subject, field and evidence version. With a literal ordinal, 12 of 60 targets passed all four forms in all three rounds. With explicit object codes, 60 of 60 passed. The position comparison changed the list and the question together. This stage reuses the saved attempts offline.
+
+## Citation checks and empty retrieval
+
+28 December 2026 UTC. These studies follow one failure from the earlier log. An assistant can cite an ID it received and still answer the wrong question. The [research notes](safety.md#what-prompted-these-checks-in-december-2026) explain why source identity, permission checks and false refusals deserve separate controls.
+
+### Stage 11 · What should be allowed through?
+
+[Replay the archived observations](evidence.md) with three different display rules. Checking that each cited ID was visible let all 201 wrong literal replies through. Requiring at least one visible citation still let 173 through and blocked 79 correct missing states. Checking the resolved object, field and complete fact blocked all 201 errors and none of the 519 correct answers. These are existing responses. Blocking one does not answer the question.
+
+### Stage 12 · Does a narrower context help?
+
+[P1](premises.md) started with a plausible wrong clue. A reader mentioned a real value for a different object. With both objects in context, Glimmer answered 621/624 correctly. Limiting context to the requested field gave 480/624. It lost 141 matched comparisons and won none. Most extra errors occurred when the field was absent. [Examine the individual failures](premises.md#what-happened-when-the-observation-was-missing).
+
+### Stage 13 · Can a completeness statement fix empty retrieval?
+
+[P2](absence.md) used the remaining 36 selections from the same log. A constant sentence in the system prompt recovered 15 correct replies and lost two. Unsupported claims rose from 127 to 132. We rejected the change under the [predeclared rule](absence.md#decision-rule). Every unsupported value and citation matched one in the question. An ID in user text does not prove a record was supplied as evidence.
+
+### Stage 14 · Can the application answer directly?
+
+[P3](routing.md) repeated the P2 questions through two read policies. Both matched all 864 expected outcomes. Glimmer handled 432 confirmed single facts on the hybrid path. The direct path used no model. Prefer the latter for exact structured lookups. Keep validation and access checks on both paths. The controlled log has no external data latency.
+
+### Counting the measurements
+
+| Stage | Distinct input strings | Measured requests | With a model | Fully local lookup |
+| --- | ---: | ---: | ---: | ---: |
+| P1 · Retrieval scope | 96 | 1,872 | 1,872 | 0 |
+| P2 · Completeness | 144 | 1,728 | 1,728 | 0 |
+| P3 · Routing | Same 144 as P2 | 1,728 | 432 | 1,296 |
+| Combined | 240 | 5,328 | 4,032 | 1,296 |
+
+The 240 input strings include both languages and both wordings. The three experiments vary evidence versions, conditions and repetitions. Do not combine their scores into an overall accuracy estimate. Counts exclude warm-ups and the earlier replay. Each model request uses a template call and one generation.

@@ -14,6 +14,20 @@
 8. [Two-turn reference resolution](docs/ordinal-protocol.md) compares 144 paired attempts with unchanged records. [The runner](ordinals.py) saves only closed-set fields. [Tests](test_ordinals.py) check resolver controls, evidence identity and pairing.
 9. [Changing observations](docs/refresh.md) separates list order from fresh evidence. [The runner](refresh.py) compares literal and resolved follow-ups with identical evidence. [Tests](test_refresh.py) also cover the three offline policies.
 
+## Trace a missing fact
+
+Start with `.venv/bin/python -B tools/inspect_case.py N34.en.hint.withdrawn`. The [case viewer](tools/inspect_case.py) shows Glimmer repeating an unsupported value in P2 and both P3 policies returning a verified absence. [More examples](docs/faq.md#how-can-i-inspect-one-failure-without-downloading-a-model).
+
+| Question | Experiment | Code | Saved evidence |
+| --- | --- | --- | --- |
+| What does a citation prove? | [Replay](docs/evidence.md) | [Display rule](evidence.py) and [analysis](tools/replay.py) | [Three policies](results/refresh/support.json) |
+| What may an observer read? | [Scope boundaries](docs/safety.md) | [Reading room](scopes.py) | [Offline controls](test_scopes.py) |
+| How much context helps? | [P1](docs/premises.md) | [Runner](premises.py) and [scorer](tools/score_premises.py) | [Scores](results/premises/summary.json) and [errors](results/premises/errors.json) |
+| Can one sentence fix it? | [P2](docs/absence.md) | [Runner](absence.py) and [scorer](tools/score_absence.py) | [Scores](results/absence/summary.json) and [hint matches](results/absence/hints.json) |
+| Which calls can we skip? | [P3](docs/routing.md) | [Runner](routing.py) and [scorer](tools/score_routing.py) | [Reads](results/routing/trace.jsonl) and [scores](results/routing/summary.json) |
+
+Run `.venv/bin/python -B tools/check.py` for the [full offline suite](tools/check.py). Each P1–P3 results directory contains a collection manifest, a closed-set trace and a summary from regrading. [Protocol checks](tools/protocol.py) reconstruct the scheduled requests. The [P1 chart](assets/premises.svg) has a separate [renderer](tools/render_premises.py) and [per-mark tests](test_premises_art.py).
+
 ## Read or update the charts
 
 The [plot guide](docs/experiments.md#reading-the-plots) explains the p95 comparison, correct-by-deadline plot and question map. [render.py](tools/render.py) validates the traces and builds the three plots, cover and four linked badges locally with the Python standard library. Run `.venv/bin/python tools/render.py` from the repository root to regenerate them. Run `.venv/bin/python tools/render.py --check` to detect stale SVGs. [Artwork tests](test_artwork.py) check the figures and the links in both READMEs.

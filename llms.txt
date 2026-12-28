@@ -21,3 +21,13 @@
 - [Two-turn reference resolution with fixed evidence and 144 matched pairs](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/ordinal-protocol.md)
 - [Resolving references after an observation changes, 480 offline checks and 720 paired prompts](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/refresh.md)
 - [Matched wording checks for local LLM assistants in English and Russian](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/wording.md)
+
+## RAG evaluation, source validation and empty results
+
+- [Review a citation against the exact object, field and authorized observation](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/evidence.md)
+- [Local RAG assistant with 240 input strings, 4032 generations and 1296 direct reads](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/experiments.md#counting-the-measurements)
+- [P1 compares retrieval scopes with and without a misleading premise](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/premises.md)
+- [P2 measures unsupported values, abstentions and the effect of a completeness statement](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/absence.md)
+- [P3 compares direct lookup and controlled Glimmer responses](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/routing.md)
+- [Inspect an individual answer and its cited evidence offline](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/tools/inspect_case.py)
+- [Verify every experiment offline with Python](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/tools/check.py)

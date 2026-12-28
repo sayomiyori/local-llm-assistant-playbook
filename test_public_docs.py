@@ -1,7 +1,11 @@
 """Check local Markdown links and the plain-text index without contacting remote hosts."""
+import json
 import re
 import unittest
 from pathlib import Path
+
+import absence
+import premises
 
 ROOT = Path(__file__).resolve().parent
 MAIN = "https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/"
@@ -14,24 +18,40 @@ def headings(text):
 
 
 class DocumentationTests(unittest.TestCase):
+    def test_notebook_counts_distinct_questions_across_runs(self):
+        wording = {case.key: module.question(case) for module in (premises, absence) for case in module.cases()}
+        seen = set()
+        attempts = generations = 0
+        for name in ("premises", "absence", "routing"):
+            path = ROOT / "results" / name / "trace.jsonl"
+            for line in path.read_text(encoding="utf-8").splitlines():
+                row = json.loads(line)
+                seen.add(wording[row["q"]])
+                generations += row["calls"] if name == "routing" else 1
+                attempts += 1
+        counts = (len(seen), attempts, generations, attempts - generations)
+        self.assertEqual(counts, (240, 5328, 4032, 1296))
+        notebook = (ROOT / "docs" / "experiments.md").read_text(encoding="utf-8")
+        self.assertIn("| Combined | " + " | ".join(f"{n:,}" for n in counts) + " |", notebook)
+
     def test_links_and_plain_heading_fragments(self):
         for doc in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), ROOT / "llms.txt"]:
             text = doc.read_text(encoding="utf-8")
             links = re.findall(r"\]\(([^)\s]+)\)", text) + re.findall(r'(?:href|src)="([^"]+)"', text)
             for link in links:
-                if link.startswith(MAIN):
-                    path = ROOT / link.removeprefix(MAIN)
-                elif link.startswith(("https://", "http://")):
+                relative, _, fragment = link.partition("#")
+                if relative.startswith(MAIN):
+                    target = ROOT / relative.removeprefix(MAIN)
+                elif relative.startswith(("https://", "http://")):
                     continue
                 else:
-                    path = doc.parent / link
-                target, _, fragment = str(path).partition("#")
+                    target = doc.parent / relative if relative else doc
                 with self.subTest(doc=doc.name, link=link):
-                    local = Path(target).resolve()
+                    local = target.resolve()
                     self.assertTrue(local.is_relative_to(ROOT) and local.is_file(), link)
                     # A link can resolve on a case-insensitive machine and still fail elsewhere.
                     parent = ROOT
-                    for piece in Path(target).parts[len(ROOT.parts):]:
+                    for piece in target.parts[len(ROOT.parts):]:
                         if piece == "..":
                             parent = parent.parent
                             self.assertTrue(parent.is_relative_to(ROOT))
