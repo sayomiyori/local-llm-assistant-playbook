@@ -118,6 +118,10 @@ Reverse the object order, swap first for second and repeat in English and Russia
 
 [P3](routing.md) repeated the P2 questions through two read policies. Both matched all 864 expected outcomes. Glimmer handled 432 confirmed single facts on the hybrid path. The direct path used no model. Prefer the latter for exact structured lookups. Keep validation and access checks on both paths. The controlled log has no external data latency.
 
+### Stage 15 · Can an answer expire while it is being prepared?
+
+[Replay a correct answer after a change of access or evidence](pending.md). In 396 controlled pairs, 72 pending reads survived and 324 were cancelled. A fresh request in those 324 cases returned the same fact 108 times, a different result 108 times and no access to a complete source 108 times. Each of the 36 original proposals is reused across 11 events. This offline replay adds no model measurements.
+
 ### Counting the measurements
 
 | Stage | Distinct input strings | Measured requests | With a model | Fully local lookup |

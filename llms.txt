@@ -30,4 +30,5 @@
 - [P2 measures unsupported values, abstentions and the effect of a completeness statement](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/absence.md)
 - [P3 compares direct lookup and controlled Glimmer responses](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/routing.md)
 - [Inspect an individual answer and its cited evidence offline](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/tools/inspect_case.py)
+- [Replaying pending answers across revocation, correction and incomplete refreshes](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/pending.md)
 - [Verify every experiment offline with Python](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/tools/check.py)
