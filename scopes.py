@@ -51,13 +51,37 @@ class ReadingRoom:
         self._access.pop(reader, None)
         self._pending.pop(reader, None)
 
-    def _visible(self, reader, subject, field):
+    def _grant(self, reader):
         grant = self._access.get(reader)
-        if grant is None or grant[0] not in self._books or subject not in grant[1]:
+        if grant is None or grant[0] not in self._books:
             raise PermissionError("read unavailable")
-        book, _ = grant
+        return grant
+
+    def _visible(self, reader, subject, field):
+        book, allowed = self._grant(reader)
+        if subject not in allowed:
+            raise PermissionError("read unavailable")
         # The grant covers the whole object. Do not cut a disagreement in half.
         return book, [row for row in self._books[book] if row["object"] == subject and row["field"] == field]
+
+    def read_named(self, reader, name, field):
+        """Resolve a single name within the active grant and perform a direct read."""
+        book, allowed = self._grant(reader)
+        if type(name) is not str or len(name) > 64:
+            raise PermissionError("read unavailable")
+        if name in allowed:
+            subject = name
+        else:
+            # Codes contain a hyphen. Aliases in this fixture use only ASCII letters.
+            if not name.isascii() or not name.isalpha():
+                raise PermissionError("read unavailable")
+            matches = {r["object"] for r in self._books[book]
+                       if r["object"] in allowed and r["field"] == "alias"
+                       and r["value"].lower() == name.lower()}
+            if len(matches) != 1:
+                raise PermissionError("read unavailable")
+            (subject,) = matches
+        return self.read(reader, {"operation": "read", "subject": subject, "field": field})
 
     def begin(self, reader, request):
         if (type(request) is not dict or set(request) != {"operation", "subject", "field"}

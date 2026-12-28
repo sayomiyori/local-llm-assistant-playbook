@@ -101,6 +101,37 @@ class ScopeTests(unittest.TestCase):
         propose.assert_called_once()
         self.assertEqual(self.room.read("B", self.read), self.south)
 
+    def test_alias_reads_are_local_to_the_active_log_and_grant(self):
+        self.assertEqual(self.room.read_named("A", "LARK", "sector"), self.west)
+        self.assertEqual(self.room.read_named("B", "Lark", "sector"), self.south)
+        self.assertEqual(self.room.read_named("A", "Mica-7", "sector"), self.west)
+        self.assertEqual(self.room.read_named("A", "Crow", "filter"),
+                         {"state": "conflict", "answer": None, "refs": ["N33", "N61"]})
+        for name in ("Crow", "Lyra-9", "Drift", "Lark or Crow", "l\u0430rk", "", None, ["Lark"]):
+            with self.assertRaisesRegex(PermissionError, "^read unavailable$"):
+                self.room.read_named("B", name, "sector")
+        self.room.grant("A", "dusk", ["Mica-7"])
+        self.assertEqual(self.room.read_named("A", "Lark", "sector"), self.south)
+        self.room.revoke("A")
+        with self.assertRaises(PermissionError):
+            self.room.read_named("A", "Lark", "sector")
+
+    def test_aliases_are_rechecked_after_refresh_and_never_chosen_by_row_order(self):
+        shared = [dict(r, value="Lark") if r["field"] == "alias" and r["object"] == "Lyra-9"
+                  else r for r in atlas.NOTES]
+        for rows in (shared, shared[::-1]):
+            self.room.publish("dawn", rows, complete=True)
+            for name in ("Lark", "Crow"):
+                with self.assertRaises(PermissionError):
+                    self.room.read_named("A", name, "sector")
+            self.assertEqual(self.room.read_named("A", "Mica-7", "sector"), self.west)
+        self.room.publish("dawn", [r for r in atlas.NOTES if r["id"] != "N01"], complete=True)
+        with self.assertRaises(PermissionError):
+            self.room.read_named("A", "Lark", "sector")
+        self.assertEqual(self.room.read_named("A", "Mica-7", "sector"), self.west)
+        self.room.publish("dawn", atlas.NOTES, complete=True)
+        self.assertEqual(self.room.read_named("A", "Lark", "sector"), self.west)
+
     def test_partial_or_malformed_refresh_is_never_a_missing_fact(self):
         propose = Mock()
         for rows, signal in (([], False), ([], 1), ([], "yes"), ([{}], True),

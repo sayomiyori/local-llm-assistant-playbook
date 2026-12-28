@@ -44,7 +44,7 @@ Run `.venv/bin/python -B -m unittest -v test_scopes` offline. The [tests](../tes
 
 [When can a correct reply expire?](pending.md) Follow a single prepared answer across a change in permissions or evidence. The protocol also checks what a new request would return.
 
-[When can a nickname select the wrong object?](names.md) Compare an explicit code, a visible alias and a separate note. A correct citation for a mistaken selection can survive a downstream fact check.
+[When can a nickname select the wrong object?](names.md) A correct citation for a mistaken selection can survive a downstream fact check. The `read_named` example resolves a single code or alias against the current log and grant on every request. It returns a structured answer through `read` without exposing a name index. A missing, ambiguous or hidden alias gets the same generic refusal. Only visible names participate in matching. The demo assumes a reader uses names from their own log.
 
 ## How the benchmark checks evidence
 
