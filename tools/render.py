@@ -5,8 +5,11 @@ from html import escape
 import io
 import json
 import math
+from pathlib import Path
+import sys
 
-from verify import ROOT, NAMES, build, require
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tools.verify import ROOT, NAMES, build, require  # noqa: E402
 
 SHORT = {"qwen4": "Qwen4", "glimmer": "Glimmer", "glimmer-fast": "Glimmer prefix", "qwen3": "Qwen3"}
 BADGES = ("hardware", "corpus", "samples", "offline")
@@ -68,7 +71,7 @@ def rect(x, y, width, height, color="rule"):
     return f'<rect x="{x}" y="{y}" width="{width}" height="{height}" class="{color}"/>\n'
 
 
-def hero():
+def wordmark():
     # Keep the two descenders and the square dots identical across platforms.
     letters = {
         "s": (64, "M53 17C51 6 42 1 29 1C15 1 7 7 7 16C7 38 54 24 54 47C54 58 45 64 30 64C16 64 6 57 5 46"),
@@ -90,7 +93,11 @@ def hero():
         if ch == "i":
             b += rect(x-1, 28, 16, 16, "accent")
         x += width+8
-    return svg(960, 176, name, "Local LLM Assistant Playbook by sayomiyori", b)
+    return b
+
+
+def hero():
+    return svg(960, 176, "sayomiyori", "Local LLM Assistant Playbook by sayomiyori", wordmark())
 
 
 def badge(title, value):
@@ -162,8 +169,8 @@ def deadline(summary):
     for t in (62.5, 125, 250, 500, 1000, 2000, 4000):
         x = sx(t)
         b += rect(x, base, 1, 8, "muted")
-        tick = f"{t:g} ms" if t < 1000 else f"{t/1000:g} s"
-        b += label(x, base+36, tick, 18, "muted", 400, "middle")
+        tick_label = f"{t:g} ms" if t < 1000 else f"{t/1000:g} s"
+        b += label(x, base+36, tick_label, 18, "muted", 400, "middle")
     for n in range(0, 97, 24):
         b += label(48, sy(n)+6, n, 18, "muted", 400, "end")
         b += rect(left, sy(n), right-left, 1)

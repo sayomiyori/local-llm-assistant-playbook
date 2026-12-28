@@ -34,6 +34,8 @@ Run `.venv/bin/python -B tools/check.py` for the [full offline suite](tools/chec
 
 The [plot guide](docs/experiments.md#reading-the-plots) explains the p95 comparison, correct-by-deadline plot and question map. [render.py](tools/render.py) validates the traces and builds the three plots, cover and four linked badges locally with the Python standard library. Run `.venv/bin/python tools/render.py` from the repository root to regenerate them. Run `.venv/bin/python tools/render.py --check` to detect stale SVGs. [Artwork tests](test_artwork.py) check the figures and the links in both READMEs.
 
+The [repository preview](assets/share.svg) shows the same 208 questions in all three retrieval settings. Each horizontal triplet represents three attempts at one question. The [renderer](tools/render_share.py) regrades the P1 trace before it draws the marks. Run `.venv/bin/python -B tools/render_share.py --check` to verify the SVG. Export at 1280 × 640 for a PNG link preview.
+
 The [observation revision figure](docs/refresh.md#which-answer-did-the-literal-response-match) has its own [generator](tools/render_refresh.py). Run `.venv/bin/python -B tools/render_refresh.py --check` to validate all 720 cells and the [post-run breakdown](results/refresh/evidence.json). The [figure tests](test_refresh_art.py) compare each cell with the paired question for the opposite position.
 
 [Wording stability](docs/wording.md) groups the published trace by subject and evidence version. Run `.venv/bin/python -B tools/wording.py` for an offline check of the [matched results](results/refresh/wording.json). [Tests](test_wording.py) cover directional counts, trace completeness and truncated answers.

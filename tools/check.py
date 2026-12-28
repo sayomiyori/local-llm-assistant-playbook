@@ -18,6 +18,7 @@ CHECKS = (
     ("tools/score_premises.py",),
     ("tools/diagnose.py",),
     ("tools/render_premises.py", "--check"),
+    ("tools/render_share.py", "--check"),
     ("tools/score_absence.py",),
     ("tools/hints.py",),
     ("tools/score_routing.py",),
