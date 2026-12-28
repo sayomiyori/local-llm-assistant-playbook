@@ -16,7 +16,7 @@ How well does a local AI assistant answer questions from your notes? We tested Q
 
 | Question | Result |
 | --- | --- |
-| [How much context helps?](docs/premises.md#what-happened-when-the-observation-was-missing) | With records for both objects, Glimmer answered 621/624 correctly. With only the requested field, it scored 480/624. |
+| [How much context helps?](docs/premises.md#the-smaller-context-lost-141-correct-answers) | With records for both objects, Glimmer answered 621/624 correctly. With only the requested field, it scored 480/624. |
 | [Can a prompt fix empty retrieval?](docs/absence.md#did-the-unsupported-values-come-from-the-hint) | Stating that the records were complete raised unsupported values from 127 to 132 per 432 withdrawals. In all 259 cases, both the value and source ID matched the hint. |
 | [When can we skip generation?](docs/faq.md#when-can-i-skip-the-llm-and-use-direct-lookup) | With an explicit object and field, both paths scored 864/864. In-memory lookup used zero model calls. The hybrid used 432. |
 

@@ -28,6 +28,18 @@ The [display check](evidence.md) blocked all 186 misses across the three modes a
 
 [1,872 closed-set responses](../results/premises/trace.jsonl) · [Paired counts, misses and hashes](../results/premises/summary.json) · [Code frozen before inference](https://github.com/sayomiyori/local-llm-assistant-playbook/tree/4ce4e0297b76bc43ddd63910e0b860507b87d02e)
 
+### Find a wrong citation on the chart
+
+![Glimmer scored 621 of 624 with two objects, 585 with one object and 480 with one field. The first question in row ten failed all three times in each panel.](../assets/share.svg)
+
+Read left to right, 13 questions per row. Each group of three marks shows three attempts. A blue square means an exact answer, a small dot means a miss. The [trace](../results/premises/trace.jsonl) is in request order. The chart sorts by question ID and then by round, so the same position always represents the same input.
+
+**Row 10, first question.** The log had no alias for Foam-3. With both objects in view, Glimmer answered `Flare` and cited N46 in every round. N46 was visible, but belonged to Foam-13. Both narrower settings asked for clarification. All nine attempts missed the expected `missing` state, for two different reasons.
+
+```sh
+.venv/bin/python -B tools/inspect_case.py P14.ru.hint.withdrawn
+```
+
 ## What happened when the observation was missing?
 
 ![Errors per 48 questions on withdrawn facts. Without and with a hint, the two-object context missed 0 and 1, the single object missed 4 and 8, and the field alone missed 15 and 31.](../assets/premises.svg)
