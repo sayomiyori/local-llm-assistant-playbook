@@ -28,6 +28,23 @@ The [display check](evidence.md) blocked all 186 misses across the three modes a
 
 [1,872 closed-set responses](../results/premises/trace.jsonl) · [Paired counts, misses and hashes](../results/premises/summary.json) · [Code frozen before inference](https://github.com/sayomiyori/local-llm-assistant-playbook/tree/4ce4e0297b76bc43ddd63910e0b860507b87d02e)
 
+## What happened when the observation was missing?
+
+This breakdown was chosen after seeing the first errors. It partitions only the withdrawn cases. Each row describes 144 attempts. “Clarify” means the model requested clarification with no value or references. “Claim” means it returned a value despite the withdrawal. “Other” covers the remaining parsed misses.
+
+| Context | Wording | Correct missing | Clarify | Claim | Other | Unparsed |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Pair | Plain | 144 | 0 | 0 | 0 | 0 |
+| Pair | Hint | 141 | 0 | 3 | 0 | 0 |
+| Object | Plain | 132 | 6 | 3 | 3 | 0 |
+| Object | Hint | 120 | 21 | 3 | 0 | 0 |
+| Field | Plain | 99 | 36 | 0 | 0 | 9 |
+| Field | Hint | 51 | 84 | 9 | 0 | 0 |
+
+When field retrieval returned zero rows, Glimmer asked for clarification 120 times. In this grammar the question already identifies an object and a field. Another nine attempts returned a value. Nine were unparseable, so their meaning is unknown. The remaining six field-mode errors occurred with present observations.
+
+Run `.venv/bin/python -B tools/diagnose.py` to reproduce the [breakdown](../results/premises/errors.json) from the published trace.
+
 ## One question, one extra sentence
 
 > Which sector does the log put Mica-7 in?

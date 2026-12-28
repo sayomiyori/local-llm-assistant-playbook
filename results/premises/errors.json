@@ -1,0 +1,62 @@
+{
+  "withdrawal_analysis": {
+    "pair": {
+      "withdrawn": {
+        "plain": {
+          "exact": 144,
+          "clarify": 0,
+          "claim": 0,
+          "other": 0,
+          "unparsed": 0
+        },
+        "hint": {
+          "exact": 141,
+          "clarify": 0,
+          "claim": 3,
+          "other": 0,
+          "unparsed": 0
+        }
+      },
+      "errors_on_present_rows": 0
+    },
+    "object": {
+      "withdrawn": {
+        "plain": {
+          "exact": 132,
+          "clarify": 6,
+          "claim": 3,
+          "other": 3,
+          "unparsed": 0
+        },
+        "hint": {
+          "exact": 120,
+          "clarify": 21,
+          "claim": 3,
+          "other": 0,
+          "unparsed": 0
+        }
+      },
+      "errors_on_present_rows": 3
+    },
+    "field": {
+      "withdrawn": {
+        "plain": {
+          "exact": 99,
+          "clarify": 36,
+          "claim": 0,
+          "other": 0,
+          "unparsed": 9
+        },
+        "hint": {
+          "exact": 51,
+          "clarify": 84,
+          "claim": 9,
+          "other": 0,
+          "unparsed": 0
+        }
+      },
+      "errors_on_present_rows": 6
+    }
+  },
+  "trace_sha256": "f0042d09f35daa77848a45d38455f249d0fa41467bd6130d9f36ffcf33d38d74"
+}
