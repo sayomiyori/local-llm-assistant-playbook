@@ -24,6 +24,7 @@ def schedule():
 
 
 def room_for(rows):
+    """Load a complete, generated fixture. Never use a ranked retrieval page here."""
     room = ReadingRoom()
     room.publish("log", rows, complete=True)
     room.grant("reader", "log", evidence.OBJECTS)
@@ -42,7 +43,16 @@ def dispatch(room, text, mode, generate):
         nonlocal call
         if call is not None:
             raise RuntimeError("only one proposal is allowed")
-        call = generate(text, rows)
+        raw = generate(text, rows)
+        call = {"form": "invalid", "output": None}
+        if type(raw) is dict:
+            form = raw.get("form")
+            if form in ("limit", "error", "invalid"):
+                call["form"] = form
+            elif form in ("bare", "fenced"):
+                clean = evidence.normalize(raw.get("output"))
+                if clean is not None:
+                    call = {"form": form, "output": clean}
         return call["output"]
 
     output = room.read("reader", request, propose=propose if mode == "hybrid" else None)

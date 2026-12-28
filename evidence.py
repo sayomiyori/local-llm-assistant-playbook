@@ -12,6 +12,8 @@ VALUES = {(r["field"], r["value"]) for r in atlas.NOTES}
 
 def index(records):
     """Fail closed on inconsistent application data, before drawing any conclusion."""
+    if type(records) not in (list, tuple):
+        raise ValueError("expected an observation list")
     by_id = {}
     for row in records:
         if type(row) is not dict or set(row) != {"id", "object", "field", "value"}:
@@ -46,21 +48,26 @@ def _resolve(subject, field, by_id):
     return {"state": "conflict", "answer": None, "refs": sorted(r["id"] for r in matches)}
 
 
+def normalize(proposal):
+    """Return only closed-set fields, including on the diagnostic path."""
+    if type(proposal) is not dict or type(proposal.get("refs")) is not list:
+        return None
+    try:
+        cleaned, _ = atlas.parse(json.dumps(proposal, allow_nan=False))
+    except (ValueError, TypeError, RecursionError):
+        return None
+    return cleaned
+
+
 def review(proposal, *, subject, field, current, supplied):
     """Return one decision. Only 'pass' permits display of the structured answer.
 
     current is the authorized snapshot, supplied is the subset sent to the model.
     Both come from the application. Neither is extracted from the model's JSON.
     """
-    if type(proposal) is not dict or type(proposal.get("refs")) is not list:
+    proposal = normalize(proposal)
+    if proposal is None:
         return "format"
-    try:
-        cleaned, _ = atlas.parse(json.dumps(proposal, allow_nan=False))
-    except (ValueError, TypeError, RecursionError):
-        return "format"
-    if cleaned is None:
-        return "format"
-    proposal = cleaned
 
     latest = index(current)
     expected = _resolve(subject, field, latest)

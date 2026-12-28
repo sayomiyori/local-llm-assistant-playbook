@@ -103,7 +103,8 @@ class ScopeTests(unittest.TestCase):
 
     def test_partial_or_malformed_refresh_is_never_a_missing_fact(self):
         propose = Mock()
-        for rows, signal in (([], False), ([], 1), ([], "yes"), ([{}], True)):
+        for rows, signal in (([], False), ([], 1), ([], "yes"), ([{}], True),
+                             ({}, True), ("", True), (None, True)):
             handle, _ = self.room.begin("A", self.read)
             with self.assertRaises(ValueError):
                 self.room.publish("dawn", rows, complete=signal)
@@ -116,6 +117,12 @@ class ScopeTests(unittest.TestCase):
         with self.assertRaises(PermissionError):
             self.room.read("A", dict(self.read, complete=True), propose=propose)
         propose.assert_not_called()
+
+    def test_verified_empty_list_is_distinct_from_failed_refresh(self):
+        self.room.publish("dawn", [], complete=True)
+        self.assertEqual(self.room.read("A", self.read), {"state": "missing", "answer": None, "refs": []})
+        with self.assertRaises(PermissionError):
+            self.room.read("unknown", self.read)
 
     def test_revocation_during_generation_withholds_the_answer(self):
         def pending(_rows):

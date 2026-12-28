@@ -40,6 +40,17 @@ class RoutingTests(unittest.TestCase):
             r.dispatch(room, "Period of Lyra-9 or Ibis-4?", "hybrid", generate)
         generate.assert_not_called()
 
+    def test_callback_cannot_persist_unrecognized_payloads(self):
+        for result in (None, {}, "not a record", {"form": "unrecognized"},
+                       {"form": "bare", "output": {"prose": "unrecognized"}},
+                       {"form": "error", "output": "unrecognized"}):
+            observed = r.dispatch(r.room_for(atlas.NOTES), "Alias of Mica-7?", "hybrid", Mock(return_value=result))
+            self.assertEqual(observed["calls"], 1)
+            self.assertIn(observed["form"], ("invalid", "error"))
+            self.assertIsNone(observed["proposal"])
+            self.assertIsNone(observed["output"])
+            self.assertNotIn("unrecognized", str(observed))
+
     def test_whole_schedule_with_valid_warmup_and_model_timeouts(self):
         warm = json.dumps({"state": "known", "answer": "RHEA", "refs": ["N02"]})
         with patch.object(atlas, "infer", side_effect=[(warm, True)] + [TimeoutError()] * 432) as infer:
