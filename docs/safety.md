@@ -42,6 +42,8 @@ The `read` method returns a verified absence or a complete disagreement directly
 
 Run `.venv/bin/python -B -m unittest -v test_scopes` offline. The [tests](../test_scopes.py) simulate host decisions in memory. They do not authenticate anyone or measure a live model. A concurrent service would also need atomic authorization and release, trusted session identity, expiry and cancellation on disconnect. See [the archived answer replay](evidence.md) for a separate measurement of the display rule.
 
+[When can a correct reply expire?](pending.md) Follow a single prepared answer across a change in permissions or evidence. The protocol also checks what a new request would return.
+
 ## How the benchmark checks evidence
 
 1. **Retrieve from the question.** A guest note can accompany the question, but cannot select objects. Ask for Mica-7 and a note about Mica-7B stays out of the retrieval key.
