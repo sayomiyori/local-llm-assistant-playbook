@@ -26,3 +26,5 @@ Report median and nearest-rank p95 for each path. The hybrid distribution mixes 
 ```
 
 Only the last command contacts the running local model. See [the runner](../routing.py) and [runtime settings](premises.md#recorded-runtime).
+
+Use `.venv/bin/python -B tools/score_routing.py --trace runs/p3.jsonl` to validate a new run. The [scorer](../tools/score_routing.py) repeats every decision with the saved, closed-set proposal in place of the model. A fabricated call count, modified release, missing answer label or extra field stops scoring. The verifier checks the route and outcome. It cannot independently remeasure elapsed time.
