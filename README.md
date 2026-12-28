@@ -18,7 +18,7 @@ How well does a local AI assistant answer questions from your notes? We tested Q
 | --- | --- |
 | [How much context helps?](docs/premises.md#the-smaller-context-lost-141-correct-answers) | With records for both objects, Glimmer answered 621/624 correctly. With only the requested field, it scored 480/624. |
 | [Can a prompt fix empty retrieval?](docs/absence.md#did-the-unsupported-values-come-from-the-hint) | Stating that the records were complete raised unsupported values from 127 to 132 per 432 withdrawals. In all 259 cases, both the value and source ID matched the hint. |
-| [Does a passing RAG test transfer across languages?](docs/premises.md#how-often-did-a-multilingual-rag-test-pass-in-only-one-language) | Glimmer passed 103 of 104 cases in both languages with records for two objects. With only one field it passed 69. The Foam-3 example shows where the citations diverged. |
+| [How do I test multilingual RAG?](docs/premises.md#how-often-did-a-multilingual-rag-test-pass-in-only-one-language) | Glimmer passed 103 of 104 cases in both languages with records for two objects. With only one field it passed 69. The Foam-3 example shows where the citations diverged. |
 | [When can we skip generation?](docs/faq.md#when-can-i-skip-the-llm-and-use-direct-lookup) | With an explicit object and field, both paths scored 864/864. In-memory lookup used zero model calls. The hybrid used 432. |
 
 [Three experiments](docs/experiments.md#counting-the-measurements) on a fictional log used 240 distinct prompts in two languages. Including repeats, we measured 4,032 model calls and 1,296 direct responses. [Citation checks](docs/evidence.md) · [Access controls](docs/safety.md).
@@ -93,7 +93,10 @@ cd local-llm-assistant-playbook
 python3.12 -m venv .venv
 .venv/bin/python -B tools/check.py
 .venv/bin/python -B tools/inspect_case.py N34.en.hint.withdrawn
+.venv/bin/python -B tools/inspect_case.py P14.en.hint.withdrawn --both-languages
 ```
+
+In the last command, compare the two `pair` rows for round 1. Both questions ask for the alias of Foam-3. Only the Russian answer cites N46, a record for Foam-13.
 
 In PowerShell, use `.venv\Scripts\python.exe` in place of `.venv/bin/python` after creating the environment. Try another case key from the [saved replies](results/absence/trace.jsonl).
 

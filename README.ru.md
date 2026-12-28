@@ -93,7 +93,10 @@ cd local-llm-assistant-playbook
 python3.12 -m venv .venv
 .venv/bin/python -B tools/check.py
 .venv/bin/python -B tools/inspect_case.py N34.ru.hint.withdrawn
+.venv/bin/python -B tools/inspect_case.py P14.ru.hint.withdrawn --both-languages
 ```
+
+В выводе последней команды сравни строки `pair` с номером 1. В обоих вопросах просят назвать псевдоним Foam-3. В английском ответе модель сообщает, что данных нет. В русском она ссылается на запись N46 о Foam-13.
 
 В PowerShell после создания окружения используй `.venv\Scripts\python.exe` вместо `.venv/bin/python`. Ключ примера можно взять из [журнала ответов](results/absence/trace.jsonl).
 

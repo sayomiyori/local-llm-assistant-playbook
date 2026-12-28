@@ -16,7 +16,7 @@
 
 ## Trace a missing fact
 
-Start with `.venv/bin/python -B tools/inspect_case.py N34.en.hint.withdrawn`. The [case viewer](tools/inspect_case.py) shows Glimmer repeating an unsupported value in P2 and both P3 policies returning a verified absence. [More examples](docs/faq.md#how-can-i-inspect-one-failure-without-downloading-a-model).
+Start with `.venv/bin/python -B tools/inspect_case.py N34.en.hint.withdrawn`. The [case viewer](tools/inspect_case.py) shows Glimmer repeating an unsupported value in P2 and both P3 policies returning a verified absence. Use `--both-languages` to align English and Russian observations by mode and repetition. [More examples](docs/faq.md#how-can-i-inspect-one-failure-without-downloading-a-model).
 
 | Question | Experiment | Code | Saved evidence |
 | --- | --- | --- | --- |

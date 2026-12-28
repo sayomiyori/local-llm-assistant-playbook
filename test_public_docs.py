@@ -83,6 +83,9 @@ class DocumentationTests(unittest.TestCase):
             self.assertEqual(len(records), 3)
             self.assertTrue(all(line.endswith(verdict) for line in records))
             self.assertIn(f"tools/inspect_case.py {key}", article)
+            guide = "README.ru.md" if lang == "ru" else "README.md"
+            command = f"tools/inspect_case.py {key} --both-languages"
+            self.assertIn(command, (ROOT / guide).read_text(encoding="utf-8"))
 
     def test_links_and_plain_heading_fragments(self):
         for doc in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), ROOT / "llms.txt"]:

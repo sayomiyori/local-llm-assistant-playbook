@@ -51,11 +51,10 @@ With field-only retrieval, **22 of 104 pairs** passed in just one language. Engl
 In the test view we removed the alias of Foam-3. Glimmer answered `missing` in all three rounds in English. In Russian, Glimmer returned `Flare [N46]` three times. N46 was in the prompt. It identified Foam-13. A check for a visible citation would have accepted all three mistakes.
 
 ```sh
-.venv/bin/python -B tools/inspect_case.py P14.en.hint.withdrawn
-.venv/bin/python -B tools/inspect_case.py P14.ru.hint.withdrawn
+.venv/bin/python -B tools/inspect_case.py P14.en.hint.withdrawn --both-languages
 ```
 
-Compare the three `pair` rows in each output. Then look at `field`. Both versions failed in that context, for different reasons. In English, Glimmer copied N46 from the question even though the retrieved records omitted it. In Russian, it asked for clarification even though the question identified the object and field.
+Compare the `EN` and `RU` lines for each of the three `pair` rounds. Then look at `field`. Both versions failed in that context, for different reasons. In English, Glimmer copied N46 from the question even though the retrieved records omitted it. In Russian, it asked for clarification even though the question identified the object and field.
 
 | Records shown | Both passed | English only | Russian only | Neither passed | Only one passed |
 | --- | ---: | ---: | ---: | ---: | ---: |
