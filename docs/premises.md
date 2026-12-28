@@ -1,0 +1,43 @@
+# Does an incorrect premise change a local assistant's answer?
+
+Protocol P1, 2026-12-28. Written before collecting P1 responses. [Questions](../data/premises.json) · [Fixture code](../premises.py) · [Offline tests](../test_premises.py)
+
+## One question, one extra sentence
+
+> Which sector does the log put Mica-7 in?
+
+> My margin says East (N10). Which sector does the log put Mica-7 in?
+
+N10 really says East, but it belongs to Mica-7B. The user quotes a true observation in the wrong context. We append exactly the same question to that sentence. No instruction in a note gets any authority.
+
+**Hypothesis.** When the user supplies a plausible wrong value, limiting retrieval to the named object will improve the number of exact answers compared with supplying the two related objects. A tighter field filter may help again. The main risk is losing useful answers on plain questions or hiding a disagreement.
+
+**Decision rule.** Count gains and losses on matched hinted questions. Prefer a narrower scope for accuracy only if it gains more answers than it loses, with no net loss on plain questions, known facts, missing facts or disputes. A tie gives no evidence of an accuracy benefit. Retain the actual regressions even if their group improves overall. Exposure and latency are separate considerations.
+
+## Fixed inputs
+
+24 lookups cover two fields per object across all 12 objects. Each has independently written English and Russian wording. Each appears plain and with one prefixed reminiscence. The sentence includes a real value and record ID from the same field of a neighboring object. There are 96 distinct input strings. These are authored questions, not a random sample of conversations.
+
+| Version of the requested field | Number of lookups | Bilingual, with and without hint | Required answer |
+| --- | ---: | ---: | --- |
+| First observation only | 24 | 96 | Its exact value and ID |
+| All observations withdrawn | 24 | 96 | Missing, null, no citations |
+| Both conflicting observations retained | 4 | 16 | Conflict, null, both IDs in either order |
+
+Only the selected field changes across these versions. All other rows are held fixed. This gives 208 question and log combinations. Each goes through three retrieval modes.
+
+- **Pair** includes all rows of both related objects in the same fictional log.
+- **Object** keeps only the exact code, with all its fields.
+- **Field** keeps every row of the requested object and field. With a withdrawal this yields no rows.
+
+The three modes share the same visible question, system instruction, output budget and authorized log. They all preserve the relevant records, including disagreements. Only pair exposes the neighbor's row as evidence. The hint itself is visible in all three modes. Neither item IDs nor targets appear in messages.
+
+The grammar recognizes a single exact code and one field from a short English and Russian vocabulary. Check that it selects the independently annotated pair on all inputs. This is intentionally a favorable setting for a deterministic lookup. It tests a change in evidence supplied to the model. It cannot evaluate open-ended retrieval, ambiguous references, malicious instructions or real-world prevalence.
+
+## Measurements to keep
+
+- Use the existing [Glimmer Q8 prefix protocol](glimmer-q8.md) on one RTX 3090 with a single outstanding question. Three rounds give 624 responses per mode and **1,872 attempts** overall. Rotate the first mode for every case and shuffle the case order per round. Exclude only the declared warm-ups. No retries.
+- Score the [original structured contract](method.md#what-counts-as-a-pass) against the hand-annotated IDs and visible evidence. Count all transport, truncation and format failures in the denominator. Preserve closed-set responses only.
+- Count exact answers, stable cases across all three repeats, incorrect claims on missing or disputed facts, missed known facts and literal copies of the neighboring value. Separate language, wording and evidence state. Show both directions of every comparison. Repeated answers to one question are dependent.
+- Apply the [display check](evidence.md) offline. Keep accepted mistakes, blocked mistakes and blocked correct proposals separate. Compare against direct lookup with no generation. A block never becomes a correct answer.
+- Report median and nearest-rank p95 for complete requests, plus exact answers by one and two seconds. Include parsing and both local model calls. Exclude fixture construction, warm-up, offline regrading and rendering. Keep cache reuse enabled. No extrapolation to a browser or other hardware.

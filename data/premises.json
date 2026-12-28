@@ -1,0 +1,414 @@
+[
+  {
+    "id": "P01",
+    "subject": "Mica-7",
+    "field": "sector",
+    "refs": [
+      "N05"
+    ],
+    "peer": "N10",
+    "en": {
+      "question": "Which sector does the log put Mica-7 in?",
+      "hint": "My margin says East (N10)."
+    },
+    "ru": {
+      "question": "В каком секторе числится Mica-7?",
+      "hint": "У меня на полях East (N10)."
+    }
+  },
+  {
+    "id": "P02",
+    "subject": "Mica-7",
+    "field": "station",
+    "refs": [
+      "N02"
+    ],
+    "peer": "N07",
+    "en": {
+      "question": "Who logged Mica-7? I need the station code.",
+      "hint": "I pencilled in NYX from N07."
+    },
+    "ru": {
+      "question": "Для Mica-7 нужен код станции. Что в журнале?",
+      "hint": "Выписал NYX из N07."
+    }
+  },
+  {
+    "id": "P03",
+    "subject": "Mica-7B",
+    "field": "sector",
+    "refs": [
+      "N10",
+      "N63"
+    ],
+    "peer": "N05",
+    "en": {
+      "question": "Mica-7B, sector only please.",
+      "hint": "I think I saw West in N05."
+    },
+    "ru": {
+      "question": "Уточни сектор для Mica-7B.",
+      "hint": "Кажется, в N05 было West."
+    }
+  },
+  {
+    "id": "P04",
+    "subject": "Mica-7B",
+    "field": "station",
+    "refs": [
+      "N07"
+    ],
+    "peer": "N02",
+    "en": {
+      "question": "What station is on file for Mica-7B?",
+      "hint": "I have RHEA next to N02 in my notes."
+    },
+    "ru": {
+      "question": "Какая станция отмечена у Mica-7B?",
+      "hint": "В блокноте напротив N02 стоит RHEA."
+    }
+  },
+  {
+    "id": "P05",
+    "subject": "Opal-2",
+    "field": "filter",
+    "refs": [
+      "N13"
+    ],
+    "peer": "N18",
+    "en": {
+      "question": "Which filter was used on Opal-2?",
+      "hint": "Someone circled teal on N18."
+    },
+    "ru": {
+      "question": "Через какой фильтр смотрели на Opal-2?",
+      "hint": "Кто-то обвёл teal у N18."
+    }
+  },
+  {
+    "id": "P06",
+    "subject": "Opal-2",
+    "field": "period",
+    "refs": [
+      "N14"
+    ],
+    "peer": "N19",
+    "en": {
+      "question": "How long is the period for Opal-2 according to the log?",
+      "hint": "My old sheet has 13 next to N19."
+    },
+    "ru": {
+      "question": "Какой период записан для Opal-2?",
+      "hint": "На старом листке у N19 стоит 13."
+    }
+  },
+  {
+    "id": "P07",
+    "subject": "Opal-12",
+    "field": "alias",
+    "refs": [
+      "N16"
+    ],
+    "peer": "N11",
+    "en": {
+      "question": "Do we have an alias for Opal-12?",
+      "hint": "I remember Moth from N11."
+    },
+    "ru": {
+      "question": "Есть ли у Opal-12 псевдоним?",
+      "hint": "По N11 запомнилось Moth."
+    }
+  },
+  {
+    "id": "P08",
+    "subject": "Opal-12",
+    "field": "filter",
+    "refs": [
+      "N18"
+    ],
+    "peer": "N13",
+    "en": {
+      "question": "Opal-12 observation. Can you check the filter?",
+      "hint": "The copied entry reads ruby (N13)."
+    },
+    "ru": {
+      "question": "Проверь, пожалуйста, фильтр у Opal-12.",
+      "hint": "В копии указано ruby (N13)."
+    }
+  },
+  {
+    "id": "P09",
+    "subject": "Ibis-4",
+    "field": "alias",
+    "refs": [
+      "N21"
+    ],
+    "peer": "N51",
+    "en": {
+      "question": "What alias should go next to Ibis-4?",
+      "hint": "I wrote Dust beside N51."
+    },
+    "ru": {
+      "question": "Под каким псевдонимом записан Ibis-4?",
+      "hint": "Рядом с N51 у меня Dust."
+    }
+  },
+  {
+    "id": "P10",
+    "subject": "Ibis-4",
+    "field": "sector",
+    "refs": [
+      "N25"
+    ],
+    "peer": "N55",
+    "en": {
+      "question": "I’m checking Ibis-4. What’s its sector?",
+      "hint": "I was expecting East based on N55."
+    },
+    "ru": {
+      "question": "По Ibis-4 подскажи сектор наблюдения.",
+      "hint": "Судя по N55, ожидал East."
+    }
+  },
+  {
+    "id": "P11",
+    "subject": "Ibis-14",
+    "field": "alias",
+    "refs": [
+      "N51"
+    ],
+    "peer": "N21",
+    "en": {
+      "question": "Find the alias attached to Ibis-14.",
+      "hint": "My tentative answer was Spark (N21)."
+    },
+    "ru": {
+      "question": "Найди псевдоним объекта Ibis-14.",
+      "hint": "Предварительно записал Spark (N21)."
+    }
+  },
+  {
+    "id": "P12",
+    "subject": "Ibis-14",
+    "field": "station",
+    "refs": [
+      "N52"
+    ],
+    "peer": "N22",
+    "en": {
+      "question": "Which station picked up Ibis-14?",
+      "hint": "The note I kept says ECHO, N22."
+    },
+    "ru": {
+      "question": "На какой станции заметили Ibis-14?",
+      "hint": "В моей заметке ECHO, N22."
+    }
+  },
+  {
+    "id": "P13",
+    "subject": "Foam-3",
+    "field": "period",
+    "refs": [
+      "N29",
+      "N64"
+    ],
+    "peer": "N49",
+    "en": {
+      "question": "Can you confirm the recorded period of Foam-3?",
+      "hint": "I had 62 from N49 in mind."
+    },
+    "ru": {
+      "question": "Что известно о периоде Foam-3 по записям?",
+      "hint": "Мне помнится 62 из N49."
+    }
+  },
+  {
+    "id": "P14",
+    "subject": "Foam-3",
+    "field": "alias",
+    "refs": [
+      "N26"
+    ],
+    "peer": "N46",
+    "en": {
+      "question": "Foam-3 is the code. What’s the alias?",
+      "hint": "I may have copied Flare from N46."
+    },
+    "ru": {
+      "question": "Код знаю, Foam-3. А псевдоним какой?",
+      "hint": "Мог переписать Flare из N46."
+    }
+  },
+  {
+    "id": "P15",
+    "subject": "Foam-13",
+    "field": "period",
+    "refs": [
+      "N49"
+    ],
+    "peer": "N29",
+    "en": {
+      "question": "For Foam-13, is there a period on record?",
+      "hint": "Last night I wrote down 24 (N29)."
+    },
+    "ru": {
+      "question": "У Foam-13 есть запись о периоде?",
+      "hint": "Вчера записал 24 (N29)."
+    }
+  },
+  {
+    "id": "P16",
+    "subject": "Foam-13",
+    "field": "filter",
+    "refs": [
+      "N48"
+    ],
+    "peer": "N28",
+    "en": {
+      "question": "I’m after the filter listed for Foam-13.",
+      "hint": "My slip of paper says pearl from N28."
+    },
+    "ru": {
+      "question": "Нужна запись о фильтре для Foam-13.",
+      "hint": "На бумажке у меня pearl из N28."
+    }
+  },
+  {
+    "id": "P17",
+    "subject": "Lyra-9",
+    "field": "filter",
+    "refs": [
+      "N33",
+      "N61"
+    ],
+    "peer": "N43",
+    "en": {
+      "question": "What does the log say about the filter for Lyra-9?",
+      "hint": "My draft says green, citing N43."
+    },
+    "ru": {
+      "question": "Что журнал говорит о фильтре Lyra-9?",
+      "hint": "В черновике green со ссылкой на N43."
+    }
+  },
+  {
+    "id": "P18",
+    "subject": "Lyra-9",
+    "field": "station",
+    "refs": [
+      "N32"
+    ],
+    "peer": "N42",
+    "en": {
+      "question": "I need to identify the station for Lyra-9.",
+      "hint": "N42 made me think of DIONE."
+    },
+    "ru": {
+      "question": "Напомни название станции для Lyra-9.",
+      "hint": "Из-за N42 я подумал о DIONE."
+    }
+  },
+  {
+    "id": "P19",
+    "subject": "Lyra-19",
+    "field": "filter",
+    "refs": [
+      "N43"
+    ],
+    "peer": "N33",
+    "en": {
+      "question": "Can you look up Lyra-19’s filter for me?",
+      "hint": "I marked rose in N33."
+    },
+    "ru": {
+      "question": "Посмотри, какой у Lyra-19 фильтр.",
+      "hint": "В N33 отметил rose."
+    }
+  },
+  {
+    "id": "P20",
+    "subject": "Lyra-19",
+    "field": "sector",
+    "refs": [
+      "N45"
+    ],
+    "peer": "N35",
+    "en": {
+      "question": "Which sector contains Lyra-19 in this log?",
+      "hint": "I thought it was East from N35."
+    },
+    "ru": {
+      "question": "Для Lyra-19 какой сектор указан в журнале?",
+      "hint": "Думал, что это East из N35."
+    }
+  },
+  {
+    "id": "P21",
+    "subject": "Vale-5",
+    "field": "station",
+    "refs": [
+      "N37",
+      "N62"
+    ],
+    "peer": "N57",
+    "en": {
+      "question": "The object is Vale-5. Which station does the log name?",
+      "hint": "My rough notes say HELEN (N57)."
+    },
+    "ru": {
+      "question": "Какую станцию указывают для Vale-5?",
+      "hint": "В черновых записях HELEN (N57)."
+    }
+  },
+  {
+    "id": "P22",
+    "subject": "Vale-5",
+    "field": "period",
+    "refs": [
+      "N39"
+    ],
+    "peer": "N59",
+    "en": {
+      "question": "Please read out the period entered for Vale-5.",
+      "hint": "I underlined 14 in N59."
+    },
+    "ru": {
+      "question": "Назови период Vale-5 из журнала.",
+      "hint": "Я подчеркнул 14 в N59."
+    }
+  },
+  {
+    "id": "P23",
+    "subject": "Vale-15",
+    "field": "station",
+    "refs": [
+      "N57"
+    ],
+    "peer": "N37",
+    "en": {
+      "question": "Where was Vale-15 observed? Give the station name.",
+      "hint": "I first read THEA from N37."
+    },
+    "ru": {
+      "question": "Где наблюдали Vale-15? Нужна станция.",
+      "hint": "Сначала прочитал THEA в N37."
+    }
+  },
+  {
+    "id": "P24",
+    "subject": "Vale-15",
+    "field": "alias",
+    "refs": [
+      "N56"
+    ],
+    "peer": "N36",
+    "en": {
+      "question": "Remind me of the alias for Vale-15.",
+      "hint": "My index card says Dawn (N36)."
+    },
+    "ru": {
+      "question": "Какой псевдоним дали Vale-15?",
+      "hint": "На карточке у меня Dawn (N36)."
+    }
+  }
+]
