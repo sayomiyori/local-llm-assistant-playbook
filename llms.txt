@@ -1,10 +1,12 @@
-# Local LLM Assistant Playbook
+# Local LLM Assistant Playbook · RAG evals on one GPU
 
-> Build and evaluate an evidence-backed local AI assistant on one NVIDIA RTX 3090. Reproducible English and Russian experiments with Qwen4, Muse Glimmer and Qwen3.
+> Compare Qwen4, Muse Glimmer and Qwen3 on one RTX 3090. The Python benchmark checks answers, source IDs and p95 latency with full context or exact-key retrieval over 64 fictional astronomy records. Replay the English and Russian results offline without a GPU.
 
 ## Start here
 
-- [Read the comparison](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/README.md)
+- [Qwen4 vs Glimmer vs Qwen3](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/README.md#qwen4-vs-glimmer-vs-qwen3)
+- [How to test RAG citation accuracy](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/faq.md#how-do-i-test-rag-citation-accuracy)
+- [Replay six answers citing a record for the wrong object](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/faq.md#how-can-i-inspect-one-failure-without-downloading-a-model)
 - [Russian overview](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/README.ru.md)
 - [Hardware, weights and launch settings](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/setup.md)
 - [Choosing an assistant, RAG and fine-tuning](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/faq.md)
