@@ -6,6 +6,7 @@ from pathlib import Path
 
 import absence
 import premises
+from tools import score_premises
 from tools.inspect_case import inspect_case
 
 ROOT = Path(__file__).resolve().parent
@@ -48,6 +49,40 @@ class DocumentationTests(unittest.TestCase):
                 proposals = [line for line in report.splitlines() if line.endswith("not_supplied")]
                 self.assertEqual(len(proposals), 6)
                 self.assertTrue(all("known 29 [N04]" in line for line in proposals))
+
+    def test_bilingual_table_pairs_exact_outcomes_across_all_three_rounds(self):
+        article = (ROOT / "docs" / "premises.md").read_text(encoding="utf-8")
+        summary = json.loads((ROOT / "results" / "premises" / "summary.json").read_bytes())
+        rows = list(score_premises.grade(score_premises.read(score_premises.TRACE)))
+        names = {"pair": "Both objects", "object": "Requested object", "field": "Requested field"}
+        for mode, name in names.items():
+            paired: dict[tuple[str, str, str], dict[str, list[bool]]] = {}
+            for row in rows:
+                if row["mode"] == mode:
+                    case = row["case"]
+                    identity = (case.item, case.view, case.wording)
+                    paired.setdefault(identity, {}).setdefault(case.lang, []).append(row["correct"])
+            self.assertEqual(len(paired), 104)
+            counts = dict.fromkeys(("both", "lost", "gained", "neither"), 0)
+            for answers in paired.values():
+                self.assertEqual(set(answers), {"en", "ru"})
+                for outcomes in answers.values():
+                    self.assertEqual(len(outcomes), 3)
+                    self.assertEqual(len(set(outcomes)), 1)
+                en, ru = answers["en"][0], answers["ru"][0]
+                counts["both" if en and ru else "lost" if en else "gained" if ru else "neither"] += 1
+            by_round = summary["modes"][mode]["en_to_ru"]
+            self.assertEqual({key: value * 3 for key, value in counts.items()}, by_round)
+            values = [*counts.values(), counts["lost"] + counts["gained"]]
+            self.assertIn(f"| {name} | " + " | ".join(map(str, values)) + " |", article)
+        for lang, verdict in (("en", "pass"), ("ru", "other_object")):
+            key = f"P14.{lang}.hint.withdrawn"
+            shown = inspect_case(key).splitlines()
+            self.assertIn("> " + shown[1] + "\n", article)
+            records = [line for line in shown if line.strip().startswith("pair ")]
+            self.assertEqual(len(records), 3)
+            self.assertTrue(all(line.endswith(verdict) for line in records))
+            self.assertIn(f"tools/inspect_case.py {key}", article)
 
     def test_links_and_plain_heading_fragments(self):
         for doc in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), ROOT / "llms.txt"]:

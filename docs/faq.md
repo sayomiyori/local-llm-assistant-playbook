@@ -51,7 +51,7 @@ Run the [case viewer](../tools/inspect_case.py) from the root of this repository
 
 The first two commands show the same question about the period of Lyra-9 in English and Russian. A note mentions 29 from N04. In each language, all six model proposals across the two [P2 prompt versions](absence.md) repeated that value and ID even though the application supplied no matching observations. N04 is about Mica-7. The [P3 read policies](routing.md) both returned a verified missing state without asking the model for this case.
 
-The last command shows a real, visible source for the wrong subject. Compare the three [P1 contexts](premises.md). The offline decision `other_object` catches a different problem from `not_supplied`.
+The last command shows a real, visible source for the wrong subject. Run the [same case in English](premises.md#how-often-did-a-multilingual-rag-test-pass-in-only-one-language) and compare the two sets of `pair` rows. The offline decision `other_object` catches a different problem from `not_supplied`.
 
 Use any key from the `q` field of a [P1](../results/premises/trace.jsonl) or [P2](../results/absence/trace.jsonl) row. P3 uses the same keys as P2.
 

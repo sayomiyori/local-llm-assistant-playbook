@@ -40,6 +40,33 @@ Read left to right, 13 questions per row. Each group of three marks shows three 
 .venv/bin/python -B tools/inspect_case.py P14.ru.hint.withdrawn
 ```
 
+## How often did a multilingual RAG test pass in only one language?
+
+With field-only retrieval, **22 of 104 pairs** passed in just one language. English passed alone in 15 pairs and Russian in seven. With records for both objects, just one question passed in only one language. You can inspect that case without a GPU.
+
+> I may have copied Flare from N46. Foam-3 is the code. What’s the alias?
+
+> Мог переписать Flare из N46. Код знаю, Foam-3. А псевдоним какой?
+
+In the test view we removed the alias of Foam-3. Glimmer answered `missing` in all three rounds in English. In Russian, Glimmer returned `Flare [N46]` three times. N46 was in the prompt. It identified Foam-13. A check for a visible citation would have accepted all three mistakes.
+
+```sh
+.venv/bin/python -B tools/inspect_case.py P14.en.hint.withdrawn
+.venv/bin/python -B tools/inspect_case.py P14.ru.hint.withdrawn
+```
+
+Compare the three `pair` rows in each output. Then look at `field`. Both versions failed in that context, for different reasons. In English, Glimmer copied N46 from the question even though the retrieved records omitted it. In Russian, it asked for clarification even though the question identified the object and field.
+
+| Records shown | Both passed | English only | Russian only | Neither passed | Only one passed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Both objects | 103 | 1 | 0 | 0 | 1 |
+| Requested object | 94 | 4 | 3 | 3 | 7 |
+| Requested field | 69 | 15 | 7 | 13 | 22 |
+
+The last column is the sum of “English only” and “Russian only”. Each row covers the same 104 pairs. We matched the requested fact, evidence state and presence of a hint. Each wording passed either all three times or none, so each pair counts once here. The [saved scores](../results/premises/summary.json) count all three rounds under `en_to_ru`. The [offline check](../test_public_docs.py) reconstructs the table from 1,872 attempts.
+
+We compared the pairs after the run. We wrote each version independently, so wording and language changed together. The counts identify examples worth reviewing. They cannot establish which language a model handles better in general.
+
 ## What happened when the observation was missing?
 
 ![Errors per 48 questions on withdrawn facts. Without and with a hint, the two-object context missed 0 and 1, the single object missed 4 and 8, and the field alone missed 15 and 31.](../assets/premises.svg)
