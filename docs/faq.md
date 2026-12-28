@@ -20,6 +20,25 @@ A shorter prompt changes the amount of work and the prefix available to reuse. T
 
 Keep validated facts outside the model. Ask it to select a value with the record IDs it used. On the application side, check whether those records match the requested object, attribute, value, revision and permissions. If two active sources disagree, preserve the disagreement. If the object is missing, ask for a name. If the object is identified and the field is absent, mark it unknown. See the [grounding checklist](safety.md).
 
+## How can I inspect one failure without downloading a model?
+
+Run the [case viewer](../tools/inspect_case.py) from the root of this repository. It validates the saved rows and prints each repetition, the citation and the display decision.
+
+```sh
+.venv/bin/python -B tools/inspect_case.py N34.en.hint.withdrawn
+.venv/bin/python -B tools/inspect_case.py P14.ru.hint.withdrawn
+```
+
+The first question asks for the period of Lyra-9. A note mentions 29 from N04. All six model proposals across the two [P2 prompt versions](absence.md) repeated that value and ID even though the application supplied no matching observations. N04 is about Mica-7. The [P3 read policies](routing.md) both returned a verified missing state without asking the model for this case.
+
+The second example has a real, visible source for the wrong subject. Compare the three [P1 contexts](premises.md). The offline decision `other_object` catches a different problem from `not_supplied`.
+
+Use any key from the `q` field of a [P1](../results/premises/trace.jsonl) or [P2](../results/absence/trace.jsonl) row. P3 uses the same keys as P2.
+
+## Can I treat zero search hits as a missing fact?
+
+Only a complete lookup for an identified, authorized selection can establish absence within that source. An incomplete index, an unavailable source and a denied request need a different outcome. [The in-memory example](../scopes.py) invalidates pending answers on a failed refresh or revoked grant. Its direct path requires an exact object and field. Free-form questions can still require clarification.
+
 ## Is valid JSON enough?
 
 No. In the prefix experiment, all 384 replies were bare JSON. Nine selected the wrong state on Q16. The two cited IDs actually existed. Both described a different object from the one requested. A parser can catch malformed JSON. A domain check has to catch a valid reference to the wrong entity. [Q16 and its target](../data/questions.json) · [Measured trace](../results/glimmer-fast.jsonl)
