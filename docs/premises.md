@@ -108,3 +108,9 @@ In each paired comparison, `gained` means only the second condition was correct.
 One NVIDIA GeForce RTX 3090, driver 580.196.07, Linux, CPython 3.12.3. Muse-Glimmer-1.5-30B UD-IQ4_XS, Q8_0 DFlash2, maximum 15 draft tokens, Q8_0 keys and values, unified cache, three server slots and a configured context of 24,576. The model client used temperature zero, the JSON prefix and a 160-token generation limit. Server reasoning was off. The endpoint reported an unknown build revision. The exact upstream commit and weight file hashes remain unverified.
 
 The client loaded the frozen files from an in-memory archive on the inference host. It streamed only the closed-set measurements back after timing each local call. The archive loader changes how the fixture files are read, outside the measurement. Other traffic and cache history were uncontrolled. Use `.venv/bin/python -B tools/score_premises.py` to regrade the published rows offline.
+
+### Check the exact input sequence
+
+[The run manifest](../results/premises/run.json) records the source commit used for collection and the original source and trace hashes. After the run, we reconstructed a fingerprint from the frozen files. It covers the ordered case keys, modes, rounds, client messages and supplied IDs before the server renders them. It excludes warm-ups and cannot establish what ran inside the server.
+
+Run `.venv/bin/python -B tools/protocol.py` to compare the current reconstruction with that fingerprint. The [summary](../results/premises/summary.json) also identifies the code used for offline regrading, which can evolve separately from collection.

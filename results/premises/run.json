@@ -1,0 +1,18 @@
+{
+  "experiment": "P1",
+  "date_utc": "2026-12-28",
+  "source_commit": "4ce4e0297b76bc43ddd63910e0b860507b87d02e",
+  "schedule": {
+    "attempts": 1872,
+    "requests_sha256": "47ffef63197ceafd24f11002934a437de2f293b002255185316c196c0abc5503"
+  },
+  "sha256": {
+    "data/atlas.json": "e8b594afdfe49d375500bd553a83842e5a81ad1fa75408912671b23af0a16ad6",
+    "data/premises.json": "d66c630a2a96b4d7316e6012009bfd3fb97f14ab23db572fddd3c396d22125fe",
+    "atlas.py": "8ed7efe8932ca907629cbeb4660ca3e407f33859fc3e8cfa0c2671870c2297f3",
+    "evidence.py": "a8649c89d8d0c378a9c869210a221a5495b41be44730451194cb845c0159bf66",
+    "premises.py": "e7b8b881646966c85122abdc08ed7adbd67124452d1c2a03de5a72473d9e47f0",
+    "tools/score_premises.py": "38536c06258a3407bf927db1bfd8b6d4f15167ca9127720e46e9459ac69f87a3",
+    "trace": "f0042d09f35daa77848a45d38455f249d0fa41467bd6130d9f36ffcf33d38d74"
+  }
+}
