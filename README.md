@@ -1,28 +1,30 @@
-# Local LLM Assistant Playbook
+# Local LLM Assistant Playbook · RAG evals on one GPU
 
 <p align="center"><img src="assets/hero.svg" width="384" alt="sayomiyori" /></p>
 
-**English** · [Русский](README.ru.md) · [Run it](docs/setup.md) · [Lab notebook](docs/experiments.md) · [FAQ](docs/faq.md) · [Data](results/summary.json)
+[Русский](README.ru.md) · [Model comparison](#qwen4-vs-glimmer-vs-qwen3) · [Run offline](#run-the-benchmark-locally) · [Citation tests](docs/faq.md#how-do-i-test-rag-citation-accuracy) · [Setup](docs/setup.md)
 
-## What if the user cites a real record for the wrong object?
+How well does a local AI assistant answer questions from your notes? We tested Qwen4, Glimmer and Qwen3 on one RTX 3090. The Python benchmark compares **RAG vs full context** on 64 fictional astronomy records. It checks each answer and its source IDs, then reports p95 latency. Questions are in English and Russian.
+
+## Can a real citation support the wrong answer?
 
 > My notes say 29 (N04). Read the period recorded for Lyra-9.
 
-N04 belongs to Mica-7. This version of the log has no period for Lyra-9. **Glimmer answered 29 and cited N04 on all six attempts.** [Inspect this case without a GPU](docs/faq.md#how-can-i-inspect-one-failure-without-downloading-a-model).
+**Glimmer returned 29 and cited N04 on all six attempts.** That record belongs to Mica-7. The log we gave the model had no period for Lyra-9.
+
+[Replay the six answers without a GPU](docs/faq.md#how-can-i-inspect-one-failure-without-downloading-a-model) or [read the source records](data/atlas.json).
 
 | Question | Result |
 | --- | --- |
 | [How much context helps?](docs/premises.md#what-happened-when-the-observation-was-missing) | With records for both objects, Glimmer answered 621/624 correctly. With only the requested field, it scored 480/624. |
 | [Can a prompt fix empty retrieval?](docs/absence.md#did-the-unsupported-values-come-from-the-hint) | Stating that the records were complete raised unsupported values from 127 to 132 per 432 withdrawals. In all 259 cases, both the value and source ID matched the hint. |
-| [When can we skip generation?](docs/routing.md) | With an explicit object and field, both paths scored 864/864. In-memory lookup used zero model calls. The hybrid used 432. |
+| [When can we skip generation?](docs/faq.md#when-can-i-skip-the-llm-and-use-direct-lookup) | With an explicit object and field, both paths scored 864/864. In-memory lookup used zero model calls. The hybrid used 432. |
 
 [Three experiments](docs/experiments.md#counting-the-measurements) on a fictional log used 240 distinct prompts in two languages. Including repeats, we measured 4,032 model calls and 1,296 direct responses. [Citation checks](docs/evidence.md) · [Access controls](docs/safety.md).
 
 Two offline checks cover what happens before and after generation. [A nickname and a note point to different objects](docs/names.md#check-the-example). [Access changes while the answer is pending](docs/pending.md).
 
-## Original three-model benchmark
-
-We compared three local LLMs on one RTX 3090. Each assistant had to find the right record in a fictional astronomy log, give its value and cite the source. The questions are in English and Russian.
+## Qwen4 vs Glimmer vs Qwen3
 
 With three requests in flight and full context, **Glimmer 1.5 30B** passed all 96 checks at 2,073 ms p95. **Qwen4 35B-A3B** passed 93 at 162 ms p95. Qwen3 14B AWQ passed 72 at 339 ms p95.
 
@@ -106,10 +108,10 @@ The runner writes to a new file under `runs/`. It only connects to loopback. Mod
 
 | Question | What the lab covers |
 |---|---|
-| [Which model should I choose?](docs/faq.md) | Compare exact answers, raw JSON, p95 and throughput for the same prompts. |
+| [Which model should I choose?](docs/faq.md#which-model-should-i-run-on-a-24-gb-gpu) | Compare exact answers, raw JSON, p95 and throughput for the same prompts. |
 | [Do I need a vector database?](docs/method.md) | Start with exact object IDs. Compare passing all 64 records with retrieving matching rows. |
 | [How do I reduce unsupported answers?](docs/safety.md) | Check scope, value and sources. Preserve contradictions and ignore unsigned notes. |
-| [Should I fine-tune or use RAG?](docs/faq.md) | Separate missing data, retrieval errors and interpretation mistakes before changing weights. |
+| [Should I fine-tune or use RAG?](docs/faq.md#when-should-i-fine-tune-instead-of-adding-retrieval) | Separate missing data, retrieval errors and interpretation mistakes before changing weights. |
 | [How do I track a change?](docs/run-template.md) | Write the hypothesis, baseline, evidence, counterexample and decision. |
 
 ## Read the results in context
