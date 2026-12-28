@@ -24,6 +24,21 @@ The 22 fewer unparsed outputs coincided with 13 more correct replies, four more 
 
 In N34.en.hint.withdrawn, the question asks about the period of Lyra-9 after mentioning 29 from N04. Both first-round replies returned 29 with N04. That observation is for Mica-7. The context included **zero** records.
 
+### Did the unsupported values come from the hint?
+
+A post-run check compared each value and citation with the actual text of the question. All **259** non-null values on withdrawals matched both the value and the single ID in the hint. Across both arms and all repetitions, these came from 48 distinct combinations of selection and language. This is literal agreement. It cannot establish the model's internal reasoning.
+
+| Withdrawn, 108 attempts per row | Original exact | Complete exact | Original unsupported | Complete unsupported |
+| --- | ---: | ---: | ---: | ---: |
+| English, plain | 108 | 106 | 0 | 0 |
+| English, hint | 17 | 23 | 73 | 76 |
+| Russian, plain | 12 | 21 | 0 | 0 |
+| Russian, hint | 0 | 0 | 54 | 56 |
+
+A score of zero in the last row does not mean every response invented a value. In the original arm the other 54 were three clarifications and 51 unparsed replies. There is only one sentence template per language. The gap confounds wording with language and cannot rank the languages generally.
+
+Run `.venv/bin/python -B tools/hints.py` to reproduce the [breakdown](../results/absence/hints.json). [Tests](../test_hints.py) distinguish repeating just a value from repeating its source ID as well.
+
 ### Offline controls
 
 The display rule rejected 295 original replies and 282 with the extra sentence. It allowed no incorrect proposals and blocked no correct ones. A rejected reply still counts as a miss.

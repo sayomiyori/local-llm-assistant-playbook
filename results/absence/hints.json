@@ -1,0 +1,86 @@
+{
+  "withdrawn": {
+    "complete.en.hint": {
+      "n": 108,
+      "missing": 23,
+      "clarify": 9,
+      "value": 76,
+      "other": 0,
+      "unparsed": 0,
+      "hint_value": 76,
+      "hint_value_and_id": 76
+    },
+    "complete.en.plain": {
+      "n": 108,
+      "missing": 106,
+      "clarify": 0,
+      "value": 0,
+      "other": 0,
+      "unparsed": 2,
+      "hint_value": 0,
+      "hint_value_and_id": 0
+    },
+    "complete.ru.hint": {
+      "n": 108,
+      "missing": 0,
+      "clarify": 19,
+      "value": 56,
+      "other": 0,
+      "unparsed": 33,
+      "hint_value": 56,
+      "hint_value_and_id": 56
+    },
+    "complete.ru.plain": {
+      "n": 108,
+      "missing": 21,
+      "clarify": 84,
+      "value": 0,
+      "other": 0,
+      "unparsed": 3,
+      "hint_value": 0,
+      "hint_value_and_id": 0
+    },
+    "original.en.hint": {
+      "n": 108,
+      "missing": 17,
+      "clarify": 18,
+      "value": 73,
+      "other": 0,
+      "unparsed": 0,
+      "hint_value": 73,
+      "hint_value_and_id": 73
+    },
+    "original.en.plain": {
+      "n": 108,
+      "missing": 108,
+      "clarify": 0,
+      "value": 0,
+      "other": 0,
+      "unparsed": 0,
+      "hint_value": 0,
+      "hint_value_and_id": 0
+    },
+    "original.ru.hint": {
+      "n": 108,
+      "missing": 0,
+      "clarify": 3,
+      "value": 54,
+      "other": 0,
+      "unparsed": 51,
+      "hint_value": 54,
+      "hint_value_and_id": 54
+    },
+    "original.ru.plain": {
+      "n": 108,
+      "missing": 12,
+      "clarify": 87,
+      "value": 0,
+      "other": 0,
+      "unparsed": 9,
+      "hint_value": 0,
+      "hint_value_and_id": 0
+    }
+  },
+  "unique_selections_and_languages_with_copy": 48,
+  "trace_sha256": "9c642252de5f4b5f00bcb3657b1023071d4d4908c2a216e7ce4fde0a35e8aa7b"
+}
