@@ -1,19 +1,19 @@
 """Replay the published revision experiment without model calls."""
 import argparse
-from collections import Counter
 import json
-from pathlib import Path
 import re
 import sys
+from collections import Counter
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-import atlas  # noqa: E402
-import evidence  # noqa: E402
-import ordinals  # noqa: E402
-import refresh  # noqa: E402
-from tools.verify import digest, require  # noqa: E402
+import atlas
+import evidence
+import ordinals
+import refresh
+from tools.verify import digest, require
 
 REPORT = refresh.RESULTS / "support.json"
 
@@ -43,8 +43,8 @@ def decisions(result, turns, notes):
 
 def analyze(rows):
     refresh.score(rows)
-    counts = {arm: {} for arm in refresh.ARMS}
-    reasons = {arm: Counter() for arm in refresh.ARMS}
+    counts: dict[str, dict[str, dict[str, int]]] = {arm: {} for arm in refresh.ARMS}
+    reasons: dict[str, Counter[str]] = {arm: Counter() for arm in refresh.ARMS}
     for row, (case, arm, _) in zip(rows, refresh.schedule(), strict=True):
         notes = refresh.records(case["pair"], case["edit"])
         result = row["output"]

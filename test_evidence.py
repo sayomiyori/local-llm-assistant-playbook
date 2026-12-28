@@ -9,11 +9,11 @@ import evidence as ev
 class EvidenceTests(unittest.TestCase):
     def setUp(self):
         self.rows = [r.copy() for r in atlas.NOTES]
-        self.valid = dict(state="known", answer="West", refs=["N05"])
+        self.valid = {"state": "known", "answer": "West", "refs": ["N05"]}
 
     def check(self, proposal, supplied=None, **changes):
-        args = dict(subject="Mica-7", field="sector", current=self.rows,
-                    supplied=self.rows if supplied is None else supplied)
+        args = {"subject": "Mica-7", "field": "sector", "current": self.rows,
+                    "supplied": self.rows if supplied is None else supplied}
         return ev.review(proposal, **{**args, **changes})
 
     def test_right_citation_wrong_question(self):
@@ -27,9 +27,9 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(self.check(self.valid, supplied=[]), "not_supplied")
 
     def test_current_snapshot_is_independent_of_shortlist(self):
-        args = dict(subject="Lyra-9", field="filter")
-        both = dict(state="conflict", answer=None, refs=["N33", "N61"])
-        one = dict(state="known", answer="rose", refs=["N33"])
+        args = {"subject": "Lyra-9", "field": "filter"}
+        both = {"state": "conflict", "answer": None, "refs": ["N33", "N61"]}
+        one = {"state": "known", "answer": "rose", "refs": ["N33"]}
         short = [r for r in self.rows if r["id"] != "N61"]
         self.assertEqual(self.check(both, **args), "pass")
         self.assertEqual(self.check(dict(both, refs=["N61", "N33"]), **args), "pass")
@@ -47,7 +47,7 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(self.check(self.valid), "answer")
         self.assertEqual(self.check(dict(self.valid, answer="South")), "pass")
         self.rows = [r for r in self.rows if r["id"] != "N05"]
-        missing = dict(state="missing", answer=None, refs=[])
+        missing: dict[str, object] = {"state": "missing", "answer": None, "refs": []}
         self.assertEqual(self.check(missing), "pass")
         self.assertEqual(self.check(self.valid), "not_supplied")
         self.assertEqual(self.check(dict(missing, answer="East")), "answer")

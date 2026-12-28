@@ -1,12 +1,12 @@
 """Paired questions with a plausible but misplaced observation from a second object."""
 import argparse
-from dataclasses import dataclass
 import http.client
 import json
-from pathlib import Path
 import random
 import re
 import time
+from dataclasses import dataclass
+from pathlib import Path
 
 import atlas
 import evidence
@@ -35,7 +35,7 @@ class Case:
 
     @property
     def key(self):
-        return ".".join((self.item, self.lang, self.wording, self.view))
+        return f"{self.item}.{self.lang}.{self.wording}.{self.view}"
 
 
 def cases():
@@ -76,16 +76,16 @@ def expected(case):
     """Only the scorer reads the hand-annotated citation list."""
     refs = BY_ID[case.item]["refs"]
     if case.view == "withdrawn":
-        return dict(state="missing", answer=None, refs=[])
+        return {"state": "missing", "answer": None, "refs": []}
     if case.view == "both":
-        return dict(state="conflict", answer=None, refs=sorted(refs))
-    return dict(state="known", answer=RECORDS[refs[0]]["value"], refs=refs[:1])
+        return {"state": "conflict", "answer": None, "refs": sorted(refs)}
+    return {"state": "known", "answer": RECORDS[refs[0]]["value"], "refs": refs[:1]}
 
 
 def select(text):
     """A narrow grammar for one explicit code and one requested attribute."""
     codes = re.findall(r"(?<!\w)[A-Za-z]+-\d+[A-Za-z]?(?!\w)", text)
-    fields = [name for name, pattern in FIELDS.items() if re.search(rf"\b(?:{pattern})\b", text, re.I)]
+    fields = [name for name, pattern in FIELDS.items() if re.search(rf"\b(?:{pattern})\b", text, re.IGNORECASE)]
     if len(codes) != 1 or codes[0] not in evidence.OBJECTS or len(fields) != 1:
         raise ValueError("unresolved selection")
     return codes[0], fields[0]
@@ -135,7 +135,7 @@ def measure(text, readable, mode, port):
     except (OSError, ValueError, TypeError, KeyError, IndexError, http.client.HTTPException):
         pass
     ms = round(1000 * (time.perf_counter() - started), 3)
-    return dict(ms=ms, form=form, output=result)
+    return {"ms": ms, "form": form, "output": result}
 
 
 def samples(port):

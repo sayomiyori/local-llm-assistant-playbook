@@ -1,15 +1,15 @@
 """After P1, distinguish unnecessary clarification from a claim with no supporting row."""
 import argparse
-from collections import Counter
 import json
-from pathlib import Path
 import sys
+from collections import Counter
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-import premises as p  # noqa: E402
-from tools import score_premises as score  # noqa: E402
-from tools.verify import require  # noqa: E402
+import premises as p
+from tools import score_premises as score
+from tools.verify import require
 
 REPORT = score.RESULTS / "errors.json"
 CATEGORIES = ("exact", "clarify", "claim", "other", "unparsed")

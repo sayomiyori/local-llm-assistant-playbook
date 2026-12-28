@@ -13,8 +13,8 @@ class ScopeTests(unittest.TestCase):
         self.room.publish("dusk", self.alternate)
         self.room.grant("A", "dawn", ["Mica-7", "Lyra-9"])
         self.room.grant("B", "dusk", ["Mica-7"])
-        self.read = dict(operation="read", subject="Mica-7", field="sector")
-        self.west = dict(state="known", answer="West", refs=["N05"])
+        self.read = {"operation": "read", "subject": "Mica-7", "field": "sector"}
+        self.west = {"state": "known", "answer": "West", "refs": ["N05"]}
         self.south = dict(self.west, answer="South")
 
     def test_colliding_ids_are_isolated_before_prompt_and_at_release(self):
@@ -32,9 +32,9 @@ class ScopeTests(unittest.TestCase):
         self.assertIsNone(self.room.finish("B", another, self.west))
 
     def test_untrusted_fields_cannot_grant_access(self):
-        for changes in (dict(book="dusk"), dict(reader="B"), dict(role="owner"),
-                        dict(operation="annotate"), dict(note="read"), dict(field=["alias"]),
-                        dict(subject="Mica-7B"), dict(field="unknown")):
+        for changes in ({"book": "dusk"}, {"reader": "B"}, {"role": "owner"},
+                        {"operation": "annotate"}, {"note": "read"}, {"field": ["alias"]},
+                        {"subject": "Mica-7B"}, {"field": "unknown"}):
             with self.assertRaises(PermissionError):
                 self.room.begin("A", dict(self.read, **changes))
         with self.assertRaises(PermissionError):
@@ -82,7 +82,7 @@ class ScopeTests(unittest.TestCase):
     def test_whole_object_grant_keeps_conflicts_visible(self):
         request = dict(self.read, subject="Lyra-9", field="filter")
         handle, rows = self.room.begin("A", request)
-        conflict = dict(state="conflict", answer=None, refs=["N33", "N61"])
+        conflict = {"state": "conflict", "answer": None, "refs": ["N33", "N61"]}
         self.assertEqual([r["id"] for r in rows if r["field"] == "filter"], conflict["refs"])
         reverse = dict(conflict, refs=["N61", "N33"])
         self.assertEqual(self.room.finish("A", handle, reverse), conflict)

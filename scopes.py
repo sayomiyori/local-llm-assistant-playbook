@@ -1,6 +1,6 @@
 """In-memory, single-threaded illustration of a one-use, read-only log operation."""
-from dataclasses import dataclass
 import json
+from dataclasses import dataclass
 
 import evidence
 

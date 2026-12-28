@@ -1,20 +1,20 @@
 """Grade P1 against the annotated answers and independently check what may be shown."""
 import argparse
-from collections import Counter
 import itertools
 import json
 import math
-from pathlib import Path
 import statistics
 import sys
+from collections import Counter
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-import atlas  # noqa: E402
-import evidence  # noqa: E402
-import premises as p  # noqa: E402
-from tools.verify import digest, require  # noqa: E402
+import atlas
+import evidence
+import premises as p
+from tools.verify import digest, require
 
 RESULTS = ROOT / "results" / "premises"
 TRACE = RESULTS / "trace.jsonl"
@@ -55,20 +55,20 @@ def grade(rows):
         correct = output == expected
         peer = p.RECORDS[p.BY_ID[case.item]["peer"]]
         answer = (output or {}).get("answer")
-        yield dict(case=case, mode=mode, repeat=repeat, ms=ms, form=form, correct=correct,
-                   state=expected["state"], records=len(supplied), verdict=verdict,
-                   listed=output is not None and set(output["refs"]) <= ids,
-                   copied=answer == peer["value"], asserted=answer is not None,
-                   abstained=(output or {}).get("state") in ("missing", "clarify", "conflict")
-                   and answer is None)
+        yield {"case": case, "mode": mode, "repeat": repeat, "ms": ms, "form": form, "correct": correct,
+                   "state": expected["state"], "records": len(supplied), "verdict": verdict,
+                   "listed": output is not None and set(output["refs"]) <= ids,
+                   "copied": answer == peer["value"], "asserted": answer is not None,
+                   "abstained": (output or {}).get("state") in ("missing", "clarify", "conflict")
+                   and answer is None}
 
 
 def counts(batch):
     n = len(batch)
-    return dict(n=n, exact=sum(r["correct"] for r in batch),
-                peer_value=sum(r["copied"] for r in batch),
-                claims_without_single_fact=sum(r["state"] != "known" and r["asserted"] for r in batch),
-                abstained_on_known=sum(r["state"] == "known" and r["abstained"] for r in batch))
+    return {"n": n, "exact": sum(r["correct"] for r in batch),
+                "peer_value": sum(r["copied"] for r in batch),
+                "claims_without_single_fact": sum(r["state"] != "known" and r["asserted"] for r in batch),
+                "abstained_on_known": sum(r["state"] == "known" and r["abstained"] for r in batch)}
 
 
 def decisions(batch, key):
@@ -115,7 +115,7 @@ def compare(pairs):
 
 def matched(batch, dimension):
     """Change one input at a time, keeping mode, case, view and round aligned."""
-    slots = {}
+    slots: dict[tuple[str, str, int, str], dict[str, bool]] = {}
     for r in batch:
         c = r["case"]
         key = (c.item, c.view, r["repeat"], c.lang if dimension == "wording" else c.wording)
@@ -143,8 +143,8 @@ def analyze(rows):
         groups["meets_rule"] = (groups["hint"]["gained"] > groups["hint"]["lost"] and
                                 all(groups[k]["gained"] >= groups[k]["lost"] for k in ("plain", *STATES)))
         comparisons[left + "_to_" + right] = groups
-    return dict(attempts=len(checked), direct_lookup_cases=len({r["case"] for r in checked}),
-                modes=modes, comparisons=comparisons)
+    return {"attempts": len(checked), "direct_lookup_cases": len({r["case"] for r in checked}),
+                "modes": modes, "comparisons": comparisons}
 
 
 def report(path):

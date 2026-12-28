@@ -19,12 +19,12 @@ class ReplayTests(unittest.TestCase):
         pair = ordinals.PAIRS[0]
         turns = ["Compare Mica-7 and Mica-7B.", "Read the sector of the first object."]
         notes = refresh.records(pair, "remove-A")
-        correct = dict(state="missing", answer=None, refs=[])
-        wrong = dict(state="conflict", answer=None, refs=["N10", "N63"])
+        correct: dict[str, object] = {"state": "missing", "answer": None, "refs": []}
+        wrong = {"state": "conflict", "answer": None, "refs": ["N10", "N63"]}
         self.assertEqual(replay.decisions(correct, turns, notes),
-                         ("pass", dict(listed=True, nonempty=False, supported=True)))
+                         ("pass", {"listed": True, "nonempty": False, "supported": True}))
         self.assertEqual(replay.decisions(wrong, turns, notes),
-                         ("other_object", dict(listed=True, nonempty=True, supported=False)))
+                         ("other_object", {"listed": True, "nonempty": True, "supported": False}))
         self.assertFalse(any(replay.decisions(None, turns, notes)[1].values()))
 
     def test_complete_replay_and_incomplete_input(self):
@@ -32,7 +32,7 @@ class ReplayTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             replay.analyze(rows[:-1])
         result = replay.analyze(rows)
-        for arm, policies in result["decisions"].items():
+        for policies in result["decisions"].values():
             for cells in policies.values():
                 self.assertEqual(sum(cells.values()), 720)
             self.assertEqual(policies["supported"]["blocked_right"], 0)

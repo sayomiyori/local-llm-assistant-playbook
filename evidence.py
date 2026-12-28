@@ -38,12 +38,12 @@ def _resolve(subject, field, by_id):
     matches = [r for r in by_id.values()
                if (r["object"], r["field"]) == (subject, field)]
     if not matches:
-        return dict(state="missing", answer=None, refs=[])
+        return {"state": "missing", "answer": None, "refs": []}
     if len(matches) == 1:
-        return dict(state="known", answer=matches[0]["value"], refs=[matches[0]["id"]])
+        return {"state": "known", "answer": matches[0]["value"], "refs": [matches[0]["id"]]}
     if len({r["value"] for r in matches}) == 1:
         raise ValueError("duplicate observations outside this contract")
-    return dict(state="conflict", answer=None, refs=sorted(r["id"] for r in matches))
+    return {"state": "conflict", "answer": None, "refs": sorted(r["id"] for r in matches)}
 
 
 def review(proposal, *, subject, field, current, supplied):

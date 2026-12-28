@@ -1,8 +1,8 @@
 """The hints cite real observations of the wrong object, in English and Russian."""
-from collections import Counter
 import json
 import re
 import unittest
+from collections import Counter
 from unittest.mock import patch
 
 import atlas
@@ -81,7 +81,7 @@ class RunTests(unittest.TestCase):
         plan = list(p.schedule())
         self.assertEqual(len(plan), 1872)
         self.assertEqual(len(set(plan)), len(plan))
-        first = Counter()
+        first: Counter[tuple[p.Case, str]] = Counter()
         for i in range(0, len(plan), 3):
             block = plan[i:i + 3]
             self.assertEqual({mode for _, mode, _ in block}, set(p.MODES))
@@ -92,7 +92,7 @@ class RunTests(unittest.TestCase):
 
     def test_lossy_recording_on_limit_invalid_text_and_failure(self):
         text = "Sector for Mica-7?"
-        good = dict(state="known", answer="West", refs=["N05"])
+        good = {"state": "known", "answer": "West", "refs": ["N05"]}
         failures = [(json.dumps(good), False), ("unrecorded", True), ("x" * 8193, True),
                     ('{"state":"missing","state":"known","refs":[],"answer":null}', True),
                     OSError("unrecorded")]
@@ -115,7 +115,7 @@ class RunTests(unittest.TestCase):
             infer.assert_not_called()
 
     def test_first_three_calls_are_excluded_and_never_retried(self):
-        good = (json.dumps(dict(state="known", answer="HEBE", refs=["N27"])), True)
+        good = (json.dumps({"state": "known", "answer": "HEBE", "refs": ["N27"]}), True)
         with patch.object(atlas, "infer", side_effect=[good] * 3 + [TimeoutError()]) as infer:
             first = next(p.samples(8080))
             self.assertEqual(infer.call_count, 4)
