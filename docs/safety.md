@@ -44,6 +44,8 @@ Run `.venv/bin/python -B -m unittest -v test_scopes` offline. The [tests](../tes
 
 [When can a correct reply expire?](pending.md) Follow a single prepared answer across a change in permissions or evidence. The protocol also checks what a new request would return.
 
+[When can a nickname select the wrong object?](names.md) Compare an explicit code, a visible alias and a separate note. A correct citation for a mistaken selection can survive a downstream fact check.
+
 ## How the benchmark checks evidence
 
 1. **Retrieve from the question.** A guest note can accompany the question, but cannot select objects. Ask for Mica-7 and a note about Mica-7B stays out of the retrieval key.
