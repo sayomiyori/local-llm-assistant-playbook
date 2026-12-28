@@ -7,6 +7,7 @@
 - [Qwen4 vs Glimmer vs Qwen3](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/README.md#qwen4-vs-glimmer-vs-qwen3)
 - [How to test RAG citation accuracy](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/faq.md#how-do-i-test-rag-citation-accuracy)
 - [Replay six answers citing a record for the wrong object](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/faq.md#how-can-i-inspect-one-failure-without-downloading-a-model)
+- [Multilingual RAG evaluation on 104 matched English and Russian cases](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/premises.md#how-often-did-a-multilingual-rag-test-pass-in-only-one-language)
 - [Russian overview](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/README.ru.md)
 - [Hardware, weights and launch settings](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/setup.md)
 - [Choosing an assistant, RAG and fine-tuning](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/faq.md)
