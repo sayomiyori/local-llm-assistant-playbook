@@ -18,6 +18,8 @@ N04 belongs to Mica-7. This version of the log has no period for Lyra-9. **Glimm
 
 [Three experiments](docs/experiments.md#counting-the-measurements) on a fictional log used 240 distinct prompts in two languages. Including repeats, we measured 4,032 model calls and 1,296 direct responses. [Citation checks](docs/evidence.md) · [Access controls](docs/safety.md).
 
+Two offline checks cover what happens before and after generation. [A nickname and a note point to different objects](docs/names.md#check-the-example). [Access changes while the answer is pending](docs/pending.md).
+
 ## Original three-model benchmark
 
 We compared three local LLMs on one RTX 3090. Each assistant had to find the right record in a fictional astronomy log, give its value and cite the source. The questions are in English and Russian.

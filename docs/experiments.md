@@ -122,6 +122,10 @@ Reverse the object order, swap first for second and repeat in English and Russia
 
 [Replay a correct answer after a change of access or evidence](pending.md). In 396 controlled pairs, 72 pending reads survived and 324 were cancelled. A fresh request in those 324 cases returned the same fact 108 times, a different result 108 times and no access to a complete source 108 times. Each of the 36 original proposals is reused across 11 events. This offline replay adds no model measurements.
 
+### Stage 16 · Which name selects the record?
+
+[Compare three lookup policies](names.md) on 288 distinct questions and two note states, with additional permission and alias changes. Joining a note to the question produced 480 wrong selections. Separating them removed those errors. A parser for one quoted target and a lookup within the active grant recovered 384 previously refused answers. These are offline checks outside the model measurements.
+
 ### Counting the measurements
 
 | Stage | Distinct input strings | Measured requests | With a model | Fully local lookup |

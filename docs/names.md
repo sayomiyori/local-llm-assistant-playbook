@@ -4,6 +4,35 @@ The notes say Lyra-19. The question asks for the period of “Crow”. Lyra-19 h
 
 [Manai's retrieval experiment](https://dev.to/ahmed_manai/i-tested-my-rag-search-on-questions-developers-actually-asked-the-rerankers-gain-shrank-from-7-30p9) found naming gaps on independently sourced questions. Here we can isolate that failure in an authored fixture. The [astronomy log](../data/atlas.json) includes a nickname for every object. No model or learned ranking is required.
 
+## What the three policies returned
+
+All 480 wrong releases in the joined control came from questions with a note. The selector found one exact code, the neighboring object mentioned in that note. The reader was allowed to read that neighbor. This is wrong attribution, with no evidence of a permission bypass.
+
+| Policy | Correct answers | Unnecessary refusals | Wrong answers | Correctly withheld |
+| --- | ---: | ---: | ---: | ---: |
+| Joined | 96 | 288 | 480 | 288 |
+| Separated | 192 | 384 | 0 | 576 |
+| Scoped names | 576 | 0 | 0 | 576 |
+
+Each row totals 1,152 decisions. There are 288 distinct question strings and 576 distinct question and note pairs. Each policy sees all the same inputs and log states. Of the 480 wrong releases, 192 should have been answered for the named object and 288 should have been withheld.
+
+**Keep the note separate.** That change alone eliminated the wrong releases. Code-only lookup still declined all 384 unambiguous nickname questions. The third policy recovered those 384 and kept all 192 code lookups. Its 576 refusals were split equally between shared, retired and inaccessible aliases.
+
+For the third policy we changed two things together. A strict parser accepts one quoted name in one of eight question forms. The host then resolves the name within the active grant. This measures the combination. It gives no estimate of the benefit of a nickname dictionary on unrestricted text.
+
+### Check the example
+
+- Note — `В заметке у меня Lyra-19.`
+- Question — `Какой период у «Crow»?`
+- Joined returns **25 [N44]**. Separated declines. Scoped names reads Crow from N31 and returns **72 [N34]**.
+
+```sh
+.venv/bin/python -B tools/score_names.py
+.venv/bin/python -B -m unittest -v test_score_names test_scopes
+```
+
+[Protocol before the comparison](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/bec0e447107f0f0afd3c080dec328b3496db33a2/docs/names.md) · [Per-condition counts](../results/names.json) · [Selector and scorer](../tools/score_names.py) · [Tests](../test_score_names.py)
+
 ## Fixed comparison
 
 Keep the question and a separate note as two input fields. The note is either blank or mentions the code of the other member of the same family. Only the question requests a fact. The task is one structured read of a station, period, filter or sector.
