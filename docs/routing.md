@@ -33,7 +33,7 @@ Both start with a complete synthetic log, a host-selected reader and the [same p
 - **Hybrid** returns a confirmed absence directly. With one matching observation it asks Glimmer for one proposed answer and validates the reply at release. A timeout, malformed answer or rejected proposal remains a miss. There is no retry or replacement.
 - **Direct** resolves the field locally without any generation. It uses the same snapshot and checks the result before release.
 
-The two policies also preserve a disagreement in the [offline tests](test_routing.py). The timed P2 fixture has no disputes. No policy may turn a failed or partial read into a missing fact.
+The two policies also preserve a disagreement in the [offline tests](../test_routing.py). The timed P2 fixture has no disputes. No policy may turn a failed or partial read into a missing fact.
 
 ## Before collection
 

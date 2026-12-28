@@ -83,4 +83,4 @@ The [runner](../absence.py) generates all cases from the public log and P1 selec
 
 [The scorer](../tools/score_absence.py) compares both arms on the same question, view and round. A gain is an exact complete-arm reply where the original missed. A loss is the reverse. Repeated pairs are dependent. The replay uses the complete snapshot to check for absence before considering any generated answer.
 
-For the published run, `.venv/bin/python -B tools/score_absence.py` regrades the responses. `.venv/bin/python -B tools/protocol.py` reconstructs the scheduled requests from both experiments and checks their fingerprints and trace hashes offline.
+For the published run, `.venv/bin/python -B tools/score_absence.py` regrades the responses. `.venv/bin/python -B tools/protocol.py` reconstructs the scheduled requests from P1, P2 and P3 and checks their fingerprints and trace hashes offline.
