@@ -24,6 +24,7 @@ CHECKS = (
     ("tools/score_routing.py",),
     ("tools/pending.py",),
     ("tools/selection.py",),
+    ("tools/pickup.py",),
     ("tools/split_check.py", "--demo"),
     ("tools/score_names.py",),
 )
