@@ -19,6 +19,8 @@ This is a fictional example for a writing exercise. It is separate from the [obs
 
 The shop sells a pocket chart for outdoor use and a wall chart for classrooms. Assume the assistant can check the catalogue and display a telephone number. It cannot reserve copies.
 
+[Run the pickup example](pickup.md) to check which print the buyer meant when the two shops display their charts in a different order.
+
 | Покупатель | Ответ покупателю | Что проверяет редактор |
 | --- | --- | --- |
 | Хочу карту звёздного неба. Какую взять? | Вы будете брать её с собой на наблюдения или повесите на стену? | Вопрос различает два товара. Знать формат листа заранее не нужно. |

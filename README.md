@@ -100,6 +100,8 @@ In the last command, compare the two `pair` rows for round 1. Both questions ask
 
 To see why a verified answer can arrive too late, run `.venv/bin/python -B tools/selection.py --case return --wait 40`. At 590 virtual milliseconds the older reply cites the same N04 observation as the correction. The [delivery replay](docs/selection.md) shows which rule keeps the corrected value on screen.
 
+What happens to “the second one” when the next shop sorts the list differently? Run `python -B tools/pickup.py --case reordered`. The [pickup example](docs/pickup.md) keeps the pocket chart P7 and checks the new shop's price and stock.
+
 In PowerShell, use `.venv\Scripts\python.exe` in place of `.venv/bin/python` after creating the environment. Try another case key from the [saved replies](results/absence/trace.jsonl).
 
 With a matching server already running, select one profile from `qwen4`, `glimmer`, `glimmer-fast` or `qwen3`.

@@ -20,6 +20,23 @@ def headings(text):
 
 
 class DocumentationTests(unittest.TestCase):
+    def test_pickup_commands_and_guide_match_the_replay(self):
+        import subprocess
+        import sys
+        from tools import check, pickup
+
+        self.assertIn(("tools/pickup.py",), check.CHECKS)
+        command = "tools/pickup.py --case reordered"
+        article = (ROOT / "docs" / "pickup.md").read_text(encoding="utf-8")
+        for doc in ("README.md", "README.ru.md", "docs/pickup.md"):
+            self.assertIn(command, (ROOT / doc).read_text(encoding="utf-8"))
+        output = subprocess.check_output(
+            [sys.executable, "-B", *command.split()], cwd=ROOT, text=True, encoding="utf-8"
+        )
+        self.assertIn(output, article)
+        for case, answer in pickup.examples():
+            self.assertIn(f"| {case} | {answer.status} |", article)
+
     def test_dialogue_split_guide_matches_the_embedded_demo(self):
         import io
         from tools import check, split_check
