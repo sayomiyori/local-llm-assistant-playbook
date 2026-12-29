@@ -49,22 +49,51 @@ def check(choice: Choice, rows: tuple[Offer, ...], location: str, now: int) -> A
     """Return a quote only for the same edition at the requested counter."""
     if now >= choice.expires_at:
         return Answer("expired")
+    return quote(choice.edition, rows, location, choice.copies)
+
+
+def quote(edition: Edition, rows: tuple[Offer, ...], location: str, copies: int) -> Answer:
+    if type(copies) is not int or copies < 1:
+        raise ValueError("expected a positive copy count")
     matches = [row for row in rows
-               if row.location == location and row.edition.code == choice.edition.code]
+               if row.location == location and row.edition.code == edition.code]
     if len(matches) != 1:
         return Answer("missing" if not matches else "ambiguous")
     row = matches[0]
-    if row.edition != choice.edition:
+    if row.edition != edition:
         return Answer("changed")
     if type(row.available) is not int or row.available < 0:
         return Answer("unknown-stock")
     if not row.available:
         return Answer("sold-out", row)
-    if row.available < choice.copies:
+    if row.available < copies:
         return Answer("short", row)
     if type(row.unit_price) is not int or row.unit_price <= 0:
         return Answer("unknown-price")
     return Answer("available", row)
+
+
+@dataclass(frozen=True)
+class Link:
+    edition: Edition
+    location: str
+
+
+def reopen(link: Link, current: tuple[Offer, ...], page: dict[int, Offer]) -> int | None:
+    """Resolve a saved link to a local form option. Return None for manual review."""
+    # A new visit can display an edition. It carries no order quantity or reservation.
+    latest = quote(link.edition, current, link.location, copies=1)
+    if latest.status != "available":
+        return None
+    # A form can have its own row numbers. Multiple matching controls remain ambiguous.
+    matches = [(key, row) for key, row in page.items() if row.edition.code == link.edition.code]
+    if len(matches) != 1:
+        return None
+    key, row = matches[0]
+    displayed = quote(link.edition, (row,), link.location, copies=1)
+    if type(key) is not int or key < 1 or displayed != latest:
+        return None
+    return key
 
 
 POCKET = Edition("P7", "spring", "pocket")
@@ -92,10 +121,32 @@ def examples():
         yield name, check(pick, rows, place, now)
 
 
+def visits():
+    link = Link(POCKET, "South")
+    old, wall = SOUTH
+    revised = replace(old, unit_price=10, available=2)
+    current = (wall, revised)
+    for label, page in (
+        ("updated", {5: wall, 41: revised}),
+        ("old-price", {41: replace(revised, unit_price=old.unit_price)}),
+        ("old-stock", {41: replace(revised, available=old.available)}),
+        ("wrong-shop", {41: replace(revised, location="North")}),
+        ("two-controls", {41: revised, 42: revised}),
+        ("no-page", {}),
+    ):
+        yield label, reopen(link, current, page)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--case", choices=["all", *(name for name, _ in examples())], default="all")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--case", choices=["all", *(name for name, _ in examples())], default="all")
+    mode.add_argument("--reopen", action="store_true", help="compare today's inventory with the form")
     args = parser.parse_args()
+    if args.reopen:
+        for label, selected in visits():
+            print(label, f"option={selected}" if selected is not None else "manual")
+        return
     north = " ".join(row.edition.code for row in NORTH)
     south = " ".join(row.edition.code for row in SOUTH)
     print(f"North: {north} | select #2, two copies | South: {south}")

@@ -52,6 +52,23 @@ The count stays at two when the location changes. The stock and price come from 
 
 [The tests](../test_pickup.py) also try all 24 orders of the four location records, a return to the first location, a price change, invalid quantities and the two sides of the time limit. There is no model score in this exercise. It tests the step between understanding the buyer's request and writing the reply.
 
+## Open a saved link later
+
+The link remembers the pocket edition P7 and the South counter. The earlier order of the list, quantity, price, stock and conversation stay behind. This example starts with an already resolved link. It tests the choice of a form control.
+
+Run `python -B tools/pickup.py --reopen`. Since the conversation, the shop has changed the price from seven to ten credits and sold one of its three copies. Its page uses local option 41 for P7.
+
+```text
+updated option=41
+old-price manual
+old-stock manual
+wrong-shop manual
+two-controls manual
+no-page manual
+```
+
+In the first case, the current inventory and the page agree on the new price and the two remaining copies. The program can display the selected option. In the next two cases the page shows one old value. The buyer needs a fresh check. A missing page, a different pickup point or two possible controls also leave the form untouched.
+
 ## Как повторить по-русски
 
 > Мне вторую карту, две штуки. А в «Южном» такие есть?
@@ -61,5 +78,7 @@ The count stays at two when the location changes. The stock and price come from 
 > В «Южном» три карманные карты. Обе можно забрать там.
 
 Повторите команду с `--case sold-out`, затем с `--case missing`. В первом случае магазин сообщил нулевой остаток. Во втором нет записи, по которой можно проверить наличие. Это две разные причины и две разные подсказки для покупателя.
+
+Для проверки сохранённой ссылки выполните `python -B tools/pickup.py --reopen`. После разговора цена изменилась и один экземпляр купили. Программа выберет вариант 41 только при совпадении свежей записи с формой магазина. В остальных пяти примерах потребуется ручная проверка. Заказ при открытии ссылки не создаётся.
 
 [Review the wording](customer-voice.md) · [Handle a late reply](selection.md) · [Resolve references when evidence changes](refresh.md)

@@ -2,7 +2,7 @@ import unittest
 from dataclasses import fields, replace
 from itertools import permutations
 
-from tools.pickup import NORTH, POCKET, SOUTH, Choice, check, choose, examples
+from tools.pickup import NORTH, POCKET, SOUTH, Choice, Link, check, choose, examples, reopen, visits
 
 
 class PickupTests(unittest.TestCase):
@@ -61,6 +61,35 @@ class PickupTests(unittest.TestCase):
             "original": "short", "reordered": "available", "sold-out": "sold-out",
             "missing": "missing", "reissued": "changed", "duplicate": "ambiguous",
             "boundary": "expired",
+        })
+
+    def test_link_does_not_restore_the_dialogue_or_the_old_price(self):
+        link = Link(self.pick.edition, "South")
+        self.assertEqual([f.name for f in fields(Link)], ["edition", "location"])
+        latest = replace(SOUTH[0], unit_price=17, available=1)
+        self.assertEqual(check(self.pick, (latest,), "South", 70).status, "expired")
+        self.assertEqual(reopen(link, (latest,), {8: latest}), 8)
+        self.assertEqual(reopen(link, (latest,), {159: latest}), 159)
+        self.assertIsNone(reopen(link, (latest,), {159: SOUTH[0]}))
+
+    def test_equal_but_unusable_rows_cannot_select_a_control(self):
+        link = Link(POCKET, "South")
+        for change in ({"available": 0}, {"unit_price": 0}, {"location": "North"},
+                       {"edition": replace(POCKET, printing="new")}):
+            stale = replace(SOUTH[0], **change)
+            self.assertIsNone(reopen(link, (stale,), {7: stale}))
+        for key in (0, -1, True):
+            self.assertIsNone(reopen(link, SOUTH, {key: SOUTH[0]}))
+        invalid = replace(SOUTH[0], available=False)
+        self.assertIsNone(reopen(link, (invalid,), {3: invalid}))
+        unit = replace(SOUTH[0], available=1)
+        self.assertIsNone(reopen(link, (unit,), {3: replace(unit, available=True)}))
+        self.assertIsNone(reopen(link, (SOUTH[0], SOUTH[0]), {7: SOUTH[0]}))
+
+    def test_each_page_disagreement_requires_review(self):
+        self.assertEqual(dict(visits()), {
+            "updated": 41, "old-price": None, "old-stock": None,
+            "wrong-shop": None, "two-controls": None, "no-page": None,
         })
 
 

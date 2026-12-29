@@ -36,6 +36,11 @@ class DocumentationTests(unittest.TestCase):
         self.assertIn(output, article)
         for case, answer in pickup.examples():
             self.assertIn(f"| {case} | {answer.status} |", article)
+        self.assertIn(("tools/pickup.py", "--reopen"), check.CHECKS)
+        reopened = subprocess.check_output(
+            [sys.executable, "-B", "tools/pickup.py", "--reopen"], cwd=ROOT, text=True, encoding="utf-8"
+        )
+        self.assertIn(reopened, article)
 
     def test_dialogue_split_guide_matches_the_embedded_demo(self):
         import io
