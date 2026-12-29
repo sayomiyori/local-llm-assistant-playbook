@@ -102,6 +102,8 @@ To see why a verified answer can arrive too late, run `.venv/bin/python -B tools
 
 What happens to “the second one” when the next shop sorts the list differently? Run `python -B tools/pickup.py --case reordered`. The [pickup example](docs/pickup.md) keeps the pocket chart P7 and checks the new shop's price and stock.
 
+What changes when the buyer asks for two? Run `python -B tools/buyer.py`. The [field set example](docs/buyer.md) checks the budget for two charts and two covers, then removes the covers the buyer already owns.
+
 In PowerShell, use `.venv\Scripts\python.exe` in place of `.venv/bin/python` after creating the environment. Try another case key from the [saved replies](results/absence/trace.jsonl).
 
 With a matching server already running, select one profile from `qwen4`, `glimmer`, `glimmer-fast` or `qwen3`.

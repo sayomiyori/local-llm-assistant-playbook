@@ -20,6 +20,19 @@ def headings(text):
 
 
 class DocumentationTests(unittest.TestCase):
+    def test_field_set_walkthrough_stays_reproducible(self):
+        from tools import buyer, check
+
+        self.assertIn(("tools/buyer.py",), check.CHECKS)
+        article = (ROOT / "docs" / "buyer.md").read_text(encoding="utf-8")
+        for doc in ("README.md", "README.ru.md", "docs/buyer.md"):
+            self.assertIn("python -B tools/buyer.py", (ROOT / doc).read_text(encoding="utf-8"))
+        results = dict(buyer.replay())
+        for event in ("one-field-set", "south", "already-covered", "adjusted-total"):
+            self.assertIn(buyer.money(results[event].total), article)
+        self.assertIn(buyer.money(results["south"].shortfall), article)
+        self.assertIn("python -B -m unittest test_buyer", article)
+
     def test_pickup_commands_and_guide_match_the_replay(self):
         import subprocess
         import sys
