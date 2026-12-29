@@ -118,6 +118,7 @@ The runner writes to a new file under `runs/`. It only connects to loopback. Mod
 | [Do I need a vector database?](docs/method.md) | Start with exact object IDs. Compare passing all 64 records with retrieving matching rows. |
 | [How do I reduce unsupported answers?](docs/safety.md) | Check scope, value and sources. Preserve contradictions and ignore unsigned notes. |
 | [Should I fine-tune or use RAG?](docs/faq.md#when-should-i-fine-tune-instead-of-adding-retrieval) | Separate missing data, retrieval errors and interpretation mistakes before changing weights. |
+| [How do I make replies sound natural?](docs/customer-voice.md) | Review a shopping conversation in English and Russian. Check the facts first, then compare the wording aloud. |
 | [Did a test question enter the training set?](docs/dialogue-split.md) | Run `python -B tools/split_check.py --demo` to catch a reused question after an answer edit or a new follow-up. |
 | [How do I track a change?](docs/run-template.md) | Write the hypothesis, baseline, evidence, counterexample and decision. |
 
