@@ -20,6 +20,21 @@ def headings(text):
 
 
 class DocumentationTests(unittest.TestCase):
+    def test_dialogue_split_guide_matches_the_embedded_demo(self):
+        import io
+        from tools import check, split_check
+
+        self.assertIn(("tools/split_check.py", "--demo"), check.CHECKS)
+        article = (ROOT / "docs" / "dialogue-split.md").read_text(encoding="utf-8")
+        for label, outcome in zip(("Reused", "Separate"), split_check.demo(), strict=True):
+            self.assertIn(f"{label} {outcome.summary()}", article)
+        sources = re.findall(r"```json\n(.*?)\n```", article, re.DOTALL)
+        self.assertEqual(len(sources), 2)
+        example = split_check.audit(*(io.BytesIO(s.encode()) for s in sources))
+        self.assertEqual(example.findings, (("holdout_prefix", 1, 1),))
+        for name in ("README.md", "README.ru.md", "docs/faq.md", "docs/dialogue-split.md"):
+            self.assertIn("python -B tools/split_check.py --demo", (ROOT / name).read_text(encoding="utf-8"))
+
     def test_delivery_table_and_both_guides_reproduce_the_same_example(self):
         from tools import check, selection
 

@@ -24,6 +24,7 @@ Start with `.venv/bin/python -B tools/inspect_case.py N34.en.hint.withdrawn`. Th
 | What may an observer read? | [Scope boundaries](docs/safety.md) | [Reading room](scopes.py) | [Offline controls](test_scopes.py) |
 | What happens to a pending reply? | [Eleven events](docs/pending.md) | [Offline replay](tools/pending.py) | [Release and fresh-read counts](results/absence/pending.json) |
 | Which reply belongs on screen? | [Seven selection sequences](docs/selection.md) | [Delivery order](tools/selection.py) | [Display checks](test_selection.py) |
+| Did a holdout question appear in training? | [Dialogue split](docs/dialogue-split.md) | [Compare user turns](tools/split_check.py) | [Input and overlap checks](test_split_check.py) |
 | Which object does a nickname identify? | [Alias study](docs/names.md) | [Selector and scoring](tools/score_names.py) | [Per-condition counts](results/names.json) |
 | How much context helps? | [P1](docs/premises.md) | [Runner](premises.py) and [scorer](tools/score_premises.py) | [Scores](results/premises/summary.json) and [errors](results/premises/errors.json) |
 | Can one sentence fix it? | [P2](docs/absence.md) | [Runner](absence.py) and [scorer](tools/score_absence.py) | [Scores](results/absence/summary.json) and [hint matches](results/absence/hints.json) |

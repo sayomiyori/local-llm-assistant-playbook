@@ -67,6 +67,8 @@ No. In the prefix experiment, all 384 replies were bare JSON. Nine selected the 
 
 Separate knowledge mistakes from interpretation mistakes. If the requested record is missing or stale, fix the data source. If an identifier is consistently missed, improve normalization or retrieval. For systematic intent or formatting mistakes after those changes, test a small adapter against a frozen baseline on unseen questions. Keep contradictory examples and measure overconfident answers. No adapter was trained in this experiment.
 
+Before training, [compare user turns across the split](dialogue-split.md). A rewritten answer can hide a reused question, and an extra follow-up can hide an entire shorter test. Run `python -B tools/split_check.py --demo` for both examples.
+
 ## Can I use another inference server?
 
 Yes, with a matching client adapter. The ordinary profiles use a local chat-completions endpoint. Model aliases and reasoning switches are engine-specific. The Glimmer prefix variant additionally expects a compatible renderer and completion endpoint. Add a profile with new results and document the changes. Never reuse the name of a measured run for a different configuration.
