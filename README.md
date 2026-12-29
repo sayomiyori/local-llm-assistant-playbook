@@ -98,6 +98,8 @@ python3.12 -m venv .venv
 
 In the last command, compare the two `pair` rows for round 1. Both questions ask for the alias of Foam-3. Only the Russian answer cites N46, a record for Foam-13.
 
+To see why a verified answer can arrive too late, run `.venv/bin/python -B tools/selection.py --case return --wait 40`. At 590 virtual milliseconds the older reply cites the same N04 observation as the correction. The [delivery replay](docs/selection.md) shows which rule keeps the corrected value on screen.
+
 In PowerShell, use `.venv\Scripts\python.exe` in place of `.venv/bin/python` after creating the environment. Try another case key from the [saved replies](results/absence/trace.jsonl).
 
 With a matching server already running, select one profile from `qwen4`, `glimmer`, `glimmer-fast` or `qwen3`.

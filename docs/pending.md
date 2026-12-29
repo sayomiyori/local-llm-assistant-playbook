@@ -51,3 +51,5 @@ Require every control to pass and every cancelled handle to fail closed, includi
 The [host policy](safety.md#two-observers-one-citation-id) invalidates an entire log on publication. This deliberately sacrifices some in-flight answers. A changed grant always ends a pending operation, even when it later names the same objects. An ID, a matching value or a user note cannot extend that operation.
 
 This is a deterministic check of event order in one process. It cannot establish thread safety, database isolation, authentication or the real frequency of refreshes. It adds no questions or model calls to the [inference totals](experiments.md#counting-the-measurements).
+
+After the host releases the answer, a reader can still select another object before the reply arrives. The [delivery replay](selection.md) checks which reply the client should show.

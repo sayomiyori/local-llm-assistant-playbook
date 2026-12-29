@@ -34,5 +34,6 @@
 - [P3 compares direct lookup and controlled Glimmer responses](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/routing.md)
 - [Inspect an individual answer and its cited evidence offline](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/tools/inspect_case.py)
 - [Replaying pending answers across revocation, correction and incomplete refreshes](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/pending.md)
+- [Testing late replies after the reader changes a selection](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/selection.md)
 - [Comparing three nickname and code lookup policies with access checks](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/docs/names.md)
 - [Verify every experiment offline with Python](https://github.com/sayomiyori/local-llm-assistant-playbook/blob/main/tools/check.py)

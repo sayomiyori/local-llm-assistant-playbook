@@ -20,6 +20,18 @@ def headings(text):
 
 
 class DocumentationTests(unittest.TestCase):
+    def test_delivery_table_and_both_guides_reproduce_the_same_example(self):
+        from tools import check, selection
+
+        self.assertIn(("tools/selection.py",), check.CHECKS)
+        article = (ROOT / "docs" / "selection.md").read_text(encoding="utf-8")
+        for wait, reads, elapsed, failed in selection.summary():
+            cells = (wait, reads, elapsed, *(failed[p] for p in selection.POLICIES))
+            self.assertIn("| " + " | ".join(map(str, cells)) + " |", article)
+        example = "tools/selection.py --case return --wait 40"
+        for name in ("README.md", "README.ru.md", "docs/selection.md"):
+            self.assertIn(example, (ROOT / name).read_text(encoding="utf-8"))
+
     def test_notebook_counts_distinct_questions_across_runs(self):
         wording = {case.key: module.question(case) for module in (premises, absence) for case in module.cases()}
         seen = set()
