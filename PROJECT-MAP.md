@@ -26,6 +26,7 @@ Start with `.venv/bin/python -B tools/inspect_case.py N34.en.hint.withdrawn`. Th
 | Which reply belongs on screen? | [Seven selection sequences](docs/selection.md) | [Delivery order](tools/selection.py) | [Display checks](test_selection.py) |
 | Which edition did the buyer choose? | [Two pickup locations](docs/pickup.md) | [Rank and inventory](tools/pickup.py) | [Order and expiry checks](test_pickup.py) |
 | Does the budget cover both sets? | [Two field sets](docs/buyer.md) | [Buyer updates](tools/buyer.py) | [Budget, cover and quantity checks](test_buyer.py) |
+| Which chart costs less now? | [Two pocket charts](docs/comparison.md) | [Edition comparison](tools/comparison.py) | [Order, stock and price checks](test_comparison.py) |
 | Did a holdout question appear in training? | [Dialogue split](docs/dialogue-split.md) | [Compare user turns](tools/split_check.py) | [Input and overlap checks](test_split_check.py) |
 | Which object does a nickname identify? | [Alias study](docs/names.md) | [Selector and scoring](tools/score_names.py) | [Per-condition counts](results/names.json) |
 | How much context helps? | [P1](docs/premises.md) | [Runner](premises.py) and [scorer](tools/score_premises.py) | [Scores](results/premises/summary.json) and [errors](results/premises/errors.json) |

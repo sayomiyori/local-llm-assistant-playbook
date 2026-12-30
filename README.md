@@ -104,6 +104,8 @@ What happens to “the second one” when the next shop sorts the list different
 
 What changes when the buyer asks for two? Run `python -B tools/buyer.py`. The [field set example](docs/buyer.md) checks the budget for two charts and two covers, then removes the covers the buyer already owns.
 
+Which chart costs less at the other counter? Run `python -B tools/comparison.py`. The [two-chart comparison](docs/comparison.md) keeps both editions in the reader's order even when the cheaper chart changes.
+
 In PowerShell, use `.venv\Scripts\python.exe` in place of `.venv/bin/python` after creating the environment. Try another case key from the [saved replies](results/absence/trace.jsonl).
 
 With a matching server already running, select one profile from `qwen4`, `glimmer`, `glimmer-fast` or `qwen3`.
