@@ -61,3 +61,11 @@ Next, the spring index contradicts the inset. Try entering the inset observation
 Теперь указатель весенней карты противоречит схеме. Даже если дважды записать наблюдение со схемы, расхождение останется. Сведения об условных обозначениях по-прежнему действуют. Замени страницу, с которой редактор брал сведения, и потребуется новая проверка. В примере редактор вводит наблюдения вручную.
 
 `python -B -m unittest test_printings`
+
+### A corrected proof
+
+The printer sends a new proof of the spring inset. It still lists named stars. Give that reading a new `revision` and replace the old reading on the shelf. The editor must check the revised inset before confirming the labels again. The untouched back cover keeps its approval.
+
+### Повторная сверка
+
+Типография прислала исправленный оттиск схемы. Звёзды по-прежнему подписаны. Укажи новую редакцию в поле `revision` и замени старое наблюдение. До повторной сверки схемы вопрос о подписях остаётся открытым. Редактор по-прежнему может подтвердить условные обозначения на обложке.

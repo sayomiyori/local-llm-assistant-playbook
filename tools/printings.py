@@ -14,6 +14,7 @@ class Reading:
     feature: str
     page: str
     present: bool
+    revision: str = "first proof"
 
 
 SPRING = Printing("R3", "spring")

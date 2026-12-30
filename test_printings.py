@@ -24,3 +24,11 @@ class PrintingChecks(unittest.TestCase):
     def test_checked_absence(self):
         no = Reading(AUTUMN, "symbol key", "back cover", False)
         self.assertEqual(consult(AUTUMN, "symbol key", [no], {frozenset([no])}), "no")
+
+    def test_corrected_inset_only_reopens_its_own_question(self):
+        corrected = Reading(SPRING, "named stars", "inset", True, revision="second proof")
+        shelf = [corrected, KEY]
+        self.assertEqual(consult(SPRING, "named stars", shelf, self.checked), "needs review")
+        self.assertEqual(consult(SPRING, "symbol key", shelf, self.checked), "yes")
+        self.checked.add(frozenset([corrected]))
+        self.assertEqual(consult(SPRING, "named stars", shelf, self.checked), "yes")
