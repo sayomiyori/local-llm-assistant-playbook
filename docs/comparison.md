@@ -74,6 +74,14 @@ Try `test_only_a_unique_cover_label_picks_the_edition`. A second scan of the sam
 
 В тесте `test_only_a_unique_cover_label_picks_the_edition` повторное сканирование той же обложки ничего не меняет. Если код `007` обнаружится на обеих обложках, придётся уточнить сезон. Даже когда осенний тираж определён однозначно, наличие подписей звёзд в нём ещё предстоит проверить.
 
+## What if the printed season disagrees?
+
+Try `check_cover` with an autumn copy and a label assigned to spring. The editor should check the cover because the two sources conflict. Try the same copy with a label that only appears on a carton. There is no comparable scan yet. Ask for the cover label before drawing a conclusion.
+
+## Что делать, если на обложке указан другой сезон?
+
+Передай в `check_cover` осенний тираж и наклейку от весеннего. Редактору нужно разобраться, почему надпись и наклейка расходятся. Если же у читателя есть только код коробки, сравнивать пока нечего. Попроси его прочитать код с обложки.
+
 ### A corrected proof
 
 The printer sends a new proof of the spring inset. It still lists named stars. Give that reading a new `revision` and replace the old reading on the shelf. The editor must check the revised inset before confirming the labels again. The untouched back cover keeps its approval.

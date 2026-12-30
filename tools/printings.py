@@ -23,6 +23,14 @@ def identify(series, number, stickers):
     return next(iter(matches)) if len(matches) == 1 else None
 
 
+def check_cover(printed, number, stickers):
+    """Keep a missing scan separate from an actual disagreement with the printed edition."""
+    catalogued = identify("cover", number, stickers)
+    if not catalogued or not isinstance(printed, Printing) or not printed.chart or not printed.season:
+        return "unresolved"
+    return "consistent" if catalogued == printed else "conflict"
+
+
 @dataclass(frozen=True)
 class Reading:
     printing: Printing

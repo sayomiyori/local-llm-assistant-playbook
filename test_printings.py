@@ -1,6 +1,6 @@
 import unittest
 
-from tools.printings import AUTUMN, INSET, KEY, SPRING, Reading, Sticker, consult, identify
+from tools.printings import AUTUMN, INSET, KEY, SPRING, Printing, Reading, Sticker, check_cover, consult, identify
 
 
 class PrintingChecks(unittest.TestCase):
@@ -24,6 +24,14 @@ class PrintingChecks(unittest.TestCase):
     def test_checked_absence(self):
         no = Reading(AUTUMN, "symbol key", "back cover", False)
         self.assertEqual(consult(AUTUMN, "symbol key", [no], {frozenset([no])}), "no")
+
+    def test_a_missing_scan_is_distinct_from_a_conflicting_cover(self):
+        shelf = [Sticker("cover", "007", SPRING), Sticker("carton", "7", AUTUMN)]
+        self.assertEqual(check_cover(SPRING, "007", shelf), "consistent")
+        self.assertEqual(check_cover(AUTUMN, "007", shelf), "conflict")
+        self.assertEqual(check_cover(AUTUMN, "7", shelf), "unresolved")
+        self.assertEqual(check_cover(Printing("R3", ""), "007", shelf), "unresolved")
+        self.assertEqual(check_cover(SPRING, "007", shelf + [Sticker("cover", "007", AUTUMN)]), "unresolved")
 
     def test_only_a_unique_cover_label_picks_the_edition(self):
         labels = [Sticker("cover", "007", SPRING), Sticker("carton", "007", AUTUMN),
