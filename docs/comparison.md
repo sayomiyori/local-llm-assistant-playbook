@@ -21,3 +21,29 @@ The columns stay in the original order, so “the second one” still means R3. 
 Запусти `python -B tools/comparison.py` из корня проекта. На севере P7 дешевле на два кредита. На юге дешевле R3, и за два экземпляра экономия составит два кредита. При заказе трёх экземпляров сравнение остановится. В наличии только две R3. После обновления цен два экземпляра любой из карт стоят 14 кредитов.
 
 Пример работает с вымышленными данными и уже определёнными изданиями. Разбор естественной речи в него не входит. [Тесты](../test_comparison.py) перебирают все перестановки шести предложений и проверяют, что другой тираж под тем же кодом нельзя подставить без уточнения.
+
+## Which chart should I take?
+
+P7 costs less at North and R3 costs less at South. The price table answers a cost question. To answer a question about a planned observation, give the assistant two extra facts tied to the exact spring printings. Both facts below are fictional test inputs.
+
+| Edition | What the reader can check |
+| --- | --- |
+| P7, spring, pocket | One overview shows the whole route between three constellations. |
+| R3, spring, pocket | An inset labels the individual stars in a small cluster. |
+
+Try the following dialogue against the [same two editions](../tools/comparison.py).
+
+1. “I need to lead a group between constellations.” Start with P7. The group can follow the whole route on one page. R3 has the more detailed cluster view.
+2. “What if we stay at the cluster?” Start with R3. Its inset identifies the individual stars. The order of the two editions in the comparison stays the same.
+3. “Which has bigger type?” Neither fact establishes type size. Ask for a sample page or a measurement.
+4. “Which is cheaper at South?” Return to the price list. R3 costs one credit less for a single copy.
+
+Now swap the prices. Only the cost answer should change. Replace the spring R3 with a different printing and check that the assistant withholds claims about the inset until the new edition has been checked. This is a manual dialogue exercise. The Python example checks price and availability only.
+
+## Как объяснить выбор
+
+Для учебной проверки добавь два вымышленных факта именно о весеннем тираже. На обзорной странице P7 целиком виден маршрут между тремя созвездиями. На отдельной схеме R3 подписаны звёзды внутри скопления.
+
+Если группа идёт по маршруту, первой стоит показать P7. Участники смогут проследить весь путь на одной странице. Если группа остаётся у скопления и хочет найти отдельные звёзды, первой стоит показать R3 и объяснить пользу подписей. На вопрос о размере шрифта данных пока мало. Попроси образец страницы или замер.
+
+Поменяй цены местами. Совет по задаче наблюдателей должен остаться прежним. Затем замени тираж R3. Прежде чем обещать подробную схему, проверь её в новом тираже. Это упражнение для ручной проверки разговора. Программа выше проверяет цены и доступность.
