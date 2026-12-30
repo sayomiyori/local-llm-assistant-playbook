@@ -45,6 +45,16 @@ class PrintingChecks(unittest.TestCase):
         labels.append(Sticker("cover", "007", AUTUMN))
         self.assertIsNone(identify("cover", "007", labels))
 
+    def test_blurry_letters_do_not_choose_a_season(self):
+        shelf = [Sticker("cover", "007", SPRING)]
+        for reading in ("O07", "О07", "0O7", "07"):
+            with self.subTest(reading=reading):
+                self.assertEqual(check_cover(SPRING, reading, shelf), "unresolved")
+        # A printer may use both a letter O and a zero in different series.
+        shelf.append(Sticker("cover", "O07", AUTUMN))
+        self.assertEqual(check_cover(SPRING, "O07", shelf), "conflict")
+        self.assertEqual(check_cover(SPRING, "007", shelf), "consistent")
+
     def test_corrected_inset_only_reopens_its_own_question(self):
         corrected = Reading(SPRING, "named stars", "inset", True, revision="second proof")
         shelf = [corrected, KEY]

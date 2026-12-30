@@ -89,3 +89,11 @@ The printer sends a new proof of the spring inset. It still lists named stars. G
 ### Повторная сверка
 
 Типография прислала исправленный оттиск схемы. Звёзды по-прежнему подписаны. Укажи новую редакцию в поле `revision` и замени старое наблюдение. До повторной сверки схемы вопрос о подписях остаётся открытым. Редактор по-прежнему может подтвердить условные обозначения на обложке.
+
+### Reading a blurred sticker
+
+The reader sends a photo of a spring cover. The first character looks like a letter O. Run `check_cover` with `O07` when the index lists only `007`. Ask for a closer photo. Now give the autumn printing its own sticker, `O07`. The same reading points to a different season. Replacing the letter with a zero would hide that disagreement.
+
+### Если наклейка плохо видна
+
+Читатель прислал фото весеннего выпуска. Первый знак на наклейке похож на букву O. Передай в `check_cover` строку `O07`, когда в справочнике есть только `007`. Попроси снять наклейку крупнее. Теперь добавь осенний выпуск с кодом `O07`. Та же надпись указывает на другой сезон. Автоматическая замена буквы нулём скрыла бы расхождение.
