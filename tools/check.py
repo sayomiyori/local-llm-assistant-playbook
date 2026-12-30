@@ -27,6 +27,7 @@ CHECKS = (
     ("tools/pickup.py",),
     ("tools/pickup.py", "--reopen"),
     ("tools/buyer.py",),
+    ("tools/comparison.py",),
     ("tools/split_check.py", "--demo"),
     ("tools/score_names.py",),
 )
