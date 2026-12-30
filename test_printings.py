@@ -1,0 +1,26 @@
+import unittest
+
+from tools.printings import AUTUMN, INSET, KEY, SPRING, Reading, consult
+
+
+class PrintingChecks(unittest.TestCase):
+    def setUp(self):
+        self.checked = {frozenset([INSET]), frozenset([KEY])}
+
+    def test_change_of_printing_or_question(self):
+        self.assertEqual(consult(AUTUMN, "named stars", [INSET], self.checked), "unknown")
+        self.assertEqual(consult(SPRING, "font size", [INSET], self.checked), "unknown")
+
+    def test_conflict_stays_local(self):
+        rows = [INSET, KEY, INSET, Reading(SPRING, "named stars", "index", False)]
+        self.assertEqual(consult(SPRING, "named stars", rows, self.checked), "disputed")
+        self.assertEqual(consult(SPRING, "symbol key", rows, self.checked), "yes")
+
+    def test_change_of_page_calls_for_new_reading(self):
+        other = Reading(SPRING, "named stars", "foldout", True)
+        self.assertEqual(consult(SPRING, "named stars", [INSET, INSET], self.checked), "yes")
+        self.assertEqual(consult(SPRING, "named stars", [other], self.checked), "needs review")
+
+    def test_checked_absence(self):
+        no = Reading(AUTUMN, "symbol key", "back cover", False)
+        self.assertEqual(consult(AUTUMN, "symbol key", [no], {frozenset([no])}), "no")

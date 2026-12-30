@@ -47,3 +47,17 @@ Now swap the prices. Only the cost answer should change. Replace the spring R3 w
 Если группа идёт по маршруту, первой стоит показать P7. Участники смогут проследить весь путь на одной странице. Если группа остаётся у скопления и хочет найти отдельные звёзды, первой стоит показать R3 и объяснить пользу подписей. На вопрос о размере шрифта данных пока мало. Попроси образец страницы или замер.
 
 Поменяй цены местами. Совет по задаче наблюдателей должен остаться прежним. Затем замени тираж R3. Прежде чем обещать подробную схему, проверь её в новом тираже. Это упражнение для ручной проверки разговора. Программа выше проверяет цены и доступность.
+
+## Which printing did the editor check?
+
+Run `python -B tools/printings.py`. The imaginary spring R3 shows star names in an inset, and its back cover has a symbol key. An editor checked both pages. Someone asks about the autumn printing. Even though the chart still says R3, the answer about names is unknown.
+
+Next, the spring index contradicts the inset. Try entering the inset observation twice. The discrepancy remains, and the answer about the symbol key still holds. Changing the page that supplies an answer requires another review. The exercise compares an editor's observations in memory. It does not read the pages itself.
+
+## Как проверить тираж
+
+Запусти `python -B tools/printings.py`. У весенней R3 редактор сверил подписи на схеме и условные обозначения на обложке. Для осеннего тиража таких сведений нет. На вопрос о подписях в нём ответ пока неизвестен.
+
+Теперь указатель весенней карты противоречит схеме. Даже если дважды записать наблюдение со схемы, расхождение останется. Сведения об условных обозначениях по-прежнему действуют. Замени страницу, с которой редактор брал сведения, и потребуется новая проверка. В примере редактор вводит наблюдения вручную.
+
+`python -B -m unittest test_printings`
