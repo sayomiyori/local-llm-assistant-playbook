@@ -1,6 +1,6 @@
 import unittest
 
-from tools.printings import AUTUMN, INSET, KEY, SPRING, Reading, consult
+from tools.printings import AUTUMN, INSET, KEY, SPRING, Reading, Sticker, consult, identify
 
 
 class PrintingChecks(unittest.TestCase):
@@ -24,6 +24,18 @@ class PrintingChecks(unittest.TestCase):
     def test_checked_absence(self):
         no = Reading(AUTUMN, "symbol key", "back cover", False)
         self.assertEqual(consult(AUTUMN, "symbol key", [no], {frozenset([no])}), "no")
+
+    def test_only_a_unique_cover_label_picks_the_edition(self):
+        labels = [Sticker("cover", "007", SPRING), Sticker("carton", "007", AUTUMN),
+                  Sticker("cover", "7", AUTUMN)]
+        for series, value in (("carton", "007"), ("cover", 7), ("cover", ""), ("cover", "07")):
+            self.assertIsNone(identify(series, value, labels))
+        self.assertEqual(identify("cover", "007", labels * 2), SPRING)
+        autumn = identify("cover", "7", labels)
+        self.assertEqual(autumn, AUTUMN)
+        self.assertEqual(consult(autumn, "named stars", [INSET], self.checked), "unknown")
+        labels.append(Sticker("cover", "007", AUTUMN))
+        self.assertIsNone(identify("cover", "007", labels))
 
     def test_corrected_inset_only_reopens_its_own_question(self):
         corrected = Reading(SPRING, "named stars", "inset", True, revision="second proof")

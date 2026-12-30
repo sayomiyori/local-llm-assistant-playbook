@@ -9,6 +9,21 @@ class Printing:
 
 
 @dataclass(frozen=True)
+class Sticker:
+    series: str
+    number: str
+    edition: Printing
+
+
+def identify(series, number, stickers):
+    """Look up one copy by the label on its cover. Ignore shelf and carton labels."""
+    if series != "cover" or not isinstance(number, str) or not number.strip():
+        return None
+    matches = {s.edition for s in stickers if (s.series, s.number) == (series, number)}
+    return next(iter(matches)) if len(matches) == 1 else None
+
+
+@dataclass(frozen=True)
 class Reading:
     printing: Printing
     feature: str

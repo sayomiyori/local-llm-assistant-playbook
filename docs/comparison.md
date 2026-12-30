@@ -62,6 +62,18 @@ Next, the spring index contradicts the inset. Try entering the inset observation
 
 `python -B -m unittest test_printings`
 
+## What did the reader scan?
+
+Imagine two copies of R3 on a desk. The spring cover reads `007`. The autumn cover reads `7`, and its shipping carton reads `007`. Keep the label type and the digits together. Converting the digits to a number would give both covers the same label.
+
+Try `test_only_a_unique_cover_label_picks_the_edition`. A second scan of the same cover changes nothing. If an editor reports `007` on both covers, ask for the season before answering. Even a unique scan of the autumn copy leaves the question about star names open until someone checks that printing.
+
+## Какую наклейку отсканировал читатель?
+
+На обложке весенней R3 стоит `007`. На осенней обложке стоит `7`, а на коробке с осенним тиражом напечатано `007`. Чтобы различить издания, важно сохранить ведущие нули и знать, откуда взят код.
+
+В тесте `test_only_a_unique_cover_label_picks_the_edition` повторное сканирование той же обложки ничего не меняет. Если код `007` обнаружится на обеих обложках, придётся уточнить сезон. Даже когда осенний тираж определён однозначно, наличие подписей звёзд в нём ещё предстоит проверить.
+
 ### A corrected proof
 
 The printer sends a new proof of the spring inset. It still lists named stars. Give that reading a new `revision` and replace the old reading on the shelf. The editor must check the revised inset before confirming the labels again. The untouched back cover keeps its approval.
